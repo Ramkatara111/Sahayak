@@ -1,0 +1,1726 @@
+{
+ "language": "bn",
+ "generated_by": "Gemini via scripts/translate_content.py",
+ "reviewed": false,
+ "unofficial": true,
+ "schemes": {
+  "pm-kisan": {
+   "src": {
+    "name": "1158c10024",
+    "description": "af7f08f2b9",
+    "benefits": "6e4358b07d",
+    "notes": "f4f1251d3e",
+    "department": "3897b29137"
+   },
+   "name": "PM-KISAN",
+   "description": "জমি থাকা কৃষক পরিবারগুলোর জন্য সরাসরি আর্থিক সাহায্য।",
+   "benefits": "বছরে ₹6,000 তিনটি সমান কিস্তিতে সরাসরি ব্যাংক অ্যাকাউন্টে দেওয়া হয়।",
+   "notes": "বাদ পড়ার নিয়ম সহজ করা হয়েছে: সাংবিধানিক পদে থাকা ব্যক্তিরা, ডাক্তার, সিএ-র মতো পেশাদাররা এবং মাসে ₹10,000 বা তার বেশি পেনশন পাওয়া ব্যক্তিরাও এর আওতার বাইরে থাকবেন।",
+   "department": "কৃষি ও কৃষক কল্যাণ মন্ত্রক"
+  },
+  "pm-kmy": {
+   "src": {
+    "name": "994c9e3fe0",
+    "description": "242b8b5fdb",
+    "benefits": "2b827e4fef",
+    "department": "3897b29137"
+   },
+   "name": "প্রধানমন্ত্রী কিষাণ মানধন যোজনা (PM-KMY)",
+   "description": "ছোট ও প্রান্তিক কৃষকদের জন্য নিজের ইচ্ছায় টাকা জমিয়ে পেনশন পাওয়ার স্কিম।",
+   "benefits": "বয়স 60 বছর হওয়ার পর প্রতি মাসে নিশ্চিত ₹3,000 পেনশন; কৃষক যতটা টাকা দেয় সরকারও সমপরিমাণ টাকা জমা দেয়।",
+   "department": "কৃষি ও কৃষক কল্যাণ মন্ত্রক"
+  },
+  "pmfby": {
+   "src": {
+    "name": "7c1eebc704",
+    "description": "038ad29014",
+    "benefits": "47471c095b",
+    "notes": "59cfaac474",
+    "department": "3897b29137"
+   },
+   "name": "প্রধানমন্ত্রী ফসল বিমা যোজনা (PMFBY)",
+   "description": "প্রাকৃতিক দুর্যোগ, পোকা-মাকড় ও রোগের আক্রমণে ফসল নষ্ট হলে তার জন্য বিমা।",
+   "benefits": "বিজ্ঞপ্তি দেওয়া ফসলের জন্য খুব কম প্রিমিয়ামে বিমার সুরক্ষা (খরিফে 2%, রবিতে 1.5%, বাণিজ্যিক বা উদ্যানপালন ফসলে 5%)।",
+   "notes": "বর্গা চাষি ও ভাগচাষিরাও নাম লেখাতে পারবেন; আপনার রাজ্যে ফসল ও এলাকার নাম বিজ্ঞপ্তিতে থাকতে হবে।",
+   "department": "কৃষি ও কৃষক কল্যাণ মন্ত্রক"
+  },
+  "kcc": {
+   "src": {
+    "name": "c2bdeba42d",
+    "description": "a77fcd1e56",
+    "benefits": "83d59abdda",
+    "notes": "0daf2112bc",
+    "department": "1f6c4e8e4f"
+   },
+   "name": "কিষাণ ক্রেডিট কার্ড (KCC)",
+   "description": "কৃষক, মৎস্যজীবী এবং পশুপালকদের জন্য স্বল্পমেয়াদি ঋণের কার্ড।",
+   "benefits": "কম সুদে এবং জামানত ছাড়াই ফসলের লোন পাওয়া যায়, আর সময়ে টাকা শোধ করলে সুদের ওপর বাড়তি ছাড় মেলে।",
+   "notes": "60 বছরের বেশি বয়স হলে সহ-ধারীর প্রয়োজন হতে পারে। ঋণের সীমা ও সুদের ছাড় সময়ে সময়ে বদল করা হয়।",
+   "department": "আর্থিক পরিষেবা বিভাগ / আরবিআই"
+  },
+  "pm-kusum-b": {
+   "src": {
+    "name": "32ce39dae8",
+    "description": "ca757457ba",
+    "notes": "1745b1cf3d",
+    "department": "a6edb8e067"
+   },
+   "name": "PM-KUSUM (কম্পোনেন্ট B) – সোলার পাম্প",
+   "description": "আলাদা সোলার কৃষি পাম্পের জন্য অনুদান।",
+   "notes": "রাজ্যের নোডাল এজেন্সির মাধ্যমে কাজ হয়; রাজ্যের অংশ একেক জায়গায় একেক রকম।",
+   "department": "নবায়নযোগ্য শক্তি মন্ত্রক"
+  },
+  "soil-health-card": {
+   "src": {
+    "name": "71cf2d0b04",
+    "description": "bcaacf5f37",
+    "benefits": "6111ef5213",
+    "department": "3897b29137"
+   },
+   "name": "সয়েল হেলথ কার্ড স্কিম",
+   "description": "ফসল অনুযায়ী সার দেওয়ার পরামর্শ সহ বিনামূল্যে মাটি পরীক্ষা।",
+   "benefits": "আপনার জমির জন্য বিনামূল্যে মাটির পরীক্ষার রিপোর্ট ও সার দেওয়ার পরামর্শ।",
+   "department": "কৃষি ও কৃষক কল্যাণ মন্ত্রক"
+  },
+  "pmmsy": {
+   "src": {
+    "name": "970edefd18",
+    "description": "93bf02b085",
+    "benefits": "d7e53f4871",
+    "notes": "ca1aa3c6fe",
+    "department": "1623e6dcac"
+   },
+   "name": "প্রধানমন্ত্রী মৎস্য সম্পাদা যোজনা (PMMSY)",
+   "description": "মৎস্যজীবী ও মাছ চাষিদের নতুন মাছ চাষ শুরু করতে বা ব্যবসা বাড়াতে সাহায্য।",
+   "benefits": "অনুমোদিত মাছ চাষের প্রোজেক্টে 40% অনুদান (SC/ST/মহিলাদের জন্য 60%)।",
+   "notes": "মৎস্যজীবীরা সরাসরি সাহায্য পান (বিমা, জীবনযাত্রার সাহায্য); বাকিরা মাছ চাষের প্রোজেক্ট থাকলে এই সুবিধা পান।",
+   "department": "মৎস্য বিভাগ"
+  },
+  "nlm-entrepreneurship": {
+   "src": {
+    "name": "31f3025d45",
+    "description": "b6a5bd5a54",
+    "benefits": "9322cafdea",
+    "notes": "bace5ff62d",
+    "department": "684bd1f478"
+   },
+   "name": "ন্যাশনাল লাইভস্টক মিশন – এন্টারপ্রেনারশিপ",
+   "description": "মুরগি, ভেড়া/ছাগল, শূকর পালন এবং পশুর খাবারের ব্যবসার জন্য ক্যাপিটাল সাবসিডি বা অনুদান।",
+   "benefits": "অনুমোদিত পশুপালন প্রোজেক্টে 50% ক্যাপিটাল সাবসিডি (সর্বোচ্চ সীমার মধ্যে)।",
+   "notes": "ব্যক্তিবিশেষ, SHG, FPO এবং সমবায় সমিতি আবেদন করতে পারে।",
+   "department": "পশুপালন ও ডেয়ারি বিভাগ"
+  },
+  "ab-pmjay": {
+   "src": {
+    "name": "160b9f58db",
+    "description": "66cf8af600",
+    "benefits": "39b5f0d800",
+    "notes": "f7f29e6ce6",
+    "department": "7eb6e393ee"
+   },
+   "name": "Ayushman Bharat PM-JAY",
+   "description": "গরিব ও পিছিয়ে পড়া পরিবারগুলোর জন্য হাসপাতালে ক্যাশলেশ চিকিৎসার ব্যবস্থা।",
+   "benefits": "তালিকাভুক্ত হাসপাতালে প্রতি পরিবার প্রতি বছর ₹5 lakh পর্যন্ত স্বাস্থ্য বীমা।",
+   "notes": "SECC 2011 এবং রাজ্যের তালিকার ওপর ভিত্তি করে নাম ঠিক হয়। beneficiary.nha.gov.in ওয়েবসাইটে (আধার বা রেশন কার্ড নম্বর দিয়ে) আপনার পরিবারের নাম তালিকায় আছে কি না দেখে নিন।",
+   "department": "National Health Authority"
+  },
+  "ayushman-vay-vandana": {
+   "src": {
+    "name": "7ff0510598",
+    "notes": "4bf7dacec1",
+    "department": "7eb6e393ee"
+   },
+   "name": "Ayushman Vay Vandana Card",
+   "notes": "আধার কার্ড দেখে বয়স হিসাব করা হয়। CGHS/ECHS/CAPF-এর আওতায় থাকা মানুষদের যেকোনো একটি স্কিম বেছে নিতে হবে।",
+   "department": "National HealthAuthority"
+  },
+  "pmmvy": {
+   "src": {
+    "name": "7fa2432e1c",
+    "description": "39637fea38",
+    "benefits": "12ecb04858",
+    "notes": "76b1a2a0b6",
+    "department": "77aa63d354"
+   },
+   "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+   "description": "গর্ভবতী ও স্তন্যপান করান এমন মায়েদের জন্য আর্থিক সহায়তা।",
+   "benefits": "প্রথম সন্তানের জন্য ₹5,000; দ্বিতীয় সন্তান মেয়ে হলে ₹6,000।",
+   "notes": "দ্বিতীয় সন্তান মেয়ে হলেই কেবল টাকা পাওয়া যাবে। নিয়মিত সরকারি চাকরি বা PSU-তে কাজ করেন এমন মহিলারা এই সুবিধা পাবেন না।",
+   "department": "Ministry of Women & Child Development"
+  },
+  "jsy": {
+   "src": {
+    "name": "694073082c",
+    "description": "1c40d5bfb3",
+    "benefits": "94342a25d5",
+    "notes": "e48149de9f",
+    "department": "b29f13851b"
+   },
+   "name": "Janani Suraksha Yojana (JSY)",
+   "description": "হাসপাতালে গিয়ে সন্তান প্রসবের হার বাড়াতে নগদ আর্থিক সাহায্য।",
+   "benefits": "হাসপাতালে সন্তান প্রসবের জন্য নগদ আর্থিক সাহায্য (রাজ্য এবং গ্রামীণ বা শহুরে এলাকার ওপর ভিত্তি করে টাকার পরিমাণ আলাদা হয়)।",
+   "notes": "যেসব রাজ্যে স্বাস্থ্য পরিষেবা অপেক্ষাকৃত ভালো, সেখানে কেবল BPL/SC/ST মহিলারাই এই সুবিধা পান; আর যেসব রাজ্যে পরিষেবা অপেক্ষাকৃত কম ভালো, সেখানে সরকারি হাসপাতালে সন্তান প্রসব করলে সব মহিলারাই এই সুবিধা পান।",
+   "department": "Ministry of Health & Family Welfare"
+  },
+  "apy": {
+   "src": {
+    "name": "fbaa680654",
+    "description": "20bcef6556",
+    "notes": "17f027677d",
+    "department": "fb3baabdbf"
+   },
+   "name": "Atal Pension Yojana (APY)",
+   "description": "প্রধানত অসংগঠিত ক্ষেত্রের শ্রমিকদের জন্য নিশ্চিত পেনশন স্কিম।",
+   "notes": "ইনকাম ট্যাক্স দেন এমন কেউ APY-তে যোগ দিতে পারবেন না (Oct 2022 থেকে কার্যকর)।",
+   "department": "PFRDA / Ministry of Finance"
+  },
+  "pm-sym": {
+   "src": {
+    "name": "188f591fe1",
+    "description": "6a5c8020ce",
+    "notes": "18cf69ebd3",
+    "department": "315cd31fe9"
+   },
+   "name": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+   "description": "কম মাসিক আয়ের অসংগঠিত শ্রমিকদের জন্য পেনশন স্কিম।",
+   "notes": "শ্রমিকের নিজের মাসিক আয় ₹15,000-এর মধ্যে হতে হবে; এক্ষেত্রে পরিবারের আয়কেই এর মাপকাঠি হিসেবে ধরা হয়।",
+   "department": "Ministry of Labour & Employment"
+  },
+  "eshram": {
+   "src": {
+    "name": "4eee5e1213",
+    "description": "70f02463a8",
+    "benefits": "ec49b30370",
+    "department": "315cd31fe9"
+   },
+   "name": "e-Shram Card",
+   "description": "অসংগঠিত শ্রমিকদের জাতীয় তথ্যভাণ্ডারে নাম নথিভুক্তকরণ; এর মাধ্যমে তারা বিভিন্ন কল্যাণমূলক প্রকল্পের সঙ্গে যুক্ত হন।",
+   "benefits": "অসংগঠিত শ্রমিকদের জন্য ইউনিভার্সাল অ্যাকাউন্ট নম্বর (UAN) এবং এর সাথে যুক্ত স্কিমগুলোর সুবিধা পাওয়ার সুযোগ।",
+   "department": "Ministry of Labour & Employment"
+  },
+  "pmsby": {
+   "src": {
+    "name": "8bb5dbc85e",
+    "description": "49bccc2314",
+    "benefits": "5636d5cd3b",
+    "notes": "7ef9435fdc",
+    "department": "b3cd30fe08"
+   },
+   "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+   "description": "খুব কম খরচে দুর্ঘটনাজনিত মৃত্যু ও অক্ষমতার বীমা।",
+   "benefits": "বছরে মাত্র ₹20-র বিনিময়ে ₹2 lakh-এর দুর্ঘটনা বীমা (আংশিক অক্ষমতার জন্য ₹1 lakh)।",
+   "notes": "সেভিংস ব্যাঙ্ক অ্যাকাউন্ট বা পোস্ট অফিসে অ্যাকাউন্ট থাকা জরুরি।",
+   "department": "Department of Financial Services"
+  },
+  "pmjjby": {
+   "src": {
+    "name": "17c4d00038",
+    "description": "fd414ee970",
+    "benefits": "eb1b94119a",
+    "notes": "212b0c9e3c",
+    "department": "b3cd30fe08"
+   },
+   "name": "প্রধানমন্ত্রী জীবন জ্যোতি বীমা যোজনা (PMJJBY)",
+   "description": "খুব কম খরচে জীবনের বীমা।",
+   "benefits": "বছরে ₹436 দিলে ₹2 lakh টাকার জীবন বীমা কভার পাওয়া যায়।",
+   "notes": "যদি 50 বছর বয়স হওয়ার আগে যোগ দেন, তবে এই বীমা 55 বছর বয়স পর্যন্ত চলতে পারে।",
+   "department": "Department of Financial Services"
+  },
+  "pmjdy": {
+   "src": {
+    "name": "8a257c4164",
+    "description": "19e9b0a0cc",
+    "benefits": "f8b231dfc7",
+    "notes": "5d8354e967",
+    "department": "b3cd30fe08"
+   },
+   "name": "প্রধানমন্ত্রী জন ধন যোজনা (PMJDY)",
+   "description": "সবার জন্য শূন্য ব্যালেডেন্সের সাধারণ ব্যাঙ্ক অ্যাকাউন্ট।",
+   "benefits": "শূন্য ব্যালেন্সের অ্যাকাউন্ট, সাথে RuPay ডেবিট কার্ড, অ্যাক্সিডেন্ট কভার এবং ওভারড্রাফট সুবিধা।",
+   "notes": "10 বছর বা তার বেশি বয়সের ছোটরাও অভিভাবকের সাহায্যে অ্যাকাউন্ট খুলতে পারে।",
+   "department": "Department of Financial Services"
+  },
+  "pm-old-age-pension": {
+   "src": {
+    "name": "9116c1e981",
+    "description": "7e79bd5b62",
+    "benefits": "0f29f955fe",
+    "notes": "acc17cebc7",
+    "department": "dde71d6a61"
+   },
+   "name": "প্রধানমন্ত্রী বৃদ্ধাবস্থা পেনশন যোজনা (আগে নাম ছিল IGNOAPS)",
+   "description": "BPL পরিবারের বয়স্ক মানুষদের জন্য বার্ধক্য পেনশন।",
+   "benefits": "কেন্দ্র থেকে মাসে ₹200 পেনশন (60–79 বছর বয়সীদের জন্য) এবং মাসে ₹500 পেনশন (80 বা তার বেশি বয়সীদের জন্য); বেশিরভাগ রাজ্য সরকার এর সাথে আরও কিছু টাকা যোগ করে দেয়।",
+   "notes": "Oct 2026-এ নাম বদলে 'ইন্দিরা গান্ধী ন্যাশনাল ওল্ড এজ পেনশন স্কিম' থেকে এটি করা হয়েছে। আপনার রাজ্যের সমাজ কল্যাণ দপ্তরের মাধ্যমে আবেদন করুন।",
+   "department": "Ministry of Rural Development (NSAP)"
+  },
+  "ignwps": {
+   "src": {
+    "name": "a11ee30526",
+    "description": "8802ad9671",
+    "benefits": "8467d37abe",
+    "department": "dde71d6a61"
+   },
+   "name": "ইন্দিরা গান্ধী ন্যাশনাল উইডো পেনশন স্কিম (IGNWPS)",
+   "description": "BPL পরিবারের বিধবা মহিলাদের জন্য পেনশন।",
+   "benefits": "কেন্দ্র থেকে মাসে ₹300 পেনশন (80 বছর বা তার বেশি বয়সীদের জন্য ₹500); রাজ্যগুলো নিজেদের মতো করে এর সাথে আরও টাকা যোগ করে।",
+   "department": "Ministry of Rural Development (NSAP)"
+  },
+  "igndps": {
+   "src": {
+    "name": "3f2dc743a8",
+    "description": "b8dc8fcf14",
+    "benefits": "8467d37abe",
+    "department": "dde71d6a61"
+   },
+   "name": "ইন্দিরা গান্ধী ন্যাশনাল ডিসেবিলিটি পেনশন স্কিম (IGNDPS)",
+   "description": "BPL পরিবারের গুরুতর শারীরিক প্রতিবন্ধকতাযুক্ত ব্যক্তিদের জন্য পেনশন।",
+   "benefits": "কেন্দ্র থেকে মাসে ₹300 পেনশন (80 বছর বা তার বেশি বয়সীদের জন্য ₹500); রাজ্যগুলো নিজেদের মতো করে এর সাথে আরও টাকা যোগ করে।",
+   "department": "Ministry of Rural Development (NSAP)"
+  },
+  "rashtriya-vayoshri": {
+   "src": {
+    "name": "a742838946",
+    "description": "84608ef749",
+    "benefits": "9264aa3479",
+    "notes": "8e83dde603",
+    "department": "c5084608d8"
+   },
+   "name": "রাষ্ট্রীয় বায়োশ্রী যোজনা",
+   "description": "বয়স্ক নাগরিকদের জন্য বিনামূল্যে হাঁটার লাঠি বা চশমার মতো সাহায্যকারী সরঞ্জাম।",
+   "benefits": "বিনামূল্যে হাঁটার লাঠি, শোনার যন্ত্র, চশমা, হুইলচেয়ার এবং কৃত্রিম দাঁত দেওয়া হয়।",
+   "notes": "মাসে আয় হতে হবে ₹15,000 এর মধ্যে, অথবা BPL কার্ড থাকতে হবে।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "scss": {
+   "src": {
+    "name": "b31f7133ec",
+    "description": "2b180561b5",
+    "benefits": "c2befb0f00",
+    "notes": "6594023d66",
+    "department": "520d7d6705"
+   },
+   "name": "সিনিয়র সিটিজেনস সেভিংস স্কিম (SCSS)",
+   "description": "বয়স্ক নাগরিকদের জন্য সরকার সমর্থিত সঞ্চয় প্রকল্প।",
+   "benefits": "ফিক্সড ডিপোজিটের মতো সঞ্চয়, যাতে সরকার নির্ধারিত সুদের হার পাওয়া যায় (প্রতি তিন মাস অন্তর বদলায়), এবং প্রতি তিন মাস অন্তর সুদ দেওয়া হয়।",
+   "notes": "অবসরপ্রাপ্ত ডিফেন্স কর্মীরা 50 বছর বয়স থেকে এবং অন্য অবসরপ্রাপ্তরা 55 বছর বয়স থেকে এই প্রকল্পে যোগ দিতে পারেন (অবসর নেওয়ার 1 মাসের মধ্যে)।",
+   "department": "Ministry of Finance (Post Office / banks)"
+  },
+  "pmgkay": {
+   "src": {
+    "name": "180da2d2a4",
+    "description": "2b762977be",
+    "benefits": "cd0b0e8e57",
+    "notes": "2c23467117",
+    "department": "a8e0de27bc"
+   },
+   "name": "PM গরিব কল্যাণ অন্ন যোজনা (PMGKAY)",
+   "description": "National Food Security Act-এর আওতায় থাকা পরিবারগুলোর জন্য বিনামূল্যে খাদ্যশস্য।",
+   "benefits": "প্রতি মাসে প্রতি ব্যক্তিকে 5 kg বিনামূল্যে খাদ্যশস্য দেওয়া হয় (অন্ত্যোদয় পরিবারের জন্য 35 kg)।",
+   "notes": "আপনার NFSA (প্রায়োরিটি বা অন্ত্যোদয়) রেশন কার্ড থাকতে হবে।",
+   "department": "Department of Food & Public Distribution"
+  },
+  "pmuy": {
+   "src": {
+    "name": "30d81b5157",
+    "description": "2bad1de485",
+    "benefits": "1f6718a43f",
+    "department": "e7284ed21a"
+   },
+   "name": "প্রধানমন্ত্রী উজ্জ্বল যোজনা (PMUY)",
+   "description": "গরীব পরিবারের মহিলাদের জন্য ফ্রি LPG গ্যাস কানেকশন।",
+   "benefits": "নিরাপত্তা জ্যামানত বা ডিপোজিট ছাড়া LPG কানেকশন, প্রথম সিলিন্ডার রিফিল এবং গ্যাস ওভেন ফ্রি; রিফিলের ওপর সাবসিডি।",
+   "department": "পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস মন্ত্রক"
+  },
+  "pmay-u-2": {
+   "src": {
+    "name": "1732ec07c3",
+    "description": "0b9d0d1f83",
+    "benefits": "3b6df8b0df",
+    "notes": "a03c506d85",
+    "department": "770a7fefec"
+   },
+   "name": "Pradhan Mantri Awas Yojana – Urban 2.0",
+   "description": "শহরের EWS, LIG এবং MIG পরিবারের বাড়ি তৈরি, কেনা বা ভাড়া নেওয়ার জন্য সাহায্য।",
+   "benefits": "বাড়ি তৈরির আর্থিক সাহায্য, সাশ্রয়ী মূল্যে আবাসন বা হোম লোনের সুদের ওপর সর্বোচ্চ ₹1.80 lakh পর্যন্ত সাবসিডি।",
+   "notes": "বার্ষিক আয় EWS-দের ক্ষেত্রে সর্বোচ্চ ₹3 lakh, LIG-দের ₹3–6 lakh এবং MIG-দের ₹6–9 lakh। কোন ক্যাটাগরির সুবিধা আপনি পাবেন তা আপনার আয়ের ওপর নির্ভর করে।",
+   "department": "আবাসন ও শহরাঞ্চল বিষয়ক মন্ত্রক"
+  },
+  "pmay-g": {
+   "src": {
+    "name": "75723e11c8",
+    "description": "eb3cc5c0e2",
+    "benefits": "0963878e56",
+    "notes": "510f562496",
+    "department": "85a8c330eb"
+   },
+   "name": "প্রধানমন্ত্রী আবাস যোজনা – গ্রামীণ",
+   "description": "পাকা বাড়ি নেই এমন গ্রামীণ পরিবারগুলিকে পাকা বাড়ি তৈরির সাহায্য।",
+   "benefits": "বাড়ি তৈরির জন্য সমতল এলাকায় ₹1.20 lakh এবং পাহাড়ি বা দুর্গম এলাকায় ₹1.30 lakh, সাথে শৌচাগার তৈরির সাহায্য।",
+   "notes": "pmayg.nic.in ওয়েবসাইটে গিয়ে আবাস তালিকায় আপনার নাম দেখে নিন। SECC 2011 এবং আবাস প্লাস (Awaas+) সার্ভের তালিকা থেকে সুবিধাভোগী বাছা হয়।",
+   "department": "গ্রামোন্নয়ন মন্ত্রক"
+  },
+  "pm-surya-ghar": {
+   "src": {
+    "name": "dac90336f2",
+    "description": "d82d67608d",
+    "notes": "b775d61379",
+    "department": "a6edb8e067"
+   },
+   "name": "PM সূর্য ঘর: মুফ্ত বিজলি যোজনা",
+   "description": "নিজের বাড়িতে ছাদ বা রুফটপে সোলার লাগানোর জন্য সাবসিডি।",
+   "notes": "বাড়ির ছাদ উপযুক্ত হতে হবে এবং সঠিক বিদ্যুৎ সংযোগ থাকতে হবে।",
+   "department": "নবায়নযোগ্য ও গ্রিন এনার্জি মন্ত্রক"
+  },
+  "ssy": {
+   "src": {
+    "name": "0ea81dd2f7",
+    "description": "55c953bcab",
+    "benefits": "47e2679250",
+    "notes": "ef9c7d5edf",
+    "department": "520d7d6705"
+   },
+   "name": "সুকন্যা সমৃদ্ধি যোজনা (SSY)",
+   "description": "কন্যা সন্তানদের জন্য বেশি সুদের ছোট সঞ্চয় অ্যাকাউন্ট।",
+   "benefits": "সরকার নির্ধারিত সুদে ট্যাক্স-মুক্ত সঞ্চয়; বছরে সর্বনিম্ন ₹250 থেকে সর্বোচ্চ ₹1.5 lakh পর্যন্ত জমা দেওয়া যায়।",
+   "notes": "মেয়ের বয়স 10 বছর হওয়ার আগেই অ্যাকাউন্ট খুলতে হবে। বাবা-মা বা অভিভাবক অ্যাকাউন্ট খুলবেন; মেয়ের তথ্য দিয়ে প্রোফাইল তৈরি করতে হবে।",
+   "department": "অর্থ মন্ত্রক (পোস্ট অফিস / ব্যাঙ্ক)"
+  },
+  "nps-vatsalya": {
+   "src": {
+    "name": "3d3645e245",
+    "description": "6c6b4f34ce",
+    "benefits": "124314e08c",
+    "notes": "5b3033ccc0",
+    "department": "ddf794cdf5"
+   },
+   "name": "NPS বাৎসল্য",
+   "description": "শিশুদের জন্য বাবা-মায়ের খোলা পেনশন সঞ্চয় অ্যাকাউন্ট।",
+   "benefits": "শিশুর জন্য দীর্ঘমেয়াদী NPS অ্যাকাউন্ট; 18 বছর বয়সে এটি সাধারণ NPS অ্যাকাউন্টে বদলে যায়।",
+   "notes": "বাবা-মা বা অভিভাবক এটি খুলবেন। প্রোফাইলে শিশুর ডিটেইলস বা তথ্য দিতে হবে।",
+   "department": "PFRDA"
+  },
+  "day-nrlm": {
+   "src": {
+    "name": "1d87734910",
+    "description": "b8d193f240",
+    "benefits": "784eb1806a",
+    "notes": "f81d66483a",
+    "department": "85a8c330eb"
+   },
+   "name": "DAY-NRLM (স্বয়ংসহায়ক দল বা SHG)",
+   "description": "ঋণ এবং জীবিকার সুযোগ করে দিতে গ্রামের গরীব মহিলাদের নিয়ে স্বয়ংসহায়ক দল গঠন করা।",
+   "benefits": "SHG-র মাধ্যমে রিভলভিং ফান্ড, কমিউনিটি ইনভেস্টমেন্ট ফান্ড এবং কম সুদে ব্যাঙ্ক লোন দেওয়া হয়।",
+   "notes": "গ্রামের SHG বা ব্লক মিশন অফিসের মাধ্যমে যুক্ত হন। লাখপতি দিদি (Lakhpati Didi) সাহায্য এই SHG-গুলির মাধ্যমেই দেওয়া হয়।",
+   "department": "গ্রামোন্নয়ন মন্ত্রক"
+  },
+  "pm-poshan": {
+   "src": {
+    "name": "1549f44d7b",
+    "description": "8823c7f99f",
+    "benefits": "d12cf35d6c",
+    "notes": "01f7110f24",
+    "department": "990c2e60ff"
+   },
+   "name": "PM পোষণ (মিড-ডে মিল)",
+   "description": "সরকারি এবং সরকার-সমর্থিত স্কুলের বাচ্চাদের জন্য ফ্রি গরম দুপুরের খাবার।",
+   "benefits": "প্রতিটি স্কুল খোলার দিনে পুষ্টিকর ফ্রি খাবার।",
+   "notes": "শুধুমাত্র সরকারি এবং সরকারি অনুদানপ্রাপ্ত স্কুলেই (এবং বালবাটিকাতে) প্রযোজ্য।",
+   "department": "শিক্ষা মন্ত্রক"
+  },
+  "vb-g-ram-g": {
+   "src": {
+    "name": "35e680ad11",
+    "description": "499442246a",
+    "benefits": "679c04033b",
+    "notes": "2539541f2e",
+    "department": "85a8c330eb"
+   },
+   "name": "VB-G RAM G",
+   "description": "যsরা হাতে কলমে সাধারণ কাজ করতে চান, সেই গ্রামীণ পরিবারগুলোর জন্য কাজের গ্যারান্টি।",
+   "benefits": "প্রতি পরিবারকে বছরে কাজের বিনিময়ে টাকা দেওয়া হবে, প্রতি বছর সর্বোচ্চ 125 দিন, জাতীয় সর্বনিম্ন মজুরি অনুযায়ী।",
+   "notes": "1 July 2026 থেকে MGNREGA-র বদলে এটি এসেছে। চাষের মরশুমের সময়ে কাজ বন্ধ থাকে।",
+   "department": "গ্রম উন্নয়ন মন্ত্রক"
+  },
+  "pm-internship": {
+   "src": {
+    "name": "4b3be3cfb8",
+    "description": "5cd1de2192",
+    "benefits": "8d7f5bc322",
+    "notes": "8f6545b0ab",
+    "department": "24a400d326"
+   },
+   "name": "Prime Minister's Internship Scheme (PMIS)",
+   "description": "দেশের বড় বড় কোম্পানিতে 12 মাসের স্যালারিযুক্ত ইন্টার্নশিপ।",
+   "benefits": "12 মাসের ইন্টার্নশিপ চলাকালীন প্রতি মাসে হাতখরচ (স্টিপেন্ড), এককালীন টাকা এবং ইনস্যুরেন্স সুবিধা।",
+   "notes": "April 2026 থেকে নিয়ম: ফাইনাল ইয়ারের শিক্ষার্থীরা (যাদের কলেজ থেকে NOC আছে) 18–25 বছর বয়সের মধ্যে আবেদন করতে পারবেন; অন্যদের বয়স 21–24 হতে হবে। IIT/IIM/IISER পাশ করা ছাত্রছাত্রী এবং CA/CS/MBBS/MBA/মাস্টার্স ডিগ্রিধারীরা আবেদন করতে পারবেন না। পরিবারের প্রতিটি সদস্যের (নিজের, বাবা-মার, স্বামী বা স্ত্রীর) আয়ের একটা নির্দিষ্ট সীমা আছে।",
+   "department": "কর্পোরেট বিষয়ক মন্ত্রক"
+  },
+  "pmkvy": {
+   "src": {
+    "name": "72aac82d3a",
+    "description": "5ae0c7ef68",
+    "benefits": "48abab7e9f",
+    "notes": "b1a4b41503",
+    "department": "6cb81d1893"
+   },
+   "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+   "description": "ফ্রিতে কম দিনের কাজের ট্রেনিং এবং সার্টিফিকেট।",
+   "benefits": "কাজে লাগার মতো ট্রেনিং একদম ফ্রি, সার্টিফিকেট এবং চাকরি পাওয়ার ক্ষেত্রে সাহায্য।",
+   "notes": "যাঁরা আগে থেকেই কাজ জানেন, তাঁদের জন্য Recognition of Prior Learning (RPL)-এর ব্যবস্থা আছে।",
+   "department": "দক্ষতা বিকাশ এবং উদ্যোক্তা মন্ত্রক"
+  },
+  "ddu-gky": {
+   "src": {
+    "name": "a3d5e0bb52",
+    "description": "cf4890ae24",
+    "benefits": "f22a456222",
+    "notes": "3dc2d301ec",
+    "department": "85a8c330eb"
+   },
+   "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+   "description": "গ্রামের গরিব তরুণ-তরুণীদের কাজের সুযোগ পাওয়ার উপযোগী ট্রেনিং।",
+   "benefits": "থাকা-খাওয়ার ব্যবস্থাসহ বা ছাড়া, একদম ফ্রি ট্রেনিং এবং ট্রেনিং শেষে চাকরি পাওয়ার নিশ্চিত সাহায্য।",
+   "notes": "মহিলা, SC, ST, PwD এবং অন্যান্য বিশেষ গোষ্ঠীর ক্ষেত্রে সর্বোচ্চ বয়স 45 বছর।",
+   "department": "গ্রাম উন্নয়ন মন্ত্রক"
+  },
+  "naps": {
+   "src": {
+    "name": "adf7c794fa",
+    "description": "25d576b268",
+    "benefits": "f288cc0ddb",
+    "notes": "e617a2434d",
+    "department": "6cb81d1893"
+   },
+   "name": "National Apprenticeship Promotion Scheme (NAPS)",
+   "description": "কোম্পানিতে কাজ শেখার সাথে টাকা পাওয়ার সুযোগ, যার একটা অংশ সরকার দেয়।",
+   "benefits": "কাজ শেখার সময়ে প্রতি মাসে স্টাইপেন্ড, যার একটা অংশ সরকার দেয়।",
+   "notes": "বিপদজনক কাজের ক্ষেত্রে ন্যূনতম বয়স 18 বছর।",
+   "department": "দক্ষতা বিকাশ এবং উদ্যোক্তা মন্ত্রক"
+  },
+  "pm-svanidhi": {
+   "src": {
+    "name": "d2d6b9ffea",
+    "description": "871c677024",
+    "benefits": "472e443402",
+    "notes": "dc61aa52b2",
+    "department": "770a7fefec"
+   },
+   "name": "PM SVANidhi",
+   "description": "রাস্তার বিক্রেতাদের জন্য কোনো বন্ধক ছাড়াই ব্যবসা শুরু বা চালানোর লোন।",
+   "benefits": "প্রথমে ₹15,000 পর্যন্ত লোন, তারপর ₹25,000, এবং পরে ₹50,000 পর্যন্ত লোন পাওয়া যায়; 7% সুদে ছাড়, ডিজিটাল ক্যাশব্যাক এবং দ্বিতীয় লোন শোধ করার পর UPI-যুক্ত RuPay ক্রেডিট কার্ড পাওয়া যায়।",
+   "notes": "Aug 2025-এ এটি নতুনভাবে সাজানো হয়েছে এবং এর মেয়াদ 31 March 2030 পর্যন্ত বাড়ানো হয়েছে।",
+   "department": "আবাসন এবং শহুরে বিষয়ক মন্ত্রক"
+  },
+  "pm-vishwakarma": {
+   "src": {
+    "name": "ad66e30f49",
+    "description": "9001e6bff9",
+    "benefits": "85c2733447",
+    "notes": "80a12909f5",
+    "department": "cc91d3a0b5"
+   },
+   "name": "PM Vishwakarma",
+   "description": "18 ধরনের কাজের সাথে যুক্ত সনাতনী কারিগর ও শিল্পীদের সাহায্য করা।",
+   "benefits": "স্বীকৃতিপত্র, টুল কেনার জন্য ₹15,000 সাহায্য, স্টিপেন্ডসহ কাজের প্রশিক্ষণ, এবং কোনো গ্যারান্টি ছাড়া 5% সুদে লোন (₹1 lakh + ₹2 lakh)।",
+   "notes": "প্রতি পরিবার থেকে মাত্র একজনই এই সুবিধা পাবেন; তালিকাভুক্ত 18টি কাজের কোনো একটির সাথে যুক্ত থাকতে হবে (যেমন ছুতোর, কুমোর, দর্জি ইত্যাদি)।",
+   "department": "MSME মন্ত্রক"
+  },
+  "mudra": {
+   "src": {
+    "name": "1fccd73d26",
+    "description": "c13cad0944",
+    "benefits": "33f15f98aa",
+    "notes": "b023c403d2",
+    "department": "b3cd30fe08"
+   },
+   "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+   "description": "কৃষি ছাড়া অন্য ছোট ও কুটির ব্যবসার জন্য কোনো বন্ধক ছাড়াই লোন।",
+   "benefits": "লোন: শিশু লোন সর্বোচ্চ ₹50,000 পর্যন্ত, কিশোর লোন সর্বোচ্চ ₹5 lakh পর্যন্ত, তরুণ লোন সর্বোচ্চ ₹10 lakh পর্যন্ত, তরুণ প্লাস লোন সর্বোচ্চ ₹20 lakh পর্যন্ত।",
+   "notes": "তরুণ প্লাস লোন কেবল তাঁরাই পাবেন যাঁরা আগের তরুণ লোন শোধ করে দিয়েছেন।",
+   "department": "অর্থ মন্ত্রক (আর্থিক পরিষেবা বিভাগ)"
+  },
+  "stand-up-india": {
+   "src": {
+    "name": "c487baeb2f",
+    "description": "cd289ea6cc",
+    "benefits": "57f63088e4",
+    "notes": "e30d16e71a",
+    "department": "d7c9dc9242"
+   },
+   "name": "Stand-Up India",
+   "description": "নতুন ব্যবসা শুরু করার জন্য SC/ST এবং মহিলাদের জন্য ব্যাঙ্ক লোন।",
+   "benefits": "নতুন ব্যবসায় (greenfield enterprise) ₹10 lakh থেকে ₹1 crore পর্যন্ত কম্পোজিট লোন।",
+   "notes": "তৈরি করা, সার্ভিস, কেনাবেচা বা কৃষি-সংক্রান্ত কাজে প্রথমবারের জন্য (greenfield) নতুন ব্যবসা শুরু করতে হবে।",
+   "department": "Department of Financial Services / SIDBI"
+  },
+  "pmegp": {
+   "src": {
+    "name": "471d538a00",
+    "description": "0cd26d8bb6",
+    "benefits": "a6011980c4",
+    "notes": "2465c54ad9",
+    "department": "6fe9b8127c"
+   },
+   "name": "PM Employment Generation Programme (PMEGP)",
+   "description": "নতুন ছোট ব্যবসা বা micro-enterprise শুরু করার জন্য লোনের ওপর সাবসিডি।",
+   "benefits": "প্রজেক্ট খরচের 15–35% মার্জিন মানি সাবসিডি (গ্রামাঞ্চল এবং বিশেষ ক্যাটাগরির জন্য বেশি)।",
+   "notes": "₹10 lakh-এর বেশি খরচের প্রজেক্ট (তৈরি করা) / ₹5 lakh-এর বেশি খরচের প্রজেক্টের (সার্ভিস) জন্য ক্লাস 8 পাস হতে হবে।",
+   "department": "Ministry of MSME / KVIC"
+  },
+  "udid": {
+   "src": {
+    "name": "544177eb92",
+    "description": "b275db6af4",
+    "benefits": "759d88ddf7",
+    "department": "7ca2f3cd87"
+   },
+   "name": "Unique Disability ID (UDID) Card",
+   "description": "পুরো দেশের জন্য একটাই প্রতিবন্ধী সার্টিফিকেট এবং ID কার্ড।",
+   "benefits": "সারা দেশে মান্য প্রতিবন্ধী সার্টিফিকেট এবং ID, যা সব প্রতিবন্ধী সুবিধার জন্য ব্যবহার করা হয়।",
+   "department": "Department of Empowerment of PwD"
+  },
+  "adip": {
+   "src": {
+    "name": "749c8197b4",
+    "description": "7a1f28b2d7",
+    "benefits": "4cdc2c2360",
+    "department": "7ca2f3cd87"
+   },
+   "name": "ADIP Scheme (Aids & Appliances for PwD)",
+   "description": "প্রতিবন্ধী ব্যক্তিদের জন্য বিনামূল্যে বা কম দামে সহায়ক সরঞ্জাম ও যন্ত্রাংশ।",
+   "benefits": "বিনামূল্যে সহায়ক যন্ত্র (মাসিক আয় ≤ Rs 22,500 হলে 100%; মাসিক আয় Rs 30,000 পর্যন্ত হলে 50%)।",
+   "department": "Department of Empowerment of PwD"
+  },
+  "pre-matric-pwd": {
+   "src": {
+    "name": "73017fe921",
+    "description": "078e23c0c5",
+    "benefits": "13ddce6c00",
+    "department": "7ca2f3cd87"
+   },
+   "name": "Pre-Matric Scholarship for Students with Disabilities",
+   "description": "ক্লাস 9–10 এ পড়ুয়া প্রতিবন্ধী শিক্ষার্থীদের জন্য স্কলারশিপ।",
+   "benefits": "মাসিক হাতখরচ বা মেইনটেন্যান্স অ্যালাউন্স এবং বই ও প্রতিবন্ধকতার জন্য ভাতা।",
+   "department": "Department of Empowerment of PwD"
+  },
+  "post-matric-pwd": {
+   "src": {
+    "name": "dc6e1840ea",
+    "description": "f43ec69e65",
+    "benefits": "b485ef750d",
+    "department": "7ca2f3cd87"
+   },
+   "name": "Post-Matric Scholarship for Students with Disabilities",
+   "description": "ক্লাস 11 থেকে PhD পর্যন্ত পড়ুয়া প্রতিবন্ধী শিক্ষার্থীদের জন্য স্কলারশিপ।",
+   "benefits": "মেইনটেন্যান্স অ্যালাউন্স, ফি ফেরত বা রিমম্বার্সমেন্ট এবং প্রতিবন্ধকতা-ভিত্তিক ভাতা।",
+   "department": "Department of Empowerment of PwD"
+  },
+  "smile-transgender": {
+   "src": {
+    "name": "eb66020699",
+    "description": "4acf5e5a15",
+    "benefits": "40eb6bf01a",
+    "notes": "95ce498df2",
+    "department": "c5084608d8"
+   },
+   "name": "SMILE – Support for Transgender Persons",
+   "description": "ট্রান্সজেন্ডার ব্যক্তিদের কল্যাণ ও পুনর্বাসনের জন্য সাহায্য।",
+   "benefits": "স্কলারশিপ, ট্রেনিং, থাকার জায়গা (Garima Greh), এবং ন্যাশনাল পোর্টালের মাধ্যমে স্বাস্থ্য বীমা।",
+   "notes": "আগে ন্যাশনাল পোর্টাল থেকে আপনার ট্রান্সজেন্ডার সার্টিফিকেট এবং ID কার্ড বানিয়ে নিন।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "post-matric-sc": {
+   "src": {
+    "name": "2198bcacf7",
+    "description": "96fa95f3e7",
+    "benefits": "3779b85081",
+    "department": "c5084608d8"
+   },
+   "name": "Post-Matric Scholarship for SC Students",
+   "description": "ক্লাস 11 থেকে PhD পর্যন্ত SC শিক্ষার্থীদের জন্য স্কলারশিপ।",
+   "benefits": "সমস্ত আবশ্যিক ফি এবং পড়াশোনার খরচ, যা DBT-র মাধ্যমে দেওয়া হয়।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "pre-matric-sc": {
+   "src": {
+    "name": "74a1194621",
+    "benefits": "55feb1f75e",
+    "department": "c5084608d8"
+   },
+   "name": "Pre-Matric Scholarship for SC Students (Class 9–10)",
+   "benefits": "বছরে ₹3,500 (স্কুলে আসা-য যাওয়া করা পড়ুয়াদের জন্য) অথবা ₹7,000 (হোস্টেলে থাকা পড়ুয়াদের জন্য) এবং সাথে বাড়তি অনুদান।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "post-matric-st": {
+   "src": {
+    "name": "26b9edf332",
+    "benefits": "ee2c35aa32",
+    "department": "55ad0999f0",
+    "description": "74cb1bac60"
+   },
+   "name": "Post-Matric Scholarship for ST Students",
+   "benefits": "পড়ার খরচ ফেরত দেওয়া এবং হাতখরচ দেওয়া।",
+   "department": "Ministry of Tribal Affairs",
+   "description": "ক্লাস 11 থেকে PhD পর্যন্ত ST শিক্ষার্থীদের জন্য স্কলারশিপ।"
+  },
+  "pre-matric-st": {
+   "src": {
+    "name": "ca332e5079",
+    "department": "55ad0999f0",
+    "description": "7e9fd57f79",
+    "benefits": "0984a9abe1"
+   },
+   "name": "Pre-Matric Scholarship for ST Students (Class 9–10)",
+   "department": "Ministry of Tribal Affairs",
+   "description": "ক্লাস 9 এবং 10 এর ST শিক্ষার্থীদের জন্য স্কলারশিপ।",
+   "benefits": "10 মাসের জন্য মাসিক স্কলারশিপ (হোস্টেলে থাকakাদের জন্য বেশি)।"
+  },
+  "pm-yasasvi-post": {
+   "src": {
+    "name": "4351e9939d",
+    "description": "f11c9d116e",
+    "benefits": "7eb3872ed4",
+    "notes": "aec44bba82",
+    "department": "c5084608d8"
+   },
+   "name": "PM YASASVI Post-Matric Scholarship (OBC/EBC/DNT)",
+   "description": "OBC, EBC এবং DNT পড়ুয়াদের জন্য পোস্ট-ম্যাট্রিক স্কলারশিপ।",
+   "benefits": "হাতখরচ এবং পড়ার খরচ ফেরত (রাজ্যের নিয়ম অনুযায়ী)।",
+   "notes": "EBC (দরিদ্র জেনারেল) এবং DNT পড়ুয়ারাও এই সুবিধা পাবে; এই অ্যাপে এরা আলাদা কোনো ক্যাটাগরি নয়।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "pm-yasasvi-pre": {
+   "src": {
+    "name": "131971aa44",
+    "benefits": "8140f0a8c9",
+    "department": "c5084608d8",
+    "description": "817e42d523"
+   },
+   "name": "PM YASASVI Pre-Matric Scholarship (OBC/EBC/DNT, Class 9–10)",
+   "benefits": "বছরে ₹4,000 স্কলারশিপ।",
+   "department": "Ministry of Social Justice & Empowerment",
+   "description": "ক্লাস 9-10 এর OBC, EBC এবং DNT শিক্ষার্থীদের জন্য প্রি-ম্যাট্রিক স্কলারশিপ।"
+  },
+  "top-class-sc": {
+   "src": {
+    "name": "754bd00a26",
+    "description": "30fcf25653",
+    "benefits": "f6de4de36c",
+    "notes": "6825cfbcd2",
+    "department": "c5084608d8"
+   },
+   "name": "Scholarship for Top Class Education for SC Students",
+   "description": "তালিকায় থাকা নামী প্রতিষ্ঠানে (IIT, IIM, NIT, AIIMS ইত্যাদি) পড়া SC পড়ুয়াদের সম্পূর্ণ খরচ দেওয়া হয়।",
+   "benefits": "কলেজের পুরো ফি, থাকার খরচ, বই এবং একটা ল্যাপটপ।",
+   "notes": "শুধুমাত্র তালিকায় থাকা কলেজগুলির পড়ুয়াদের জন্যই প্রযোজ্য।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "nos-sc": {
+   "src": {
+    "name": "4cebf8c57b",
+    "description": "7881119d67",
+    "benefits": "3db163a76d",
+    "notes": "17c4af4169",
+    "department": "c5084608d8"
+   },
+   "name": "National Overseas Scholarship for SC Students",
+   "description": "SC পড়ুয়াদের বিদেশে মাস্টার্স বা PhD পড়ার জন্য আর্থিক সাহায্য।",
+   "benefits": "বিদেশের নামী বিশ্ববিদ্যালয়ে পড়ার জন্য কলেজ ফি, থাকার খরচ, ভিসা ফি এবং যাতায়াতের বিমান ভাড়া।",
+   "notes": "বয়স অবশ্যই 35 বছরের নিচে হতে হবে। ডি-নটিফাইড ট্রাইব, ভূমিহীন চাষী এবং ঐতিহ্যবাহী কারুশিল্পীদের জন্যও এটি খোলা আছে।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "nfsc": {
+   "src": {
+    "name": "c34e54abba",
+    "description": "bf446138ef",
+    "benefits": "5def623562",
+    "notes": "538a5e2794",
+    "department": "c5084608d8"
+   },
+   "name": "National Fellowship for SC Students (PhD)",
+   "description": "MPhil/PhD করা SC পড়ুয়াদের জন্য রিসার্চ ফেলোশিপ।",
+   "benefits": "JRF/SRF লেভেলের ফেলোশিপ এবং সাথে হাতখরচ ও HRA।",
+   "notes": "UGC-NET / CSIR-NET JRF পরীক্ষার মাধ্যমে বাছাই করা হয়।",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "pre-matric-minority": {
+   "src": {
+    "name": "88be746ffc",
+    "description": "b317752f1e",
+    "benefits": "1c616d53dc",
+    "notes": "b7c654fde8",
+    "department": "3c871b2e9f"
+   },
+   "name": "প্রি-ম্যাট্রিক স্কলারশিপ ফর মাইনোরিটিজ (ক্লাস 9-10)",
+   "description": "ক্লাস 9-10 এর সংখ্যালঘু সম্প্রদায়ের ছাত্রছাত্রীদের জন্য স্কলারশিপ।",
+   "benefits": "অ্যাডমিশন/টিউশন ফি এবং হাতখরচ বা মেইনটেন্যান্স অ্যালাউন্স।",
+   "notes": "আগের পরীক্ষায় 50% নম্বর থাকা দরকার। 2022 সালে স্কলারশিপটি থেকে ক্লাস 1-8 বাদ দেওয়া হয়েছে।",
+   "department": "মিনিস্ট্রি অফ মাইনরিটি অ্যাফেয়ার্স"
+  },
+  "post-matric-minority": {
+   "src": {
+    "name": "b490fd7852",
+    "description": "ad172c4f38",
+    "benefits": "1c616d53dc",
+    "notes": "f2dea5abfa",
+    "department": "3c871b2e9f"
+   },
+   "name": "পোস্ট-ম্যাট্রিক স্কলারশিপ ফর মাইনোরিটিজ",
+   "description": "ক্লাস 11 থেকে PhD পর্যন্ত সংখ্যালঘু সম্প্রদায়ের ছাত্রছাত্রীদের জন্য স্কলারশিপ।",
+   "benefits": "অ্যাডমিশন/টিউশন ফি এবং মেইনটেন্যান্স অ্যালাউন্স।",
+   "notes": "আগের পরীক্ষায় 50% নম্বর থাকা দরকার।",
+   "department": "মিনিস্ট্রি অফ মাইনরিটি অ্যাফেয়ার্স"
+  },
+  "mcm-minority": {
+   "src": {
+    "name": "638ca85ef2",
+    "description": "f4db2a0939",
+    "benefits": "9c6c695573",
+    "notes": "78c22a5c7a",
+    "department": "3c871b2e9f"
+   },
+   "name": "মেরিট-কাম-মিন্স স্কলারশিপ ফর মাইনোরিটিজ (প্রফেশনাল কোর্স)",
+   "description": "টেকনিক্যাল এবং প্রফেশনাল কোর্সে পড়ুয়া সংখ্যালঘু ছাত্রছাত্রীদের জন্য স্কলারশিপ।",
+   "benefits": "প্রতি বছর সর্বোচ্চ ₹20,000 পর্যন্ত কোর্স ফি এবং মেইনটেন্যান্স অ্যালাউন্স।",
+   "notes": "শুধুমাত্র টেকনিক্যাল/প্রফেশনাল কোর্সের জন্য; 50% নম্বর থাকতে হবে।",
+   "department": "মিনিস্ট্রি অফ মাইনরিটি অ্যাফেয়ার্স"
+  },
+  "csss": {
+   "src": {
+    "name": "afd8043574",
+    "description": "27f4dc0a13",
+    "benefits": "f766153297",
+    "notes": "1acab26f9a",
+    "department": "990c2e60ff"
+   },
+   "name": "সেন্ট্রাল সেক্টর স্কিম অফ স্কলারশিপ ফর কলেজ স্টুডেন্টস",
+   "description": "ক্লাস 12 বোর্ডের পরীক্ষায় সেরা 20 পার্সেন্টাইল ছাত্রছাত্রীদের জন্য মেধা স্কলারশিপ।",
+   "benefits": "গ্র্যাজুয়েশনের প্রথম তিন বছর প্রতি বছর ₹12,000 এবং পোস্টগ্র্যাজুয়েশনের জন্য প্রতি বছর ₹20,000।",
+   "notes": "আপনার ক্লাস 12 বোর্ডের পরীক্ষায় 80th পার্সেন্টাইলের উপরে থাকতে হবে এবং রেগুলার কোর্স করতে হবে।",
+   "department": "মিনিস্ট্রি অফ এডুকেশন"
+  },
+  "nmmss": {
+   "src": {
+    "name": "3cf4e1ff1c",
+    "description": "dc0782ce8c",
+    "benefits": "a02ff7649c",
+    "notes": "fb38162981",
+    "department": "990c2e60ff"
+   },
+   "name": "ন্যাশনাল মিন্স-কাম-মেরিট স্কলারশিপ (NMMSS)",
+   "description": "কম আয়ের পরিবারের মেধাবী ছাত্রছাত্রীদের জন্য ক্লাস 9-12 এর স্কলারশিপ।",
+   "benefits": "ক্লাস 9 থেকে ক্লাস 12 পর্যন্ত প্রতি বছর ₹12,000।",
+   "notes": "ক্লাস 8-এ দেওয়া রাজ্য স্তরের NMMS পরীক্ষার মাধ্যমে সিলেক্ট হতে হবে; শুধুমাত্র সরকার পরিচালিত/সাহায্যপ্রাপ্ত/স্থানীয় সংস্থার স্কুল।",
+   "department": "মিনিস্ট্রি অফ এডুকেশন"
+  },
+  "ishan-uday": {
+   "src": {
+    "name": "d18ddf2823",
+    "description": "0ac4aafa22",
+    "benefits": "69dfe9f23a",
+    "department": "6ef7bc8b71"
+   },
+   "name": "ঈশান উদয় স্কলারশিপ (নর্থ-ইস্ট)",
+   "description": "নর্থ-ইস্ট অঞ্চলের সাধারণ ডিগ্রি কোর্সের ছাত্রছাত্রীদের জন্য স্কলারশিপ।",
+   "benefits": "প্রতি মাসে ₹7,800 (সাধারণ ডিগ্রি) অথবা প্রতি মাসে ₹8,000 (টেকনিক্যাল/মেডিক্যাল)।",
+   "department": "UGC"
+  },
+  "pragati-aicte": {
+   "src": {
+    "name": "23fa864972",
+    "description": "8a5d270f13",
+    "benefits": "81df7cfad0",
+    "notes": "63a30f31cf",
+    "department": "cc457375e9"
+   },
+   "name": "AICTE প্রগতি স্কলারশিপ ফর গার্লস",
+   "description": "AICTE-অনুমোদিত ডিগ্রি এবং ডিপ্লোমা কোর্সে পড়ুয়া মেয়েদের জন্য স্কলারশিপ।",
+   "benefits": "টিউশন এবং অন্যান্য খরচের জন্য প্রতি বছর ₹50,000।",
+   "notes": "AICTE-অনুমোদিত টেকনিক্যাল কোর্সের শুধুমাত্র প্রথম বা দ্বিতীয় বছর (ল্যাটারাল এন্ট্রি); প্রতি পরিবারের সর্বোচ্চ 2 জন মেয়ে।",
+   "department": "AICTE"
+  },
+  "saksham-aicte": {
+   "src": {
+    "name": "367a9a966f",
+    "description": "1bf580fc9f",
+    "benefits": "81df7cfad0",
+    "department": "cc457375e9"
+   },
+   "name": "AICTE সক্ষমর স্কলারশিপ (বিশেষভাবে সক্ষম)",
+   "description": "AICTE-অনুমোদিত কোর্সে পড়ুয়া বিশেষভাবে সক্ষম ছাত্রছাত্রীদের জন্য স্কলারশিপ।",
+   "benefits": "টিউশন এবং অন্যান্য খরচের জন্য প্রতি বছর ₹50,000।",
+   "department": "AICTE"
+  },
+  "pm-vidyalaxmi": {
+   "src": {
+    "name": "386b7e7324",
+    "description": "15318263ae",
+    "benefits": "ac8131c92e",
+    "notes": "34d60b40a8",
+    "department": "990c2e60ff"
+   },
+   "name": "PM Vidyalaxmi",
+   "description": "ভাল মানের উচ্চশিক্ষা প্রতিষ্ঠানে পড়ার জন্য গ্যারান্টি ছাড়া স্টুডেন্ট লোন বা শিক্ষা ঋণ।",
+   "benefits": "₹7.5 lakh পর্যন্ত ঋণের ওপর 75% ক্রেডিট গ্যারান্টি; এবং পরিবারের বার্ষিক আয় ₹8 lakh পর্যন্ত হলে ₹10 lakh পর্যন্ত ঋণের ওপর 3% সুদ ছাড় (इंटरेस्ट সাবভেনশন)।",
+   "notes": "শুধুমাত্র নির্দিষ্ট করা কোয়ালিটি হায়ার এডুকেশন ইনস্টিটিউশনে ভর্তির ক্ষেত্রেই এটি পাওয়া যাবে। অন্য কোনো সরকারি স্কলারশিপ বা ফি ফেরতের সুবিধার সঙ্গে এটি একসঙ্গে নেওয়া যাবে না। টেকনিক্যাল কোর্সে পড়ুয়াদের যাদের পারিবারিক আয় ₹4.5 lakh পর্যন্ত, তারা PM-USP CSIS স্কিমের অধীনে পুরো সুদের ছাড় পাবে।",
+   "department": "শিক্ষা মন্ত্রক (Ministry of Education)"
+  },
+  "up-kanya-sumangala": {
+   "src": {
+    "name": "e7ac335313",
+    "description": "b43251c44f",
+    "benefits": "7b58192ede",
+    "notes": "5d5fd1dc84",
+    "department": "088cc6e12e"
+   },
+   "name": "মুখ্যমন্ত্রী কন্যা সুমঙ্গলা যোজনা",
+   "description": "মেয়ের জন্ম থেকে শুরু করে গ্র্যাজুয়েশন বা ডিপ্লোমা পড়ার জন্য ভর্তি হওয়া পর্যন্ত ধাপে ধাপে টাকা সাহায্য।",
+   "benefits": "জন্মের সময়, টিকাকরণ, এবং স্কুল-কলেজের বিভিন্ন ধাপে ছটি কিস্তিতে মোট ₹25,000 দেওয়া হয়।",
+   "notes": "প্রতি পরিবারে বড়জোর দুটি মেয়ে থাকতে পারবে এবং পরিবারে মোট দুটি সন্তান থাকতে হবে (যমজ বা দত্তক নেওয়ার ক্ষেত্রে নিয়ম আলাদা)। মেয়ের বিবরণ দিয়ে প্রোফাইল পূরণ করুন।",
+   "department": "মহিলা ও শিশু কল্যাণ দপ্তর, UP"
+  },
+  "up-old-age-pension": {
+   "src": {
+    "name": "c5e7338c93",
+    "description": "5cccd619d7",
+    "benefits": "9df9a48abd",
+    "notes": "67abfef352",
+    "department": "9b6c401871"
+   },
+   "name": "UP বৃদ্ধাবস্থা পেনশন যোজনা",
+   "description": "উত্তর প্রদেশের কম আয়ের পরিবারের প্রবীণ নাগরিকদের জন্য মাসিক পেনশন।",
+   "benefits": "প্রতি মাসে ₹1,000, যা DBT-এর মাধ্যমে প্রতি তিন মাসে অ্যাকাউন্টে দেওয়া হয়।",
+   "notes": "বার্ষিক আয়সীমা গ্রামে ₹46,080 এবং শহরে ₹56,460। কিছু জায়গায় পেনশন বাড়িয়ে প্রতি মাসে ₹1,200 করার কথা বলা হয়েছে; পোর্টালে গিয়ে এটি যাচাই করে নিন।",
+   "department": "সমাজ কল্যাণ বিভাগ, উত্তর প্রদেশ"
+  },
+  "up-widow-pension": {
+   "src": {
+    "name": "bf74136dcf",
+    "description": "a040bff1da",
+    "benefits": "8b2b635719",
+    "department": "668ed85dcb"
+   },
+   "name": "UP নিশাশ্রিত মহিলা পেনশন (বিধবার পেনশন)",
+   "description": "উত্তর প্রদেশের স্বামীহারা ও অসহায় মহিলাদের জন্য মাসিক পেনশন।",
+   "benefits": "DBT-এর মাধ্যমে প্রতি মাসে ₹1,000 দেওয়া হয়।",
+   "department": "মহিলা কল্যাণ বিভাগ, উত্তর প্রদেশ"
+  },
+  "up-divyang-pension": {
+   "src": {
+    "name": "4a4821dea6",
+    "description": "15dc803dbe",
+    "benefits": "8b2b635719",
+    "notes": "2946990640",
+    "department": "0baac9e817"
+   },
+   "name": "UP দিব্যাঙ্গ পেনশন যোজনা",
+   "description": "উত্তর প্রদেশের প্রতিবন্ধী বা দিব্যাঙ্গ ব্যক্তিদের জন্য মাসিক পেনশন।",
+   "benefits": "DBT-এর মাধ্যমে প্রতি মাসে ₹1,000 দেওয়া হয়।",
+   "notes": "এতে বৃদ্ধাবস্থা পেনশনের মতোই BPL স্তরের আয়ের সীমা প্রযোজ্য।",
+   "department": "দিব্যাঙ্গজন ক্ষমতায়ন বিভাগ, উত্তর প্রদেশ"
+  },
+  "up-samuhik-vivah": {
+   "src": {
+    "name": "7e0cc71d0b",
+    "description": "ab323a0036",
+    "benefits": "1ad096f497",
+    "notes": "367fb277ee",
+    "department": "9b6c401871"
+   },
+   "name": "মুখ্যমন্ত্রী সমুহিক বিবাহ যোজনা",
+   "description": "গরীব পরিবারের মেয়েদের গণবিবাহের মাধ্যমে বিয়ের খরচ মেটানোর আর্থিক সাহায্য।",
+   "benefits": "গণবিবাহের অনুষ্ঠানে কনের ব্যাংক অ্যাকাউন্টে টাকা, বিয়ের উপহারসামগ্রী এবং অনুষ্ঠানের খরচ দেওয়া হয়।",
+   "notes": "এপ্রিল 2025-এ বার্ষিক আয়সীমা ₹2 lakh থেকে বাড়িয়ে ₹3 lakh করা হয়েছে। বরের বয়স অন্তত 21 বছর হতে হবে। বিধবা ও বিবাহবিচ্ছিন্না মহিলারাও পুনর্বিবাহের জন্য আবেদন করতে পারেন।",
+   "department": "সমাজ কল্যাণ বিভাগ, উত্তর প্রদেশ"
+  },
+  "up-abhyudaya": {
+   "src": {
+    "name": "d1d0271167",
+    "description": "9f7d4318b7",
+    "benefits": "97a4f8bd43",
+    "notes": "aac95cf9ce",
+    "department": "9b6c401871"
+   },
+   "name": "মুখ্যমন্ত্রী অভ্যুদ্বয় যোজনা",
+   "description": "UPSC, রাজ্য PSC, JEE, NEET, SSC এবং অন্যান্য প্রতিযোগিতামূলক পরীক্ষার জন্য বিনামূল্যে কোচিং।",
+   "benefits": "বিনামূল্যে সেন্টারে গিয়ে বা অনলাইনে কোচিং, পড়ার বই ও পড়াশোনার সামগ্রী এবং মেন্টরিং বা পথপ্রদর্শন।",
+   "notes": "একটি সিলেকশন টেস্ট বা বাছাই পরীক্ষার মাধ্যমে ভর্তি নেওয়া হয়।",
+   "department": "সমাজ কল্যাণ বিভাগ, উত্তর প্রদেশ"
+  },
+  "up-dashmottar-sc-st": {
+   "src": {
+    "name": "01422e5635",
+    "description": "245c43e2ca",
+    "benefits": "89bd1919a4",
+    "notes": "47d8355472",
+    "department": "9b6c401871"
+   },
+   "name": "UP পোস্ট-ম্যাট্রিক (দশোত্তর) স্কলারশিপ – SC/ST",
+   "description": "SC/ST ছাত্রছাত্রীদের জন্য রাজ্যের পোস্ট-ম্যাট্রিক স্কলারশিপ এবং টিউশন ফি ফেরত পাওয়ার সুবিধা।",
+   "benefits": "ফি ফেরত (রিইম্বার্সমেন্ট) এবং পড়াশোনার খরচ চালানোর জন্য হাতখরচ বা মেইনটেন্যান্স অ্যালাউন্স।",
+   "notes": "শিক্ষাপ্রতিষ্ঠানটিকে অবশ্যই উত্তর প্রদেশে হতে হবে এবং কোর্সটি রাজ্যের মাস্টার ডেটাবেসের তালিকায় থাকতে হবে।",
+   "department": "সমাজ কল্যাণ বিভাগ, উত্তর প্রদেশ"
+  },
+  "up-dashmottar-other": {
+   "src": {
+    "name": "8e68b54b8e",
+    "description": "d772e4fbec",
+    "benefits": "89bd1919a4",
+    "notes": "dd426c32ce",
+    "department": "bab350cfa5"
+   },
+   "name": "UP পোস্ট-ম্যাট্রিক (দশোত্তরম) স্কলারশিপ – জেনারেল/OBC/মাইনরিটি",
+   "description": "জেনারেল, OBC এবং মাইনরিটি পড়ুয়াদের জন্য রাজ্যের পোস্ট-ম্যাট্রিক স্কলারশিপ ও ফি ফেরত পাওয়ার সুবিধা।",
+   "benefits": "পড়াশোনার ফি ফেরত এবং হাতখরচ বা ভাতা।",
+   "notes": "যেকোনো ক্যাটাগরির মাইনরিটি পড়ুয়ারাও এখানে আবেদন করতে পারেন।",
+   "department": "সোশ্যাল ওয়েলফেয়ার / ব্যাকওয়ার্ড ক্লাসর / মাইনরিটি ওয়েলফেয়ার ডিপার্টমেন্ট, UP"
+  },
+  "up-cm-yuva": {
+   "src": {
+    "name": "5cfa868dc5",
+    "description": "8ac4e32e07",
+    "benefits": "35b7e1bf08",
+    "notes": "41ee23f0c9",
+    "department": "f377ab9ac8"
+   },
+   "name": "মুখ্যমন্ত্রী যুবা উদ্যোগী বিকাশ অভিযান (CM-YUVA)",
+   "description": "UP-এ নতুন তরুণ ব্যবসায়ীদের জন্য সুদ ছাড়া ও গ্যারান্টি ছাড়া লোন।",
+   "benefits": "প্রথম ধাপে ₹5 lakh পর্যন্ত সুদহীন লোন এবং মার্জিন মানি সাপোর্ট।",
+   "notes": "কমপক্ষে Class 8 পাস হতে হবে; স্কিল ট্রেনিং বা সার্টিফিকেট থাকলে ভালো হয়।",
+   "department": "MSME ডিপার্টমেন্ট, UP"
+  },
+  "up-tablet-smartphone": {
+   "src": {
+    "name": "f19e0483a7",
+    "description": "7343e12bed",
+    "benefits": "84f38e9558",
+    "notes": "c5fa250236",
+    "department": "acad2afeb1"
+   },
+   "name": "স্বামী বিবেকানন্দ যুবা শক্তিকরণ যোজনা (বিনামূল্যে ট্যাবলেট/স্মার্টফোন)",
+   "description": "উচ্চশিক্ষায় পড়ুয়াদের জন্য বিনামূল্যে ট্যাবলেট বা স্মার্টফোন।",
+   "benefits": "আপনার স্কুল বা কলেজের মাধ্যমে বিনামূল্যে ট্যাবলেট বা স্মার্টফোন দেওয়া হয়।",
+   "notes": "কলেজের মাধ্যমে দেওয়া হয়; আপনার শিক্ষাপ্রতিষ্ঠান আপনাকে DigiShakti পোর্টালে নাম নথিভুক্ত করে দেয়।",
+   "department": "ডিপার্টমেন্ট অফ ইলেকট্রনিক্স & IT, UP"
+  },
+  "up-krishak-durghatna": {
+   "src": {
+    "name": "3bab31dc03",
+    "description": "e7097b81db",
+    "benefits": "3bce81d814",
+    "notes": "fdebcbcd84",
+    "department": "e5ad9ecf8c"
+   },
+   "name": "মুখ্যমন্ত্রী কৃষক দুর্ঘটনা কল্যাণ যোজনা",
+   "description": "কৃষকের দুর্ঘটনাজনিত মৃত্যু বা শারীরিক অক্ষমতার কারণে কৃষক পরিবারকে আর্থিক ক্ষতিপূরণ।",
+   "benefits": "দুর্ঘটনায় মৃত্যু বা অক্ষমতার ক্ষেত্রে ₹5 lakh পর্যন্ত।",
+   "notes": "খাতেদার বা কো-খাতেদার কৃষক ও তাঁদের পরিবারের জন্য; বর্গা চাষী এবং জমির মালিকের পরিবারের সদস্যরাও এর আওতায় পড়েন।",
+   "department": "রেভিনিউ ডিপার্টমেন্ট, UP"
+  },
+  "delhi-laxmi": {
+   "src": {
+    "name": "bb6a25e4ae",
+    "description": "422d120637",
+    "benefits": "c25ac1e25e",
+    "department": "6a13a2b942",
+    "notes": "2a1817dde7"
+   },
+   "name": "দিল্লি লক্ষ্মী যোজনা (আগে নাম ছিল মহিলা সমৃদ্ধি যোজনা)",
+   "description": "দিল্লির আর্থিকভাবে দুর্বল পরিবারের মহিলাদের জন্য প্রতি মাসের আর্থিক সাহায্য।",
+   "benefits": "DBT-এর মাধ্যমে প্রতি মাসে ₹2,500।",
+   "department": "উইমেন & চাইল্ড ডেভেলপমেন্ট ডিপার্টমেন্ট, দিল্লি",
+   "notes": "কমপক্ষে 10 বছর দিল্লিতে থাকতে হবে; প্রতি পরিবারে একজন মহিলা (সবচেয়ে বড় যোগ্য মহিলাকে অগ্রাধিকার দেওয়া হবে); পরিবারের কোনো ক্রিমিনাল রেকর্ড থাকা যাবে না। জুলাই 2026-এ নিয়ম চূড়ান্ত করা হয়েছে।"
+  },
+  "delhi-old-age": {
+   "src": {
+    "name": "9b6f60fee7",
+    "description": "6d3b4f062e",
+    "benefits": "c2b584c1ba",
+    "department": "bb579eeea2",
+    "notes": "dfbe902ae0"
+   },
+   "name": "দিল্লি ওল্ড এজ পেনশন (প্রবীণ নাগরিকদের জন্য আর্থিক সাহায্য)",
+   "description": "দিল্লির বয়স্ক বাসিন্দাদের জন্য মাসিক পেনশন।",
+   "benefits": "₹2,000/মাস (60–69 বছর বয়সীদের জন্য) এবং ₹2,500/মাস (70 বছরের বেশি বয়সীদের জন্য, এবং SC/ST/মাইনরিটি প্রবীণদের জন্য)।",
+   "department": "ডিপার্টমেন্ট অফ সোশ্যাল ওয়েলফেয়ার, দিল্লি",
+   "notes": "কমপক্ষে 5 বছর দিল্লিতে থাকতে হবে এবং অন্য কোনো পেনশন পাওয়া যাবে না।"
+  },
+  "delhi-women-distress": {
+   "src": {
+    "name": "beb6af41a6",
+    "description": "1cb46dc3a9",
+    "benefits": "c25ac1e25e",
+    "department": "6a13a2b942",
+    "notes": "8b5b49a012"
+   },
+   "name": "দিল্লি পেনশন ফর উইমেন ইন ডিস্ট্রেস",
+   "description": "বিধবা, তালাকপ্রাপ্ত, আলাদা থাকা, স্বামী কর্তৃক পরিত্যক্ত এবং অসহায় মহিলাদের জন্য মাসিক পেনশন।",
+   "benefits": "DBT-এর মাধ্যমে প্রতি মাসে ₹2,500।",
+   "department": "উইমেন & চাইল্ড ডেভেলপমেন্ট ডিপার্টমেন্ট, দিল্লি",
+   "notes": "কমপক্ষে 5 বছর দিল্লিতে থাকতে হবে।"
+  },
+  "delhi-disability-pension": {
+   "src": {
+    "name": "814e2c04f1",
+    "description": "a878c1fd93",
+    "benefits": "c25ac1e25e",
+    "department": "bb579eeea2",
+    "notes": "8b5b49a012"
+   },
+   "name": "দিল্লি ডিস্যাবিলিটি পেনশন",
+   "description": "দিল্লিতে বসবাসকারী শারীরিক প্রতিবন্ধকতাযুক্ত ব্যক্তিদের জন্য মাসিক পেনশন।",
+   "benefits": "DBT-এর মাধ্যমে প্রতি মাসে ₹2,500।",
+   "department": "ডিপার্টমেন্ট অফ সোশ্যাল ওয়েলফেয়ার, দিল্লি",
+   "notes": "কমপক্ষে 5 বছর দিল্লিতে থাকতে হবে।"
+  },
+  "delhi-ladli": {
+   "src": {
+    "name": "5048512056",
+    "description": "585186e7ec",
+    "department": "6a13a2b942",
+    "benefits": "8abfd52b41",
+    "notes": "63b720a5d2"
+   },
+   "name": "দিল্লি লাডলি স্কিম",
+   "description": "মেয়ে জন্মালে এবং পড়াশোনার বড় ক্লাসে উঠলে তার নামে টাকা জমানো হয়।",
+   "department": "মহিলা ও শিশু বিকাশ বিভাগ, দিল্লি",
+   "benefits": "ধাপে ধাপে জমানো টাকা যা মেয়েটি 18 বছরে পা দিলে এবং ক্লাস 10 পাস করলে সুসহ জমা টাকা তোলা যাবে।",
+   "notes": "মেয়েটিকে দিল্লিতে জন্ম নিতে হবে; বাবা-মাকে কমপক্ষে 3 বছর দিল্লিতে থাকতে হবে; প্রতি পরিবারে সর্বাধিক দুটি মেয়ে।"
+  },
+  "delhi-pink-pass": {
+   "src": {
+    "name": "1f12a0a339",
+    "description": "4f32e33eb8",
+    "benefits": "163247591d",
+    "notes": "fbe1376246",
+    "department": "55f5271e28"
+   },
+   "name": "মহিলাদের জন্য ফ্রি বাস যাতায়াত (পিংক সহেলি কার্ড)",
+   "description": "DTC এবং ক্লাস্টার বাসে মহিলা ও ট্রান্সজেন্ডার ব্যক্তিদের জন্য ফ্রি যাতায়াত।",
+   "benefits": "পিংক সহেলি স্মার্ট কার্ড দিয়ে DTC/ক্লাস্টার বাসে একদম ফ্রি যাতায়াত করা যায়।",
+   "notes": "দিল্লির বাসিন্দাদের জন্য কাগজের পিংক টিকিট থেকে বদলে এবার পিংক সহেলি কার্ড চালু হচ্ছে।",
+   "department": "পরিবহন বিভাগ, দিল্লি"
+  },
+  "delhi-ayushman-vay-vandana": {
+   "src": {
+    "name": "500512b326",
+    "description": "bfa85667bb",
+    "benefits": "2429c96245",
+    "department": "82af198774"
+   },
+   "name": "আয়ুষ্মান বয় বন্দনা – দিল্লি (₹10 lakh)",
+   "description": "বয়স্ক নাগরিকদের (যাদের বয়স 70+ বছর) জন্য কেন্দ্রীয় স্কিমের ওপর দিল্লির বাড়তি সুবিধা।",
+   "benefits": "প্রতি বছর ₹10 lakh পর্যন্ত চিকিৎসার খরচ (কেন্দ্রের ₹5 lakh + দিল্লির বাড়তি ₹5 lakh)।",
+   "department": "স্বাস্থ্য ও পরিবার কল্যাণ বিভাগ, দিল্লি"
+  },
+  "mh-ladki-bahin": {
+   "src": {
+    "name": "7275ba76ee",
+    "description": "de54caf303",
+    "benefits": "1b9b215e8d",
+    "notes": "4b23b1c67b",
+    "department": "976ad4f0d1"
+   },
+   "name": "মুখ্যমন্ত্রী মাজি লাডকি বহিন যোজনা",
+   "description": "মহারাষ্ট্রের গরিব পরিবারের মহিলাদের জন্য প্রতি মাসে নগদ টাকা সাহায্য।",
+   "benefits": "DBT-এর মাধ্যমে প্রতি মাসে ₹1,500।",
+   "notes": "পরিবারের কেউ ইনকাম ট্যাক্স দিলে, সরকারি চাকরিজীবী বা পেনশনার হলে, কিংবা চার চাকার গাড়ি থাকলে (ট্র্যাক্টর বাদ দিয়ে) এই সুবিধা মিলবে না। যারা ইতিমধ্যে নমো শেটকারি পাচ্ছেন, তাদের টাকার পরিমাণ কমানো হবে।",
+   "department": "মহিলা ও শিশু বিকাশ বিভাগ, মহারাষ্ট্র"
+  },
+  "mh-annapurna": {
+   "src": {
+    "name": "5f607179d3",
+    "description": "af3a02d6be",
+    "benefits": "f9ed8ef679",
+    "notes": "acffdf7231",
+    "department": "80481304b8"
+   },
+   "name": "মুখ্যমন্ত্রী অন্নপূর্ণা যোজনা",
+   "description": "লাডকি বহিন এবং উজ্জ্বলা স্কিমের মহিলাদের জন্য ফ্রি LPG সিলিন্ডার রিফিল।",
+   "benefits": "বছরে তিনটি ফ্রি LPG সিলিন্ডার রিফিল।",
+   "notes": "LPG কানেকশন অবশ্যই মহিলার নামে থাকতে হবে; মূলত লাডকি বহিন / উজ্জ্বলা স্কিমের উপভোক্তাদের জন্য।",
+   "department": "খাদ্য ও নাগরিক সরবরাহ বিভাগ, মহারাষ্ট্র"
+  },
+  "mh-namo-shetkari": {
+   "src": {
+    "name": "4fad6fda92",
+    "description": "c18bd327cd",
+    "benefits": "5fc7c64d84",
+    "notes": "3b8d156277",
+    "department": "b58820611b"
+   },
+   "name": "নমো শেটকারি মহাসন্মান নিধি",
+   "description": "মহারাষ্ট্রের কৃষকদের PM-KISAN স্কিমের সাথে রাজ্য সরকারের বাড়তি সাহায্য।",
+   "benefits": "PM-KISAN-এর টাকার বাইরে অতিরিক্ত প্রতি বছর ₹6,000।",
+   "notes": "মহারাষ্ট্রের PM-KISAN উপভোক্তাদের ব্যাঙ্ক অ্যাকাউন্টে সরাসরি টাকা পৌঁছে যায়।",
+   "department": "কৃষি বিভাগ, মহারাষ্ট্র"
+  },
+  "mh-mjpjay": {
+   "src": {
+    "name": "9bfb2cbcf0",
+    "description": "839b404637",
+    "benefits": "dd936b1e42",
+    "department": "f5ca6a8d90"
+   },
+   "name": "মহাত্মা জ্যোতিরাও ফুলে জন আরোগ্য যোজনা (MJPJAY)",
+   "description": "মহারাষ্ট্রের পরিবারগুলোর জন্য হাসপাতালে ক্যাশলেস চিকিৎসা (PM-JAY-এর সাথে যুক্ত)।",
+   "benefits": "তালিকায় থাকা হাসপাতালগুলোতে প্রতি পরিবার প্রতি বছর ₹5 lakh পর্যন্ত স্বাস্থ্য বীমা কভার।",
+   "department": "জনস্বাস্থ্য বিভাগ, মহারাষ্ট্র"
+  },
+  "mh-lek-ladki": {
+   "src": {
+    "name": "3724d18046",
+    "description": "3f4072ee1e",
+    "department": "976ad4f0d1"
+   },
+   "name": "লেক লাডকি যোজনা",
+   "description": "মহারাষ্ট্রের গরিব পরিবারে জন্ম নেওয়া মেয়েদের জন্য ধাপে ধাপে আর্থিক সাহায্য।",
+   "department": "মহিলা ও শিশু বিকাশ বিভাগ, মহারাষ্ট্র"
+  },
+  "mh-sanjay-gandhi": {
+   "src": {
+    "name": "c564f191a7",
+    "benefits": "35b5ddd3bd",
+    "notes": "e2d9390a2f",
+    "department": "6f3dea3827"
+   },
+   "name": "সঞ্জয় গান্ধী নিরাধার অনুদান যোজনা",
+   "benefits": "প্রতি মাসে ₹1,500 (প্রতিবন্ধী যোগ্য ব্যক্তিদের জন্য অক্টোবর 2025 থেকে ₹2,500)।",
+   "notes": "এতে এতিম, ট্রান্সজেন্ডার ব্যক্তি এবং তালিকাভুক্ত গুরুতর অসুস্থ ব্যক্তিরাও অন্তর্ভুক্ত। বার্ষিক আয়ের সীমা ₹21,000 (প্রতিবন্ধী ব্যক্তিদের জন্য ₹50,000)।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড স্পেশ্যাল অ্যাসিস্ট্যান্স ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "mh-shravanbal": {
+   "src": {
+    "name": "e84d86838b",
+    "description": "64f843e051",
+    "benefits": "6296fe4ffd",
+    "department": "6f3dea3827"
+   },
+   "name": "শ্রাবণবাল সেবা রাজ্য নিবৃত্তিবেতন যোজনা",
+   "description": "খুব কম আয়ের পরিবারের 65 বছরের বেশি বয়সীদের জন্য রাজ্যের বার্ধক্য পেনশন।",
+   "benefits": "প্রতি মাসে ₹1,500।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড স্পেশ্যাল অ্যাসিস্ট্যান্স ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "mh-shahu-maharaj": {
+   "src": {
+    "name": "d7427dd1cb",
+    "description": "52a5cbc26e",
+    "benefits": "87792f8ee1",
+    "notes": "b7d19a51af",
+    "department": "1c1500a8cd"
+   },
+   "name": "রাজর্ষি ছত্রপতি শাহু মহারাজ শিক্ষণ শুল্ক বৃত্তি",
+   "description": "অর্থনৈতিকভাবে পিছিয়ে পড়া ওপেন ক্যাটাগরির শিক্ষার্থীদের জন্য টিউশন ফি ফেরত দেওয়া।",
+   "benefits": "প্রফেশনাল কোর্সের জন্য টিউশন ও পরীক্ষার ফি-র 50% (বা তার বেশি) ফেরত দেওয়া হয়।",
+   "notes": "শুধুমাত্র CAP-এর মাধ্যমে ভর্তি হওয়া কোর্সের জন্য; প্রতি পরিবারের সর্বাধিক দুটি সন্তান।",
+   "department": "হায়ার অ্যান্ড টেকনিক্যাল এডুকেশন ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "mh-yuva-karya": {
+   "src": {
+    "name": "03157a8efd",
+    "description": "6e88db83fa",
+    "department": "6f9a680622"
+   },
+   "name": "মুখ্যমন্ত্রী যুব কার্য প্রশিক্ষণ যোজনা",
+   "description": "বেকার যুবকদের জন্য কাজের ফাঁকে বেতনের বিনিময়ে প্রশিক্ষণ।",
+   "department": "স্কিল, এমপ্লয়মেন্ট, এন্টারপ্রেনারশিপ অ্যান্ড ইনোভেশন ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "mh-gopinath-munde": {
+   "src": {
+    "name": "5d34782dc7",
+    "description": "bccae71152",
+    "benefits": "032c5b44aa",
+    "notes": "9c83811700",
+    "department": "b58820611b"
+   },
+   "name": "গোপীনাথ মুণ্ডে শ্বেতকারী अपघात সুরক্ষা অনুদান",
+   "description": "কৃষকের অপঘাতে মৃত্যু বা প্রতিবন্ধকতার ক্ষেত্রে তাঁর পরিবারকে আর্থিক ক্ষতিপূরণ।",
+   "benefits": "দুর্ঘটনায় মৃত্যু বা সম্পূর্ণ প্রতিবন্ধকতায় ₹2 লাখ; আংশিক প্রতিবন্ধকতায় ₹1 লাখ।",
+   "notes": "নিবন্ধিত কৃষক এবং জমির মালিক নন এমন পরিবারের একজন সদস্য এই সুবিধা পাবেন।",
+   "department": "এগ্রিকালচার ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "mh-magel-tyala-saur": {
+   "src": {
+    "name": "deb8c15753",
+    "description": "c052edf195",
+    "benefits": "3dc58a00b0",
+    "notes": "531697e6f9",
+    "department": "f4f6d2ec8d"
+   },
+   "name": "মাগেল ত্যালা সৌর কৃষি পাম্প যোজনা",
+   "description": "চাহিদা অনুযায়ী কৃষকদের ভারী সাবসিডিতে সৌর কৃষি পাম্প দেওয়া।",
+   "benefits": "90% সাবসিডিতে সৌর পাম্প (SC/ST কৃষকদের জন্য 95%)।",
+   "notes": "জমিতে জলের নিশ্চিত উৎস থাকতে হবে।",
+   "department": "এনার্জি ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "mh-ramai-awas": {
+   "src": {
+    "name": "4ff113fcf6",
+    "description": "e4f0b6083c",
+    "benefits": "10ecdaabe5",
+    "notes": "bec4a21654",
+    "department": "183680ee64"
+   },
+   "name": "রমাই আবাস যোজনা",
+   "description": "পাকা বাড়ি নেই এমন SC এবং নব-বৌদ্ধ পরিবারগুলোর জন্য আবাসন।",
+   "benefits": "পাকা বাড়ি তৈরির জন্য আর্থিক সহায়তা।",
+   "notes": "গ্রামীণ, পৌর পরিষদ এবং পৌর কর্পোরেশন এলাকার জন্য আয়ের সীমা আলাদা।",
+   "department": "সোশ্যাল জাস্টিস ডিপার্টমেন্ট, মহারাষ্ট্র"
+  },
+  "rj-maa-yojana": {
+   "src": {
+    "name": "64ba822c4a",
+    "description": "a0839d5dc5",
+    "benefits": "3d66f8ea3b",
+    "notes": "a2683b690b",
+    "department": "e1766526de"
+   },
+   "name": "মুখ্যমন্ত্রী আয়ুষ্মান আরোগ্য (MAA) যোজনা",
+   "description": "রাজস্থানের পরিবারগুলির জন্য রাজ্য স্বাস্থ্য বীমা (আগে নাম ছিল চিরঞ্জীবী)।",
+   "benefits": "তালিকাভুক্ত হাসপাতালগুলিতে প্রতি পরিবার প্রতি বছর ₹25 লাখ পর্যন্ত ক্যাশলেস কভার।",
+   "notes": "NFSA/SECC পরিবার, ক্ষুদ্র ও প্রান্তিক কৃষক, চুক্তিবদ্ধ কর্মী এবং আরও অনেকের জন্য বিনামূল্যে; অন্য পরিবারগুলি প্রিমিয়াম দিয়ে যুক্ত হতে পারে। নিবন্ধনের জন্য জন আধার ব্যবহার করা হয়।",
+   "department": "মেডিকেল, হেলথ অ্যান্ড ফ্যামিলি ওয়েলফেয়ার ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-old-age-pension": {
+   "src": {
+    "name": "ba7024ccd9",
+    "description": "135ac32857",
+    "department": "82f1a2bea3"
+   },
+   "name": "মুখ্যমন্ত্রী বৃদ্ধজন সম্মান পেনশন যোজনা",
+   "description": "রাজস্থানের গরিব পরিবারের বয়স্ক মানুষের জন্য প্রতি মাসের পেনশন।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড এমপাওয়ারমেন্ট ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-ekal-nari": {
+   "src": {
+    "name": "52456a5040",
+    "description": "0ac2ef8e05",
+    "notes": "122c4d876d",
+    "department": "82f1a2bea3"
+   },
+   "name": "মুখ্যমন্ত্রী একল নারী সম্মান পেনশন যোজনা",
+   "description": "রাজস্থানের বিধবা, স্বামী পরিত্যক্তা এবং তালাকপ্রাপ্ত মহিলাদের জন্য প্রতি মাসের পেনশন।",
+   "notes": "আয়ের সীমা পুরোনো নিয়ম অনুযায়ী ধরা হয়েছে; পোর্টালে গিয়ে নিশ্চিত করে নিন।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড এমপাওয়ারমেন্ট ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-disability-pension": {
+   "src": {
+    "name": "32cf575079",
+    "description": "45cf3ffdb4",
+    "benefits": "461e3fe40a",
+    "notes": "2bc3e2a3ba",
+    "department": "82f1a2bea3"
+   },
+   "name": "মুখ্যমন্ত্রী বিশেষ যোগ্যজন সম্মান পেনশন যোজনা",
+   "description": "রাজস্থানের শারীরিক প্রতিবন্ধী ব্যক্তিদের জন্য প্রতি মাসের পেনশন।",
+   "benefits": "প্রতি মাসের পেনশন (টাকার পরিমাণ সময়ে সময়ে বদল করা হয়)।",
+   "notes": "যেকোনো বয়স; বার্ষিক আয় সর্বোচ্চ ₹60,000 হতে হবে।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড এমপাওয়ারমেন্ট ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-kalibai-scooty": {
+   "src": {
+    "name": "d70a1eb5fc",
+    "description": "c65ac50ef6",
+    "benefits": "2f6e2ac12c",
+    "department": "2cb6231b6a"
+   },
+   "name": "কালী বাই ভীল মেধাবী ছাত্র ছাত্রী স্কুটি যোজনা",
+   "description": "কলেজে ভর্তি হওয়া মেধাবী ছাত্রীদের জন্য ফ্রি স্কুটি।",
+   "benefits": "বিমা এবং তেল বা জ্বালানি খরচের সুবিধাসহ ফ্রি স্কুটি।",
+   "department": "কলেজ এডুকেশন ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-anuprati": {
+   "src": {
+    "name": "f00e542068",
+    "description": "28fdb15a9d",
+    "benefits": "8afbc4cc5c",
+    "notes": "b32dcad6b6",
+    "department": "82f1a2bea3"
+   },
+   "name": "মুখ্যমন্ত্রী অনুপ্রীতি কোচিং যোজনা",
+   "description": "বিভিন্ন প্রতিযোগিতামূলক পরীক্ষার জন্য (যেমন UPSC, RPSC, JEE, NEET, CLAT ইত্যাদি) ফ্রি কোচিং।",
+   "benefits": "পছন্দমতো কোচিং ইনস্টিটিউটে ফ্রি কোচিং এবং থাকার খরচের জন্য সাহায্য।",
+   "notes": "SC, ST, OBC, MBC, EWS এবং সংখ্যালঘু সম্প্রদায়ের ছাত্রছাত্রীদের জন্য, এবং পে লেভেল 11 পর্যন্ত কিছু সরকারি কর্মচারীর সন্তানদের জন্য।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড এমপাওয়ারমেন্ট ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-yuva-sambal": {
+   "src": {
+    "name": "72d1a9870b",
+    "description": "25454067a3",
+    "notes": "134d9307a2",
+    "department": "6a27519202"
+   },
+   "name": "মুখ্যমন্ত্রী যুব সম্বল যোজনা (বেকার ভাতা)",
+   "description": "রাজস্থানের শিক্ষিত বেকার যুবক-যুবতীদের জন্য বেকার ভাতা।",
+   "notes": "গ্র্যাজুয়েট পাশ হতে হবে; ভাতা পাওয়ার সাথে সাথে ইন্টার্নশিপ বা স্কিল ট্রেনিং করতে হবে।",
+   "department": "স্কিল, এমপ্লয়মেন্ট অ্যান্ড এন্টারপ্রেনিওরশিপ ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-kisan-samman": {
+   "src": {
+    "name": "89499f967f",
+    "description": "9f27c0036d",
+    "benefits": "4e4eb6a882",
+    "notes": "7f9df6599d",
+    "department": "bf0a23b73a"
+   },
+   "name": "মুখ্যমন্ত্রী কিসান সম্মান নিধি",
+   "description": "রাজস্থানের কৃষকদের জন্য PM-KISAN যোজনার অতিরিক্ত রাজ্য সরকারের অনুদান।",
+   "benefits": "PM-KISAN টাকার বাইরে অতিরিক্ত বার্ষিক টাকা (সাম্প্রতিক রাজ্য বাজেটে বাড়ানো হয়েছে)।",
+   "notes": "রাজস্থানের PM-KISAN সুবিধাভোগীরা এই টাকা পাবেন।",
+   "department": "এগ্রিকালচার ডিপার্টমেন্ট, রাজস্থান"
+  },
+  "rj-kanyadan": {
+   "src": {
+    "name": "5e8c69fad5",
+    "description": "eee1160d10",
+    "benefits": "a77a56fe3b",
+    "notes": "deec29bfc4",
+    "department": "82f1a2bea3"
+   },
+   "name": "মুখ্যমন্ত্রী কন্যাদান যোজনা",
+   "description": "গরিব পরিবারের মেয়েদের বিয়ের জন্য আর্থিক সাহায্য।",
+   "benefits": "কুলের বা কনের ক্যাটাগরি এবং পড়াশোনা অনুযায়ী ₹31,000 থেকে ₹41,000 টাকা পর্যন্ত দেওয়া হয়।",
+   "notes": "BPL, অন্ত্যোদয় এবং আস্তা কার্ড হোল্ডার পরিবার এবং কিছু বিধবা বা নিঃস্ব পরিবারের জন্য।",
+   "department": "সোশ্যাল জাস্টিস অ্যান্ড এমপাওয়ারমেন্ট ডিপার্টমেন্ট, রাজস্থান"
+  }
+ },
+ "documents": {
+  "Aadhaar card": {
+   "text": "আধার কার্ড",
+   "src": {
+    "text": "97fd2e8fc4"
+   }
+  },
+  "Admission letter": {
+   "text": "ভর্তির চিঠি",
+   "src": {
+    "text": "88dbb44205"
+   }
+  },
+  "Admission letter from foreign university": {
+   "text": "বিদেশী বিশ্ববিদ্যালয়ের ভর্তির চিঠি",
+   "src": {
+    "text": "fe13ae7532"
+   }
+  },
+  "Age proof (birth certificate / school certificate / Aadhaar)": {
+   "text": "বয়সের প্রমাণপত্র (জন্ম সার্টিফিকেট / স্কুলের সার্টিফিকেট / আধার)",
+   "src": {
+    "text": "23f6d36c0d"
+   }
+  },
+  "BPL card / job card / SHG membership proof": {
+   "text": "BPL কার্ড / জব কার্ড / SHG সদস্যপদের প্রমাণ",
+   "src": {
+    "text": "751a68c562"
+   }
+  },
+  "BPL card / ration card": {
+   "text": "BPL কার্ড / রেশন কার্ড",
+   "src": {
+    "text": "6c7bbd3079"
+   }
+  },
+  "Bank passbook / account details": {
+   "text": "ব্যাংক পাসবুক / অ্যাকাউন্টের বিবরণ",
+   "src": {
+    "text": "bb5a9536c5"
+   }
+  },
+  "Birth certificate": {
+   "text": "জন্ম সার্টিফিকেট",
+   "src": {
+    "text": "9ee1758650"
+   }
+  },
+  "Business plan / proof": {
+   "text": "ব্যবসার পরিকল্পনা বা প্রমাণ",
+   "src": {
+    "text": "b96c884f80"
+   }
+  },
+  "Caste certificate": {
+   "text": "জাতিগত সার্টিফিকেট",
+   "src": {
+    "text": "5ac6fbaf12"
+   }
+  },
+  "Caste certificate (if applicable)": {
+   "text": "জাতিগত সার্টিফিকেট (যদি থাকে)",
+   "src": {
+    "text": "71c9b0afbb"
+   }
+  },
+  "College admission proof": {
+   "text": "কলেজে ভর্তির প্রমাণ",
+   "src": {
+    "text": "864ac4a469"
+   }
+  },
+  "Community self-declaration": {
+   "text": "সম্প্রদায়ের স্ব-ঘোষণা পত্র",
+   "src": {
+    "text": "8dbf76be31"
+   }
+  },
+  "Death certificate / divorce or separation proof": {
+   "text": "মৃত্যুর শংসাপত্র / ডিভোর্স বা আলাদা থাকার প্রমাণ",
+   "src": {
+    "text": "d7af7934c2"
+   }
+  },
+  "Disability / death / medical certificate as applicable": {
+   "text": "প্রতিবন্ধকতা / মৃত্যু / চিকিৎসার শংসাপত্র (যে ক্ষেত্রে যা প্রযোজ্য)",
+   "src": {
+    "text": "d28895489f"
+   }
+  },
+  "Disability certificate / UDID card": {
+   "text": "প্রতিবন্ধকতার শংসাপত্র / UDID কার্ড",
+   "src": {
+    "text": "d3588a7925"
+   }
+  },
+  "Domicile / residence certificate": {
+   "text": "ডোমিসাইল / বাসস্থানের শংসাপত্র",
+   "src": {
+    "text": "56a0dfd271"
+   }
+  },
+  "Educational certificate": {
+   "text": "প পড়াশোনার শংসাপত্র",
+   "src": {
+    "text": "71e8d3bd65"
+   }
+  },
+  "Educational certificates": {
+   "text": "প পড়াশোনার শংসাপত্রগুলি",
+   "src": {
+    "text": "5b3e913400"
+   }
+  },
+  "Electricity bill": {
+   "text": "বিদ্যুতের বিল",
+   "src": {
+    "text": "148656cab0"
+   }
+  },
+  "Enrolment in a UP institution": {
+   "text": "UP-এর কোনো প্রতিষ্ঠানে নাম নথিভুক্ত থাকা",
+   "src": {
+    "text": "2b05ed736c"
+   }
+  },
+  "FIR / post-mortem report": {
+   "text": "FIR / পোস্ট-মর্টেম রিপোর্ট",
+   "src": {
+    "text": "d966ad28ea"
+   }
+  },
+  "Fee receipt / admission proof": {
+   "text": "ফি রিসিট / ভর্তির প্রমাণ",
+   "src": {
+    "text": "3a40dad02d"
+   }
+  },
+  "Graduation certificate": {
+   "text": "গ্র্যাজুয়েশন সার্টিফিকেট",
+   "src": {
+    "text": "80b66658cf"
+   }
+  },
+  "Husband's death certificate": {
+   "text": "স্বামীর ডেথ সার্টিফিকেট",
+   "src": {
+    "text": "6a30393850"
+   }
+  },
+  "Income certificate": {
+   "text": "ইনকাম সার্টিফিকেট",
+   "src": {
+    "text": "34772dc166"
+   }
+  },
+  "Income certificate or BPL card": {
+   "text": "ইনকাম সার্টিফিকেট বা BPL কার্ড",
+   "src": {
+    "text": "ffc10c4997"
+   }
+  },
+  "Jan Aadhaar card": {
+   "text": "Jan Aadhaar কার্ড",
+   "src": {
+    "text": "e167415f7a"
+   }
+  },
+  "Job card": {
+   "text": "জব কার্ড",
+   "src": {
+    "text": "e9bcd2b01d"
+   }
+  },
+  "Job card (VB-G RAM G / MGNREGA)": {
+   "text": "জব কার্ড (VB-G RAM G / MGNREGA)",
+   "src": {
+    "text": "37ca70a498"
+   }
+  },
+  "LPG connection in the woman's name": {
+   "text": "মহিলার নামে LPG কানেকশন",
+   "src": {
+    "text": "9dbd2a2fdb"
+   }
+  },
+  "Land records": {
+   "text": "জমির রেকর্ড বা কাগজ",
+   "src": {
+    "text": "ce599545e5"
+   }
+  },
+  "MCP card": {
+   "text": "MCP কার্ড",
+   "src": {
+    "text": "74c2eba7ef"
+   }
+  },
+  "MCP card (mother & child protection card)": {
+   "text": "MCP কার্ড (মাদার অ্যান্ড চাইল্ড প্রোটেকশন কার্ড)",
+   "src": {
+    "text": "f653228911"
+   }
+  },
+  "Medical records": {
+   "text": "মেডিকেল রেকর্ড বা চিকিৎসার কাগজ",
+   "src": {
+    "text": "4543b481f1"
+   }
+  },
+  "Mobile number linked with Aadhaar": {
+   "text": "আধার কার্ডের সাথে লিংক করা মোবাইল নম্বর",
+   "src": {
+    "text": "c11fe2ed78"
+   }
+  },
+  "Mother's bank account": {
+   "text": "মায়ের ব্যাঙ্ক অ্যাকাউন্ট",
+   "src": {
+    "text": "5c3481d863"
+   }
+  },
+  "NET-JRF result": {
+   "text": "NET-JRF result",
+   "src": {
+    "text": "839264b0a8"
+   }
+  },
+  "NMMS exam result": {
+   "text": "NMMS exam result",
+   "src": {
+    "text": "5a9697db07"
+   }
+  },
+  "PAN card": {
+   "text": "PAN card",
+   "src": {
+    "text": "1a5fa13267"
+   }
+  },
+  "Parent's Aadhaar and PAN": {
+   "text": "Parent's Aadhaar and PAN",
+   "src": {
+    "text": "e23dc3553b"
+   }
+  },
+  "Passport": {
+   "text": "Passport",
+   "src": {
+    "text": "d5ed1ca0e3"
+   }
+  },
+  "Passport-size photo": {
+   "text": "Passport-size photo",
+   "src": {
+    "text": "d5022c7f02"
+   }
+  },
+  "PhD admission proof": {
+   "text": "PhD admission proof",
+   "src": {
+    "text": "37fd4352cb"
+   }
+  },
+  "Previous exam marksheet": {
+   "text": "Previous exam marksheet",
+   "src": {
+    "text": "f893d6372e"
+   }
+  },
+  "Project report": {
+   "text": "প্রজেক্ট রিপোর্ট",
+   "src": {
+    "text": "800416d7e2"
+   }
+  },
+  "Proof of house ownership": {
+   "text": "বাড়ি নিজের হওয়ার কাগজ",
+   "src": {
+    "text": "ed55723245"
+   }
+  },
+  "Proof of no pucca house": {
+   "text": "পাকা বাড়ি না থাকার প্রমাণ",
+   "src": {
+    "text": "4114923fa5"
+   }
+  },
+  "Ration card": {
+   "text": "রেশন কার্ড",
+   "src": {
+    "text": "42ce5c1636"
+   }
+  },
+  "School certificate": {
+   "text": "স্কুলের সার্টিফিকেট",
+   "src": {
+    "text": "294dbb363e"
+   }
+  },
+  "School enrolment": {
+   "text": "স্কুলে নাম লেখানোর কাগজ",
+   "src": {
+    "text": "970d1b0dd5"
+   }
+  },
+  "Self-declaration of no pucca house": {
+   "text": "নিজের পাকা বাড়ি নেই মর্মে নিজে লিখে দেওয়া ঘোষণা",
+   "src": {
+    "text": "4e2ea31af5"
+   }
+  },
+  "Sowing certificate / crop declaration": {
+   "text": "জমি চাষের সার্টিফিকেট / ফসলের ঘোষণা",
+   "src": {
+    "text": "442606f7bd"
+   }
+  },
+  "Transgender certificate / ID from the National Portal": {
+   "text": "ন্যাশনাল পোর্টাল থেকে ট্রান্সজেন্ডার সার্টিফিকেট / ID",
+   "src": {
+    "text": "db4c8f33a7"
+   }
+  },
+  "Vending certificate / ID card or Letter of Recommendation": {
+   "text": "ভেন্ডিং সার্টিফিকেট / ID কার্ড বা লেটার অফ রেকমেন্ডেশন",
+   "src": {
+    "text": "899021bd9c"
+   }
+  },
+  "Yellow or orange ration card": {
+   "text": "হলুদ বা কমলা রঙের রেশন কার্ড",
+   "src": {
+    "text": "6398c16c3b"
+   }
+  }
+ }
+}

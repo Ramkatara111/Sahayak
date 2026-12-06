@@ -3,3 +3,13 @@ venv/
 __pycache__/
 .pytest_cache/
 data/embeddings.npy
+data/embeddings.npz
+web/node_modules/
+web/dist/
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Local development logs
+uvicorn.log
+uvicorn-error.log

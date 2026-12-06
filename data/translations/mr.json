@@ -1,0 +1,1750 @@
+{
+ "language": "mr",
+ "generated_by": "Gemini via scripts/translate_content.py",
+ "reviewed": false,
+ "unofficial": true,
+ "schemes": {
+  "pm-kisan": {
+   "src": {
+    "name": "1158c10024",
+    "description": "af7f08f2b9",
+    "benefits": "6e4358b07d",
+    "notes": "f4f1251d3e",
+    "department": "3897b29137"
+   },
+   "name": "PM-KISAN",
+   "description": "जमीन असलेल्या शेतकरी कुटुंबांना थेट आर्थिक मदत.",
+   "benefits": "वर्षाला ₹6,000 तीन समान हप्त्यांमध्ये थेट बँक खात्यात.",
+   "notes": "कोणाला लाभ मिळणार नाही: घटनात्मक पदे भूषवणारे लोक, डॉक्टर, सीए सारखे व्यावसायिक आणि दरमहा ₹10,000 पेक्षा जास्त पेन्शन मिळवणारे लोक यांनाही वगळले आहे.",
+   "department": "Ministry of Agriculture & Farmers Welfare"
+  },
+  "pm-kmy": {
+   "src": {
+    "name": "994c9e3fe0",
+    "description": "242b8b5fdb",
+    "benefits": "2b827e4fef",
+    "notes": "6cca83ddfd",
+    "department": "3897b29137"
+   },
+   "name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+   "description": "छोट्या आणि अल्पभूधारक शेतकऱ्यांसाठी स्वेच्छेने पैसे भरून पेन्शन मिळवण्याची योजना.",
+   "benefits": "वय 60 पूर्ण झाल्यावर दरमहा ₹3,000 खात्रीशीर पेन्शन; शेतकरी जितके पैसे भरतो, तितकेच सरकारही भरते.",
+   "notes": "जमीन मर्यादा 2 हेक्टर (~4.94 एकर) आहे. दरमहा किती पैसे भरावे हे वयाच्या हिशोबाने ठरते (₹55–200).",
+   "department": "Ministry of Agriculture & Farmers Welfare"
+  },
+  "pmfby": {
+   "src": {
+    "name": "7c1eebc704",
+    "description": "038ad29014",
+    "benefits": "47471c095b",
+    "notes": "59cfaac474",
+    "department": "3897b29137"
+   },
+   "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+   "description": "नैसर्गिक आपत्ती, कीटक आणि रोगांमुळे पिकांचे नुकसान झाल्यास पीक विमा.",
+   "benefits": "ठराविक पिकांसाठी कमी विमा हप्त्यात विम्याचे संरक्षण (खरीप 2%, रब्बी 1.5%, व्यापारी/बागवानी पिके 5%).",
+   "notes": "भाडेतत्त्वावर शेती करणारे आणि वाटेकरी शेतकरीही नाव नोंदवू शकतात; पीक आणि परिसर तुमच्या राज्याकडून ठरवलेला असावा.",
+   "department": "Ministry of Agriculture & Farmers Welfare"
+  },
+  "kcc": {
+   "src": {
+    "name": "c2bdeba42d",
+    "description": "a77fcd1e56",
+    "benefits": "83d59abdda",
+    "notes": "0daf2112bc",
+    "department": "1f6c4e8e4f"
+   },
+   "name": "Kisan Credit Card (KCC)",
+   "description": "शेतकरी, मासेमार आणि पशुपालकांसाठी अल्प मुदतीचे क्रेडिट कार्ड.",
+   "benefits": "कमी व्याजावर विना-तारण पीक कर्ज, आणि वेळच्या वेळी कर्ज फेडल्यास अजून व्याजात सवलत.",
+   "notes": "60 वर्षांवरील कर्जदारांना हमीदार (co-borrower) द्यावा लागू शकतो. कर्जाची मर्यादा आणि व्याजातील सवलत वेळोवेळी बदलली जाते.",
+   "department": "Department of Financial Services / RBI"
+  },
+  "pm-kusum-b": {
+   "src": {
+    "name": "32ce39dae8",
+    "description": "ca757457ba",
+    "notes": "1745b1cf3d",
+    "department": "a6edb8e067"
+   },
+   "name": "PM-KUSUM (Component B) – Solar Pumps",
+   "description": "स्वतःचे स्वतंत्र सोलर कृषी पंप बसवण्यासाठी अनुदान.",
+   "notes": "राज्याच्या नोडल एजन्सीमार्फत राबवले जाते; राज्याचा हिस्सा वेगवेगळा असतो.",
+   "department": "Ministry of New & Renewable Energy"
+  },
+  "soil-health-card": {
+   "src": {
+    "name": "71cf2d0b04",
+    "description": "bcaacf5f37",
+    "benefits": "6111ef5213",
+    "department": "3897b29137"
+   },
+   "name": "Soil Health Card Scheme",
+   "description": "पिकानुसार खतांच्या शिफारसीसह मातीची मोफत तपासणी.",
+   "benefits": "तुमच्या जमिनीचा माती तपासणीचा मोफत अहवाल आणि खतांबाबत सल्ला.",
+   "department": "Ministry of Agriculture & Farmers Welfare"
+  },
+  "pmmsy": {
+   "src": {
+    "name": "970edefd18",
+    "description": "93bf02b085",
+    "benefits": "d7e53f4871",
+    "notes": "ca1aa3c6fe",
+    "department": "1623e6dcac"
+   },
+   "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+   "description": "मासेमारीचा व्यवसाय सुरू करण्यासाठी किंवा वाढवण्यासाठी मासेमार आणि मत्स्य उत्पादकांना मदत.",
+   "benefits": "मान्यताप्राप्त मासेमारी प्रकल्पांवर 40% प्रकल्पासाठी अनुदान (SC/ST/महिलांसाठी 60%).",
+   "notes": "मासेमार लोकांना थेट मदत मिळते (विमा, जगण्याचे साधन); इतर लोक मत्स्यव्यवसाय प्रकल्पाद्वारे पात्र ठरतात.",
+   "department": "Department of Fisheries"
+  },
+  "nlm-entrepreneurship": {
+   "src": {
+    "name": "31f3025d45",
+    "description": "b6a5bd5a54",
+    "benefits": "9322cafdea",
+    "notes": "bace5ff62d",
+    "department": "684bd1f478"
+   },
+   "name": "National Livestock Mission – Entrepreneurship",
+   "description": "कुक्कुटपालन, शेळी/मेंढी, वंदूक (सुअर) आणि चारा व्यवसायासाठी भांडवली अनुदान.",
+   "benefits": "मान्यताप्राप्त पशुसंवर्धन प्रकल्पांवर 50% भांडवली अनुदान (मर्यादेच्या अधीन राहून).",
+   "notes": "व्यक्ती, बचत गट (SHGs), FPOs आणि सहकारी संस्था अर्ज करू शकतात.",
+   "department": "Department of Animal Husbandry & Dairying"
+  },
+  "ab-pmjay": {
+   "src": {
+    "name": "160b9f58db",
+    "description": "66cf8af600",
+    "benefits": "39b5f0d800",
+    "notes": "f7f29e6ce6",
+    "department": "7eb6e393ee"
+   },
+   "name": "आयुष्मान भारत PM-JAY",
+   "description": "गरीब आणि गरजवंत कुटुंबांसाठी उपचाराचा संपूर्ण खर्च मोफत.",
+   "benefits": "सूचीबद्ध (empanelled) रुग्णालयांमध्ये प्रत्येक कुटुंबाला दरवर्षी ₹5 लाख पर्यंत उपचाराचा खर्च.",
+   "notes": "पात्रता SECC 2011 आणि राज्य सरकारच्या याद्यांनुसार ठरते. beneficiary.nha.gov.in या संकेतस्थळावर (आधार किंवा रेशन कार्ड नंबर टाकून) तुमच्या कुटुंबाचे नाव आहे का ते तपासा.",
+   "department": "नॅशनल हेल्थ अथॉरिटी"
+  },
+  "ayushman-vay-vandana": {
+   "src": {
+    "name": "7ff0510598",
+    "description": "2d713a7a75",
+    "benefits": "83299977a4",
+    "notes": "4bf7dacec1",
+    "department": "7eb6e393ee"
+   },
+   "name": "आयुष्मान वय वंदना कार्ड",
+   "description": "70 वर्षे किंवा त्याहून अधिक वयाच्या सर्व ज्येष्ठ नागरिकांसाठी, उत्पन्नाचा विचार न करता PM-JAY आरोग्य विमा.",
+   "benefits": "70 वर्षांवरील वृद्धांसाठी दरवर्षी ₹5 लाख पर्यंत आरोग्य विमा (जर कुटुंब आधीच PM-JAY मध्ये असेल, तर हा विमा त्यातच समाविष्ट होईल).",
+   "notes": "वय आधार कार्डनुसार ठरवले जाते. CGHS/ECHS/CAPF मधील लोकांनी यापैकी कोणतीही एकच योजना निवडावी.",
+   "department": "नॅशनल हेल्थ अथॉरिटी"
+  },
+  "pmmvy": {
+   "src": {
+    "name": "7fa2432e1c",
+    "description": "39637fea38",
+    "benefits": "12ecb04858",
+    "notes": "76b1a2a0b6",
+    "department": "77aa63d354"
+   },
+   "name": "प्रधानमंत्री मातृ वंदना योजना (PMMVY)",
+   "description": "गर्भवती आणि स्तनपान करणाऱ्या मातांसाठी आर्थिक मदत.",
+   "benefits": "पहिल्या अपत्यासाठी ₹5,000; आणि दुसरे अपत्य मुलगी असल्यास ₹6,000.",
+   "notes": "दुसऱ्या अपत्यासाठी मदत फक्त मुलगी असल्यास मिळेल. नियमित सरकारी नोकरी किंवा PSU मध्ये काम करणाऱ्या महिलांना याचा लाभ मिळणार नाही.",
+   "department": "महिला आणि बाल विकास मंत्रालय"
+  },
+  "jsy": {
+   "src": {
+    "name": "694073082c",
+    "description": "1c40d5bfb3",
+    "benefits": "94342a25d5",
+    "notes": "e48149de9f",
+    "department": "b29f13851b"
+   },
+   "name": "जननी सुरक्षा योजना (JSY)",
+   "description": "रुग्णालयातच प्रसूती व्हावी यासाठी प्रोत्साहन म्हणून आर्थिक मदत.",
+   "benefits": "रुग्णालयात प्रसूती झाल्यास रोख मदत (रक्कम राज्य आणि ग्रामीण/शहरी भागांनुसार बदलते).",
+   "notes": "चांगल्या कामगिरी करणाऱ्या राज्यांमध्ये फक्त BPL/SC/ST महिला पात्र ठरतात; तर कमी कामगिरी करणाऱ्या राज्यांमध्ये सरकारी रुग्णालयात प्रसूती होणाऱ्या सर्व महिला पात्र ठरतात.",
+   "department": "आरोग्य आणि कुटुंब कल्याण मंत्रालय"
+  },
+  "apy": {
+   "src": {
+    "name": "fbaa680654",
+    "description": "20bcef6556",
+    "benefits": "2080edc348",
+    "notes": "17f027677d",
+    "department": "fb3baabdbf"
+   },
+   "name": "अटल पेन्शन योजना (APY)",
+   "description": "विशेषतः असंघटित क्षेत्रातील कामगारांसाठी हमी देणारी पेन्शन योजना.",
+   "benefits": "वयाच्या 60 वर्षांनंतर, तुम्ही भरलेल्या पैशांनुसार दरमहा ₹1,000–5,000 ची हमीयुक्त पेन्शन.",
+   "notes": "इन्कम टॅक्स भरणारे लोक APY मध्ये सामील होऊ शकत नाहीत (Oct 2022 पासून नियम लागू).",
+   "department": "PFRDA / वित्त मंत्रालय"
+  },
+  "pm-sym": {
+   "src": {
+    "name": "188f591fe1",
+    "description": "6a5c8020ce",
+    "benefits": "b55238f0ea",
+    "notes": "18cf69ebd3",
+    "department": "315cd31fe9"
+   },
+   "name": "प्रधानमंत्री श्रम योगी मानधन (PM-SYM)",
+   "description": "कमी मासिक उत्पन्न असलेल्या असंघटित कामगारांसाठी पेन्शन योजना.",
+   "benefits": "वयाच्या 60 वर्षानंतर दरमहा ₹3,000 निश्चित पेन्शन; तुम्ही जेवढे पैसे भरता तेवढेच सरकारही भरते.",
+   "notes": "कामगाराचे स्वतःचे मासिक उत्पन्न ₹15,000 पेक्षा कमी असावे; यासाठी कुटुंबाचे उत्पन्न गृहीत धरले जाते.",
+   "department": "कामगार आणि रोजगार मंत्रालय"
+  },
+  "eshram": {
+   "src": {
+    "name": "4eee5e1213",
+    "description": "70f02463a8",
+    "benefits": "ec49b30370",
+    "department": "315cd31fe9"
+   },
+   "name": "ई-श्रम कार्ड",
+   "description": "असंघटित कामगारांची राष्ट्रीय पातळीवर नोंदणी, ज्यामुळे त्यांना सरकारी योजनांचा लाभ मिळतो.",
+   "benefits": "असंघटित कामगारांसाठी युनिव्हर्सल अकाउंट नंबर (UAN) आणि जोडलेल्या योजनांचा लाभ.",
+   "department": "कामगार आणि रोजगार मंत्रालय"
+  },
+  "pmsby": {
+   "src": {
+    "name": "8bb5dbc85e",
+    "description": "49bccc2314",
+    "benefits": "5636d5cd3b",
+    "notes": "7ef9435fdc",
+    "department": "b3cd30fe08"
+   },
+   "name": "प्रधानमंत्री सुरक्षा विमा योजना (PMSBY)",
+   "description": "कमी खर्चात अपघाती मृत्यू आणि अपंगत्वासाठी विमा संरक्षण.",
+   "benefits": "वर्षाला फक्त ₹20 मध्ये ₹2 लाखांपर्यंतचा अपघात विमा (अंशतः अपंगत्व आल्यास ₹1 लाख).",
+   "notes": "बचत बँक खाते किंवा पोस्ट ऑफिसमध्ये खाते असणे आवश्यक आहे.",
+   "department": "वित्तीय सेवा विभाग"
+  },
+  "pmjjby": {
+   "src": {
+    "name": "17c4d00038",
+    "description": "fd414ee970",
+    "benefits": "eb1b94119a",
+    "notes": "212b0c9e3c",
+    "department": "b3cd30fe08"
+   },
+   "name": "प्रधानमंत्री जीवन ज्योती विमा योजना (PMJJBY)",
+   "description": "कमी खर्चाचा जीवन विमा.",
+   "benefits": "दरवर्षी ₹436 भरून ₹2 लाख विमा संरक्षण.",
+   "notes": "जर तुम्ही वय 50 होण्यापूर्वी सामील झालात, तर हे संरक्षण वय 55 पर्यंत सुरू ठेवता येते.",
+   "department": "Department of Financial Services"
+  },
+  "pmjdy": {
+   "src": {
+    "name": "8a257c4164",
+    "description": "19e9b0a0cc",
+    "benefits": "f8b231dfc7",
+    "notes": "5d8354e967",
+    "department": "b3cd30fe08"
+   },
+   "name": "प्रधानमंत्री जन धन योजना (PMJDY)",
+   "description": "प्रत्येकासाठी शून्य-शिल्लक असलेले बेसिक बँक खाते.",
+   "benefits": "RuPay डेबिट कार्ड, अपघाती विमा आणि ओव्हरड्राफ्ट सुविधेसह शून्य-शिल्लक खाते.",
+   "notes": "10 वर्षांपेक्षा जास्त वयाची मुले पालकांच्या देखरेखीखाली खाते उघडू शकतात.",
+   "department": "Department of Financial Services"
+  },
+  "pm-old-age-pension": {
+   "src": {
+    "name": "9116c1e981",
+    "description": "7e79bd5b62",
+    "benefits": "0f29f955fe",
+    "notes": "acc17cebc7",
+    "department": "dde71d6a61"
+   },
+   "name": "प्रधानमंत्री वृद्धावस्था पेन्शन योजना (पूर्वीचे IGNOAPS)",
+   "description": "BPL कुटुंबांमधील वृद्धांसाठी पेन्शन.",
+   "benefits": "केंद्रीय पेन्शन ₹200 प्रति महिना (वय 60–79) आणि ₹500 प्रति महिना (वय 80+); बहुतांश राज्ये यात भर घालतात.",
+   "notes": "October 2026 मध्ये इंदिरा गांधी राष्ट्रीय वृद्धापकाळ पेन्शन योजनेचे नाव बदलले. तुमच्या राज्याच्या समाज कल्याण विभागामार्फत अर्ज करा.",
+   "department": "Ministry of Rural Development (NSAP)"
+  },
+  "ignwps": {
+   "src": {
+    "name": "a11ee30526",
+    "description": "8802ad9671",
+    "benefits": "8467d37abe",
+    "department": "dde71d6a61"
+   },
+   "name": "इंदिरा गांधी राष्ट्रीय विधवा पेन्शन योजना (IGNWPS)",
+   "description": "BPL कुटुंबांमधील विधवा महिलांसाठी पेन्शन.",
+   "benefits": "केंद्रीय पेन्शन ₹300 प्रति महिना (वय 80+ साठी ₹500); राज्ये स्वतःची अतिरिक्त रक्कम जोडतात.",
+   "department": "Ministry of Rural Development (NSAP)"
+  },
+  "igndps": {
+   "src": {
+    "name": "3f2dc743a8",
+    "description": "b8dc8fcf14",
+    "benefits": "8467d37abe",
+    "department": "dde71d6a61"
+   },
+   "name": "इंदिरा गांधी राष्ट्रीय अपंग पेन्शन योजना (IGNDPS)",
+   "description": "BPL कुटुंबांमधील तीव्र अपंगत्व असलेल्या व्यक्तींसाठी पेन्शन.",
+   "benefits": "केंद्रीय पेन्शन ₹300 प्रति महिना (वय 80+ साठी ₹500); राज्ये स्वतःची अतिरिक्त रक्कम जोडतात.",
+   "department": "Ministry of Rural Development (NSAP)"
+  },
+  "rashtriya-vayoshri": {
+   "src": {
+    "name": "a742838946",
+    "description": "84608ef749",
+    "benefits": "9264aa3479",
+    "notes": "8e83dde603",
+    "department": "c5084608d8"
+   },
+   "name": "राष्ट्रीय वयोश्री योजना",
+   "description": "ज्येष्ठ नागरिकांसाठी मोफत सहाय्यक साधने.",
+   "benefits": "चालण्याची काठी, ऐकण्याचे यंत्र, चष्मा, व्हीलचेअर आणि कृत्रिम दात यांसारखी मोफत साधने.",
+   "notes": "उत्पन्नाची मर्यादा ₹15,000 प्रति महिना आहे, किंवा BPL कार्ड असावे.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "scss": {
+   "src": {
+    "name": "b31f7133ec",
+    "description": "2b180561b5",
+    "benefits": "c2befb0f00",
+    "notes": "6594023d66",
+    "department": "520d7d6705"
+   },
+   "name": "ज्येष्ठ नागरिक बचत योजना (SCSS)",
+   "description": "ज्येष्ठ नागरिकांसाठी सरकारची हमी असलेली बचत योजना.",
+   "benefits": "फिक्स्ड डिपॉझिटसारखी बचत, ज्यावर सरकार ठरवून देते तो व्याजदर मिळतो (प्रत्येक तिमाहीत बदलतो), आणि प्रत्येक तिमाहीला व्याज मिळते.",
+   "notes": "सेवानिवृत्त संरक्षण दलातील कर्मचारी वयाच्या 50 व्या वर्षापासून आणि इतर सेवानिवृत्त कर्मचारी वयाच्या 55 व्या वर्षापासून (सेवानिवृत्तीच्या 1 महिन्याच्या आत) यात सामील होऊ शकतात.",
+   "department": "Ministry of Finance (Post Office / banks)"
+  },
+  "pmgkay": {
+   "src": {
+    "name": "180da2d2a4",
+    "description": "2b762977be",
+    "benefits": "cd0b0e8e57",
+    "notes": "2c23467117",
+    "department": "a8e0de27bc"
+   },
+   "name": "प्रधानमंत्री गरीब कल्याण अन्न योजना (PMGKAY)",
+   "description": "राष्ट्रीय अन्न सुरक्षा कायद्यांतर्गत येणाऱ्या कुटुंबांसाठी मोफत अन्नधान्य.",
+   "benefits": "प्रत्येक व्यक्तीला प्रति महिना 5 किलो मोफत अन्नधान्य (अंत्योदय कुटुंबाला 35 किलो).",
+   "notes": "तुमच्याकडे NFSA (प्राधान्य किंवा अंत्योदय) रेशन कार्ड असणे आवश्यक आहे.",
+   "department": "Department of Food & Public Distribution"
+  },
+  "pmuy": {
+   "src": {
+    "name": "30d81b5157",
+    "description": "2bad1de485",
+    "benefits": "1f6718a43f",
+    "department": "e7284ed21a"
+   },
+   "name": "प्रधानमंत्री उज्ज्वला योजना (PMUY)",
+   "description": "गरीब कुटुंबांमधील महिलांसाठी मोफत LPG कनेक्शन.",
+   "benefits": "डिपॉझिटशिवाय LPG कनेक्शन, सोबत पहिला सिलिंडर आणि शेगडी मोफत; सिलिंडरवर सबसिडी मिळेल.",
+   "department": "Ministry of Petroleum & Natural Gas"
+  },
+  "pmay-u-2": {
+   "src": {
+    "name": "1732ec07c3",
+    "description": "0b9d0d1f83",
+    "benefits": "3b6df8b0df",
+    "notes": "a03c506d85",
+    "department": "770a7fefec"
+   },
+   "name": "प्रधानमंत्री आवास योजना – अर्बन 2.0",
+   "description": "शहरी भागातील EWS/LIG/MIG कुटुंबांना घर बांधण्यासाठी, खरेदी करण्यासाठी किंवा भाड्याने घेण्यासाठी मदत.",
+   "benefits": "घर बांधण्यासाठी मदत, परवडणारी घरे किंवा गृहकर्जाच्या व्याजावर ₹1.80 लाख पर्यंत सबसिडी.",
+   "notes": "EWS साठी उत्पन्न ₹3 लाख पर्यंत, LIG साठी ₹3-6 लाख, MIG साठी ₹6-9 लाख. तुम्हाला कोणत्या योजनेचा लाभ मिळेल हे तुमच्या उत्पन्नावर अवलंबून असते.",
+   "department": "Ministry of Housing & Urban Affairs"
+  },
+  "pmay-g": {
+   "src": {
+    "name": "75723e11c8",
+    "description": "eb3cc5c0e2",
+    "benefits": "0963878e56",
+    "notes": "510f562496",
+    "department": "85a8c330eb"
+   },
+   "name": "प्रधानमंत्री आवास योजना – ग्रामीण",
+   "description": "पक्के घर नसलेल्या ग्रामीण कुटुंबांना घर बांधण्यासाठी मदत.",
+   "benefits": "घर बांधण्यासाठी ₹1.20 लाख (मैदानी भाग) / ₹1.30 लाख (डोंगराळ/कठीण भाग), तसेच शौचालय बांधण्यासाठी मदत.",
+   "notes": "pmayg.nic.in या वेबसाइटवर आवास यादीत तुमचे नाव तपासा. SECC 2011 आणि आवास+ सर्वेक्षणाच्या याद्यांमधून लाभार्थ्यांची निवड केली जाते.",
+   "department": "Ministry of Rural Development"
+  },
+  "pm-surya-ghar": {
+   "src": {
+    "name": "dac90336f2",
+    "description": "d82d67608d",
+    "notes": "b775d61379",
+    "department": "a6edb8e067",
+    "benefits": "7126d99619"
+   },
+   "name": "PM सूर्य घर: मुफ्त बिजली योजना",
+   "description": "स्वतःच्या घराच्या छतावर सोलर पॅनेल बसवण्यासाठी सबसिडी.",
+   "notes": "घराचे छत योग्य असावे आणि वीज कनेक्शन कायदेशीर असावे.",
+   "department": "Ministry of New & Renewable Energy",
+   "benefits": "घराच्या छतावर सोर पॅनेल बसवण्यासाठी ₹78,000 पर्यंत अनुदान; दरमहा 300 युनिट्सपर्यंत मोफत वीज."
+  },
+  "ssy": {
+   "src": {
+    "name": "0ea81dd2f7",
+    "description": "55c953bcab",
+    "benefits": "47e2679250",
+    "department": "520d7d6705",
+    "notes": "ef9c7d5edf"
+   },
+   "name": "सुकन्या समृद्धी योजना (SSY)",
+   "description": "मुलींसाठी जास्त व्याज देणारे छोटी बचत खाते.",
+   "benefits": "सरकारने ठरवलेल्या दराने करमुक्त बचत; वर्षाला ₹250 पासून ₹1.5 लाख पर्यंत रक्कम जमा करता येते.",
+   "department": "Ministry of Finance (Post Office / banks)",
+   "notes": "मुलीचे वय 10 वर्षे होण्यापूर्वी खाते उघडणे आवश्यक आहे. पालक किंवा कायदेशीर භిक्षक हे खाते उघडतात; खात्यात मुलीची माहिती भरावी."
+  },
+  "nps-vatsalya": {
+   "src": {
+    "name": "3d3645e245",
+    "description": "6c6b4f34ce",
+    "notes": "5b3033ccc0",
+    "department": "ddf794cdf5",
+    "benefits": "124314e08c"
+   },
+   "name": "NPS वात्सल्य",
+   "description": "पालकांनी मुलांसाठी उघडलेले पेन्शन बचत खाते.",
+   "notes": "पालक किंवा कायदेशीर संरक्षक याद्वारे खाते उघडू शकतात. प्रोफाइलमध्ये मुलाची माहिती भरा.",
+   "department": "PFRDA",
+   "benefits": "मुलांसाठी दीर्घकालीन NPS खाते; वयाच्या 18 व्या वर्षी हे नियमित NPS खात्यात बदलते."
+  },
+  "day-nrlm": {
+   "src": {
+    "name": "1d87734910",
+    "description": "b8d193f240",
+    "benefits": "784eb1806a",
+    "notes": "f81d66483a",
+    "department": "85a8c330eb"
+   },
+   "name": "DAY-NRLM (स्वयं सहाय्यता गट)",
+   "description": "ग्रामीण गरीब महिलांना कर्ज आणि रोजगारासाठी स्वयं सहाय्यता गटांमध्ये (SHG) संघटित करणे.",
+   "benefits": "स्वयं सहाय्यता गटांमार्फत फिरता निधी, समुदाय गुंतवणूक निधी आणि सवलतीच्या दरात बँक कर्जे मिळतात.",
+   "notes": "तुमच्या गावातील SHG / ब्लॉक मिशन ऑफिसमार्फत सामील व्हा. लखपती दीदी मदत SHGs द्वारे दिली जाते.",
+   "department": "Ministry of Rural Development"
+  },
+  "pm-poshan": {
+   "src": {
+    "name": "1549f44d7b",
+    "description": "8823c7f99f",
+    "benefits": "d12cf35d6c",
+    "notes": "01f7110f24",
+    "department": "990c2e60ff"
+   },
+   "name": "PM पोषण (मध्यान्ह भोजन)",
+   "description": "सरकारी आणि अनुदानित शाळांमधील मुलांसाठी मोफत ताजे जेवण.",
+   "benefits": "शाळेच्या प्रत्येक दिवशी मोफत पौष्टिक जेवण मिळेल.",
+   "notes": "फक्त सरकारी आणि सरकारी-अनुदानित शाळांमध्ये (आणि बालवाटिका).",
+   "department": "Ministry of Education"
+  },
+  "vb-g-ram-g": {
+   "src": {
+    "name": "35e680ad11",
+    "description": "499442246a",
+    "department": "85a8c330eb",
+    "benefits": "679c04033b",
+    "notes": "2539541f2e"
+   },
+   "name": "VB-G RAM G",
+   "description": "हातने कष्टाचे काम करण्यासाठी तयार असलेल्या ग्रामीण कुटुंबांना रोजगाराची हमी.",
+   "department": "Ministry of Rural Development",
+   "benefits": "प्रत्येक कुटुंबाला वर्षाला 125 दिवसांपर्यंत पगारासह काम, ज्यासाठी राष्ट्रीय किमान वेतन मिळते.",
+   "notes": "1 July 2026 पासून MGNREGA ची जागा घेतली. शेतीच्या मुख्य हंगामात काम बंद असते."
+  },
+  "pm-internship": {
+   "src": {
+    "name": "4b3be3cfb8",
+    "department": "24a400d326",
+    "description": "5cd1de2192",
+    "benefits": "8d7f5bc322",
+    "notes": "8f6545b0ab"
+   },
+   "name": "Prime Minister's Internship Scheme (PMIS)",
+   "department": "Ministry of Corporate Affairs",
+   "description": "टॉप कंपन्यांमध्ये 12 महिन्यांची पैशांची (स्टायपेंडची) इंटर्नशिप.",
+   "benefits": "12 महिन्यांच्या इंटर्नशिपदरम्यान दरमहा स्टायपेंड, सोबत एकदाच मिळणारी आर्थिक मदत आणि विमा संरक्षण.",
+   "notes": "April 2026 पासून: अंतिम वर्षाचे 18–25 वयोगटातील विद्यार्थी (कॉलेजच्या NOC सह) अर्ज करू शकतात; इतर 21–24 वयोगटातील. IIT/IIM/IISER पदवीधर आणि CA/CS/MBBS/MBA/मास्टर्स डिग्री धारक यात येत नाहीत. प्रत्येक कुटुंबातील सदस्यावर (स्वतः, आई-वडील, पती/पत्नी) उत्पन्नाची मर्यादा लागू आहे."
+  },
+  "pmkvy": {
+   "src": {
+    "name": "72aac82d3a",
+    "description": "5ae0c7ef68",
+    "benefits": "48abab7e9f",
+    "notes": "b1a4b41503",
+    "department": "6cb81d1893"
+   },
+   "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+   "description": "मोफत अल्प मुदतीचे कौशल्य प्रशिक्षण आणि प्रमाणपत्र.",
+   "benefits": "मोफत उद्योग-उपयुक्त प्रशिक्षण, प्रमाणपत्र आणि नोकरीसाठी मदत.",
+   "notes": "आधीपासून काम करणाऱ्या लोकांसाठी Recognition of Prior Learning (RPL) चा समावेश आहे.",
+   "department": "Ministry of Skill Development & Entrepreneurship"
+  },
+  "ddu-gky": {
+   "src": {
+    "name": "a3d5e0bb52",
+    "description": "cf4890ae24",
+    "benefits": "f22a456222",
+    "notes": "3dc2d301ec",
+    "department": "85a8c330eb"
+   },
+   "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+   "description": "ग्रामीण भागातील गरीब तरुणांसाठी नोकरीशी जोडलेले कौशल्य प्रशिक्षण.",
+   "benefits": "मोफत राहण्याची/राहण्याची सोय नसलेले प्रशिक्षण आणि नोकरीची हमी.",
+   "notes": "महिला, SC, ST, PwD आणि इतर विशेष गटांसाठी जास्तीत जास्त वय 45 आहे.",
+   "department": "Ministry of Rural Development"
+  },
+  "naps": {
+   "src": {
+    "name": "adf7c794fa",
+    "description": "25d576b268",
+    "benefits": "f288cc0ddb",
+    "notes": "e617a2434d",
+    "department": "6cb81d1893"
+   },
+   "name": "National Apprenticeship Promotion Scheme (NAPS)",
+   "description": "उद्योगांमध्ये पगारी अप्रेंटिसशिप ज्यामध्ये स्टायपेंडचा काही भाग सरकार देते.",
+   "benefits": "अप्रेंटिसशिप दरम्यान दरमहा स्टायपेंड, ज्याचा काही भाग सरकारकडून दिला जातो.",
+   "notes": "धोकादायक कामांसाठी कमीत कमी वय 18 आहे.",
+   "department": "Ministry of Skill Development & Entrepreneurship"
+  },
+  "pm-svanidhi": {
+   "src": {
+    "name": "d2d6b9ffea",
+    "description": "871c677024",
+    "benefits": "472e443402",
+    "notes": "dc61aa52b2",
+    "department": "770a7fefec"
+   },
+   "name": "PM SVANidhi",
+   "description": "पथविक्रेत्यांसाठी विना-गहाण खेळते भांडवल कर्ज.",
+   "benefits": "₹15,000 पर्यंत कर्जे, नंतर ₹25,000, आणि नंतर ₹50,000; 7% व्याज सवलत, डिजिटल कॅशबॅक आणि दुसरे कर्ज परतफेड केल्यानंतर UPI-लिंक केलेले RuPay क्रेडिट कार्ड.",
+   "notes": "Aug 2025 मध्ये पुनर्रचनेत बदल करून 31 March 2030 पर्यंत वाढवले.",
+   "department": "Ministry of Housing & Urban Affairs"
+  },
+  "pm-vishwakarma": {
+   "src": {
+    "name": "ad66e30f49",
+    "description": "9001e6bff9",
+    "benefits": "85c2733447",
+    "notes": "80a12909f5",
+    "department": "cc91d3a0b5"
+   },
+   "name": "PM Vishwakarma",
+   "description": "18 व्यवसायातील पारंपारिक कारागीर आणि शिल्पकारांसाठी मदत.",
+   "benefits": "ओळखपत्र, ₹15,000 टूलकिटसाठी मदत, स्टायपेंडसह कौशल्य प्रशिक्षण, आणि 5% व्याजाने विना-तारण कर्जे (₹1 lakh + ₹2 lakh).",
+   "notes": "कुटुंबातून फक्त एकच व्यक्ती; दिलेल्या 18 व्यवसायांपैकी एका Kam करत असणे आवश्यक आहे (सुतार, कुंभार, शिंपी इ.).",
+   "department": "Ministry of MSME"
+  },
+  "mudra": {
+   "src": {
+    "name": "1fccd73d26",
+    "description": "c13cad0944",
+    "benefits": "33f15f98aa",
+    "notes": "b023c403d2",
+    "department": "b3cd30fe08"
+   },
+   "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+   "description": "शेतीव्यतिरिक्त इतर सूक्ष्म आणि छोट्या व्यवसायांसाठी विना-गहाण कर्ज.",
+   "benefits": "कर्ज: शिफू ₹50,000 पर्यंत, किशोर ₹5 लाख पर्यंत, तरुण ₹10 लाख पर्यंत, तरुण प्लस ₹20 लाख पर्यंत.",
+   "notes": "तरुण प्लस फक्त त्यांच्यासाठी आहे ज्यांनी आधीचे तरुण कर्ज फेडले आहे.",
+   "department": "Department of Financial Services"
+  },
+  "stand-up-india": {
+   "src": {
+    "name": "c487baeb2f",
+    "description": "cd289ea6cc",
+    "benefits": "57f63088e4",
+    "notes": "e30d16e71a",
+    "department": "d7c9dc9242"
+   },
+   "name": "स्टँड-अप इंडिया",
+   "description": "नवीन उद्योग सुरू करण्यासाठी SC/ST आणि महिला उद्योजकांसाठी बँक कर्ज.",
+   "benefits": "नवीन उद्योगासाठी ₹10 लाख ते ₹1 कोटी पर्यंतचे एकत्रित कर्ज.",
+   "notes": "उत्पादन (मॅन्युफॅक्चरिंग), सेवा, व्यापार किंवा शेतीपूरक व्यवसायातील पहिल्यांदाच सुरू करत असलेल्या (ग्रीनफिल्ड) उद्योगासाठी.",
+   "department": "डिपार्टमेंट ऑफ फायनान्शियल सर्व्हिसेस / SIDBI"
+  },
+  "pmegp": {
+   "src": {
+    "name": "471d538a00",
+    "description": "0cd26d8bb6",
+    "benefits": "a6011980c4",
+    "notes": "2465c54ad9",
+    "department": "6fe9b8127c"
+   },
+   "name": "पीएमईजीपी (PMEGP)",
+   "description": "नवीन छोटे उद्योग सुरू करण्यासाठी कर्जावर मिळणारी सबसिडी.",
+   "benefits": "प्रकल्पाच्या किमतीच्या 15–35% पर्यंत मार्जिन मनी सबसिडी (ग्रामीण भाग आणि विशेष प्रवर्गांसाठी जास्त).",
+   "notes": "₹10 लाख (उत्पादन) / ₹5 लाख (सेवा) पेक्षा जास्त प्रकल्पांसाठी इयत्ता 8 वी पास असणे आवश्यक आहे.",
+   "department": "मंत्रालय MSME / KVIC"
+  },
+  "udid": {
+   "src": {
+    "name": "544177eb92",
+    "department": "7ca2f3cd87",
+    "description": "b275db6af4",
+    "benefits": "759d88ddf7"
+   },
+   "name": "युनिक डिसॅबिलिटी आयडी (UDID) कार्ड",
+   "department": "डिपार्टमेंट ऑफ एमपॉवरमेंट ऑफ PwD",
+   "description": "अपंगत्वासाठी एकच राष्ट्रीय प्रमाणपत्र आणि ID कार्ड.",
+   "benefits": "देशभरात चालणारे अपंगत्वाचे प्रमाणपत्र आणि ID, ज्याचा वापर सर्व प्रकारच्या अपंगत्वाच्या लाभांसाठी केला जातो."
+  },
+  "adip": {
+   "src": {
+    "name": "749c8197b4",
+    "description": "7a1f28b2d7",
+    "benefits": "4cdc2c2360",
+    "department": "7ca2f3cd87"
+   },
+   "name": "एडीआयपी (ADIP) योजना",
+   "description": "दिव्यांग व्यक्तींसाठी मोफत किंवा सवलतीच्या दरात मिळणारी साधने आणि उपकरणे.",
+   "benefits": "मोफत साहाय्यक साधने (उत्पन्न ≤ ₹22,500/महिन्यापर्यंत असल्यास 100%; ₹30,000/महिन्यापर्यंत असल्यास 50%).",
+   "department": "डिपार्टमेंट ऑफ एमपॉवरमेंट ऑफ PwD"
+  },
+  "pre-matric-pwd": {
+   "src": {
+    "name": "73017fe921",
+    "description": "078e23c0c5",
+    "benefits": "13ddce6c00",
+    "department": "7ca2f3cd87"
+   },
+   "name": "दिव्यांग विद्यार्थ्यांसाठी प्री-मॅट्रिक स्कॉलरशिप",
+   "description": "इयत्ता 9-10 मधील दिव्यांग विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "दरमहा निर्वाह भत्ता आणि पुस्तके व दिव्यांगांसाठीचा भत्ता.",
+   "department": "डिपार्टमेंट ऑफ एमपॉवरमेंट ऑफ PwD"
+  },
+  "post-matric-pwd": {
+   "src": {
+    "name": "dc6e1840ea",
+    "description": "f43ec69e65",
+    "benefits": "b485ef750d",
+    "department": "7ca2f3cd87"
+   },
+   "name": "दिव्यांग विद्यार्थ्यांसाठी पोस्ट-मॅट्रिक स्कॉलरशिप",
+   "description": "इयत्ता 11 वी ते पीएचडी पर्यंतच्या दिव्यांग विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "निर्वाह भत्ता, फी परतावा आणि दिव्यांग व्यक्तींसाठीचे विशेष भत्ते.",
+   "department": "डिपार्टमेंट ऑफ एमपॉवरमेंट ऑफ PwD"
+  },
+  "smile-transgender": {
+   "src": {
+    "name": "eb66020699",
+    "description": "4acf5e5a15",
+    "benefits": "40eb6bf01a",
+    "department": "c5084608d8",
+    "notes": "95ce498df2"
+   },
+   "name": "स्माइल - ट्रान्सजेंडर व्यक्तींसाठी आधार (SMILE)",
+   "description": "ट्रान्सजेंडर व्यक्तींसाठी कल्याणकारी आणि पुनर्वसन साहाय्य.",
+   "benefits": "स्कॉलरशिप, कौशल्य प्रशिक्षण, निवारा गृहे (गरिमा गृह), आणि राष्ट्रीय पोर्टलद्वारे आरोग्य विमा संरक्षण.",
+   "department": "मंत्रालय ऑफ सोशल जस्टिस अँड एम्पॉवरमेंट",
+   "notes": "पहिले नॅशनल पोर्टलवरून तुमचे ट्रान्सजेंडर प्रमाणपत्र आणि ID कार्ड मिळवा."
+  },
+  "post-matric-sc": {
+   "src": {
+    "name": "2198bcacf7",
+    "description": "96fa95f3e7",
+    "benefits": "3779b85081",
+    "department": "c5084608d8"
+   },
+   "name": "SC विद्यार्थ्यांसाठी पोस्ट-मॅट्रिक स्कॉलरशिप",
+   "description": "इयत्ता 11 वी ते पीएचडी पर्यंतच्या SC विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "सर्व सक्तीची फी आणि शैक्षणिक भत्ता, DBT द्वारे जमा केला जाईल.",
+   "department": "मंत्रालय ऑफ सोशल जस्टिस अँड एम्पॉवरमेंट"
+  },
+  "pre-matric-sc": {
+   "src": {
+    "name": "74a1194621",
+    "description": "39b3009b9d",
+    "benefits": "55feb1f75e",
+    "department": "c5084608d8"
+   },
+   "name": "Pre-Matric Scholarship for SC Students (Class 9–10)",
+   "description": "Class 9 आणि 10 मधील SC विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+   "benefits": "वार्षिक शिष्यवृत्ती ₹3,500 (शाळेत येऊन जाणारे विद्यार्थी) / ₹7,000 (वस्तीगृहात राहणारे विद्यार्थी) आणि सोबत इतर खर्च.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "post-matric-st": {
+   "src": {
+    "name": "26b9edf332",
+    "description": "74cb1bac60",
+    "benefits": "ee2c35aa32",
+    "department": "55ad0999f0"
+   },
+   "name": "Post-Matric Scholarship for ST Students",
+   "description": "Class 11 पासून PhD पर्यंतच्या ST विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+   "benefits": "फी परत मिळते आणि निर्वाह भत्ता मिळतो.",
+   "department": "Ministry of Tribal Affairs"
+  },
+  "pre-matric-st": {
+   "src": {
+    "name": "ca332e5079",
+    "description": "7e9fd57f79",
+    "benefits": "0984a9abe1",
+    "department": "55ad0999f0"
+   },
+   "name": "Pre-Matric Scholarship for ST Students (Class 9–10)",
+   "description": "Class 9 आणि 10 मधील ST विद्यार्थ्यांसाठी शिष्यवृत्ती.",
+   "benefits": "10 महिन्यांसाठी दरमहा शिष्यवृत्ती (वस्तीगृहातील विद्यार्थ्यांसाठी जास्त).",
+   "department": "Ministry of Tribal Affairs"
+  },
+  "pm-yasasvi-post": {
+   "src": {
+    "name": "4351e9939d",
+    "description": "f11c9d116e",
+    "benefits": "7eb3872ed4",
+    "notes": "aec44bba82",
+    "department": "c5084608d8"
+   },
+   "name": "PM YASASVI Post-Matric Scholarship (OBC/EBC/DNT)",
+   "description": "OBC, EBC आणि DNT विद्यार्थ्यांसाठी पोस्ट-मॅट्रिक शिष्यवृत्ती.",
+   "benefits": "निर्वाह भत्ता आणि फी परत मिळते (राज्याच्या नियमांनुसार).",
+   "notes": "EBC (आर्थिकदृष्ट्या मागास जनरल) आणि DNT विद्यार्थी सुद्धा पात्र आहेत; या ॲपमध्ये ते वेगळे प्रवर्ग नाहीत.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "pm-yasasvi-pre": {
+   "src": {
+    "name": "131971aa44",
+    "description": "817e42d523",
+    "benefits": "8140f0a8c9",
+    "department": "c5084608d8"
+   },
+   "name": "PM YASASVI Pre-Matric Scholarship (OBC/EBC/DNT, Class 9–10)",
+   "description": "Class 9-10 मधील OBC, EBC आणि DNT विद्यार्थ्यांसाठी प्री-मॅट्रिक शिष्यवृत्ती.",
+   "benefits": "वार्षिक शिष्यवृत्ती ₹4,000.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "top-class-sc": {
+   "src": {
+    "name": "754bd00a26",
+    "description": "30fcf25653",
+    "benefits": "f6de4de36c",
+    "notes": "6825cfbcd2",
+    "department": "c5084608d8"
+   },
+   "name": "Scholarship for Top Class Education for SC Students",
+   "description": "यादीत असलेल्या मोठ्या संस्थांमध्ये (IITs, IIMs, NITs, AIIMS इत्यादी) प्रवेश घेतलेल्या SC विद्यार्थ्यांना पूर्ण मदत.",
+   "benefits": "संपूर्ण शिकवणी फी (tuition fee) आणि न परत मिळणाऱ्या इतर फी, राहण्याचा खर्च, पुस्तके आणि एक लॅपटॉप.",
+   "notes": "फक्त यादीत दिलेल्या संस्थांमधील विद्यार्थ्यांसाठी.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "nos-sc": {
+   "src": {
+    "name": "4cebf8c57b",
+    "description": "7881119d67",
+    "benefits": "3db163a76d",
+    "notes": "17c4af4169",
+    "department": "c5084608d8"
+   },
+   "name": "National Overseas Scholarship for SC Students",
+   "description": "SC विद्यार्थ्यांना परदेशात मास्टर किंवा PhD करण्यासाठी आर्थिक मदत.",
+   "benefits": "परदेशातील सर्वोत्तम विद्यापीठांमध्ये शिकण्यासाठी फी, राहण्याचा भत्ता, व्हिसा फी आणि विमान प्रवास खर्च.",
+   "notes": "वय 35 वर्षांपेक्षा कमी असावे. डी-नोटिफाइड जमाती, भूमिहीन शेतमजूर आणि पारंपरिक कारागीर यांच्यासाठीही खुली आहे.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "nfsc": {
+   "src": {
+    "name": "c34e54abba",
+    "description": "bf446138ef",
+    "benefits": "5def623562",
+    "notes": "538a5e2794",
+    "department": "c5084608d8"
+   },
+   "name": "National Fellowship for SC Students (PhD)",
+   "description": "MPhil/PhD करणाऱ्या SC विद्यार्थ्यांसाठी संशोधन शिष्यवृत्ती.",
+   "benefits": "JRF/SRF स्तरावरील शिष्यवृत्ती तसेच इतर आकस्मिक खर्च आणि HRA.",
+   "notes": "निवड UGC-NET / CSIR-NET JRF द्वारे होते.",
+   "department": "Ministry of Social Justice & Empowerment"
+  },
+  "pre-matric-minority": {
+   "src": {
+    "name": "88be746ffc",
+    "description": "b317752f1e",
+    "benefits": "1c616d53dc",
+    "notes": "b7c654fde8",
+    "department": "3c871b2e9f"
+   },
+   "name": "Pre-Matric Scholarship for Minorities (Class 9–10)",
+   "description": "इयत्ता 9–10 मधील अल्पसंख्याक समाजातील विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "अ‍ॅडमिशन/ट्यूशन फी आणि निर्वाह भत्ता.",
+   "notes": "मागील परीक्षेत 50% गुण आवश्यक आहेत. इयत्ता 1–8 ची वर्गवारी 2022 मध्ये या योजनेतून काढून टाकण्यात आली आहे.",
+   "department": "Ministry of Minority Affairs"
+  },
+  "post-matric-minority": {
+   "src": {
+    "name": "b490fd7852",
+    "description": "ad172c4f38",
+    "benefits": "1c616d53dc",
+    "notes": "f2dea5abfa",
+    "department": "3c871b2e9f"
+   },
+   "name": "Post-Matric Scholarship for Minorities",
+   "description": "इयत्ता 11 वी पासून PhD पर्यंतच्या अल्पसंख्याक समाजातील विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "अ‍ॅडमिशन/ट्यूशन फी आणि निर्वाह भत्ता.",
+   "notes": "मागील परीक्षेत 50% गुण आवश्यक आहेत.",
+   "department": "Ministry of Minority Affairs"
+  },
+  "mcm-minority": {
+   "src": {
+    "name": "638ca85ef2",
+    "description": "f4db2a0939",
+    "benefits": "9c6c695573",
+    "notes": "78c22a5c7a",
+    "department": "3c871b2e9f"
+   },
+   "name": "Merit-cum-Means Scholarship for Minorities (professional courses)",
+   "description": "तांत्रिक आणि व्यावसायिक अभ्यासक्रमांमधील अल्पसंख्याक विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "दरवर्षी ₹20,000 पर्यंत अभ्यासक्रम फी आणि निर्वाह भत्ता.",
+   "notes": "फक्त तांत्रिक/व्यावसायिक अभ्यासक्रमांसाठी; 50% गुण आवश्यक.",
+   "department": "Ministry of Minority Affairs"
+  },
+  "csss": {
+   "src": {
+    "name": "afd8043574",
+    "description": "27f4dc0a13",
+    "benefits": "f766153297",
+    "notes": "1acab26f9a",
+    "department": "990c2e60ff"
+   },
+   "name": "Central Sector Scheme of Scholarship for College Students",
+   "description": "इयत्ता 12 वी बोर्डाच्या परीक्षेत टॉप 20 पर्सेंटाइलमध्ये असणाऱ्या विद्यार्थ्यांसाठी गुणवत्ता स्कॉलरशिप.",
+   "benefits": "पदवीच्या पहिल्या तीन वर्षांसाठी ₹12,000/वर्ष आणि पदव्युत्तर शिक्षणासाठी ₹20,000/वर्ष.",
+   "notes": "तुमच्या इयत्ता 12 वी बोर्डात 80 व्या पर्सेंटाइलच्या वर असणे आवश्यक आहे आणि नियमित अभ्यासक्रमात शिकत असावे.",
+   "department": "Ministry of Education"
+  },
+  "nmmss": {
+   "src": {
+    "name": "3cf4e1ff1c",
+    "description": "dc0782ce8c",
+    "benefits": "a02ff7649c",
+    "notes": "fb38162981",
+    "department": "990c2e60ff"
+   },
+   "name": "National Means-cum-Merit Scholarship (NMMSS)",
+   "description": "कमी उत्पन्न असलेल्या कुटुंबांमधील गुणवान विद्यार्थ्यांसाठी, इयत्ता 9–12 ची स्कॉलरशिप.",
+   "benefits": "इयत्ता 9 पासून इयत्ता 12 पर्यंत दरवर्षी ₹12,000.",
+   "notes": "निवड इयत्ता 8 वी मध्ये दिलेल्या राज्य NMMS परीक्षेच्या माध्यमातून होते; फक्त सरकारी/अनुदानित/स्थानिक स्वराज्य संस्थांच्या शाळांसाठी.",
+   "department": "Ministry of Education"
+  },
+  "ishan-uday": {
+   "src": {
+    "name": "d18ddf2823",
+    "description": "0ac4aafa22",
+    "benefits": "69dfe9f23a",
+    "department": "6ef7bc8b71"
+   },
+   "name": "Ishan Uday Scholarship (North-East)",
+   "description": "ईशान्येकडील राज्यांमधील सामान्य पदवी अभ्यासक्रमांच्या विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "दरमहा ₹7,800 (सामान्य पदवी) किंवा दरमहा ₹8,000 (तांत्रिक/वैद्यकीय).",
+   "department": "UGC"
+  },
+  "pragati-aicte": {
+   "src": {
+    "name": "23fa864972",
+    "description": "8a5d270f13",
+    "benefits": "81df7cfad0",
+    "notes": "63a30f31cf",
+    "department": "cc457375e9"
+   },
+   "name": "AICTE Pragati Scholarship for Girls",
+   "description": "AICTE-मान्यताप्राप्त पदवी आणि पदविका अभ्यासक्रमांमधील मुलींसाठी स्कॉलरशिप.",
+   "benefits": "फी आणि इतर खर्चासाठी दरवर्षी ₹50,000.",
+   "notes": "फक्त AICTE-मान्यताप्राप्त तांत्रिक अभ्यासक्रमाचे पहिले किंवा दुसरे वर्ष (लॅटरल एंट्री); प्रति कुटुंब जास्तीत जास्त 2 मुली.",
+   "department": "AICTE"
+  },
+  "saksham-aicte": {
+   "src": {
+    "name": "367a9a966f",
+    "description": "1bf580fc9f",
+    "benefits": "81df7cfad0",
+    "department": "cc457375e9"
+   },
+   "name": "AICTE Saksham Scholarship (specially-abled)",
+   "description": "AICTE-मान्यताप्राप्त अभ्यासक्रमांमधील दिव्यांग विद्यार्थ्यांसाठी स्कॉलरशिप.",
+   "benefits": "फी आणि इतर खर्चासाठी दरवर्षी ₹50,000.",
+   "department": "AICTE"
+  },
+  "pm-vidyalaxmi": {
+   "src": {
+    "name": "386b7e7324",
+    "description": "15318263ae",
+    "benefits": "ac8131c92e",
+    "notes": "34d60b40a8",
+    "department": "990c2e60ff"
+   },
+   "name": "PM Vidyalaxmi (शिक्षणासाठी कर्ज)",
+   "description": "उत्तम उच्च शिक्षण संस्थांमध्ये शिकणाऱ्या विद्यार्थ्यांसाठी विना-गहाण (collateral-free) शिक्षणासाठी कर्ज.",
+   "benefits": "₹7.5 लाख पर्यंतच्या कर्जावर 75% क्रेडिट गॅरंटी; कुटुंबाचे वार्षिक उत्पन्न ₹8 लाख पर्यंत असल्यास ₹10 लाख पर्यंतच्या कर्जावर 3% व्याज सवलत.",
+   "notes": "फक्त अधिसूचित केलेल्या क्वालिटी हायर एज्युकेशन इन्स्टिट्यूशनमध्ये प्रवेश घेतल्यासच लागू. इतर सरकारी शिष्यवृत्ती किंवा फी परताव्यासोबत ही योजना घेता येणार नाही. तांत्रिक अभ्यासक्रमांसाठी उत्पन्न ₹4.5 लाख पर्यंत असलेल्या विद्यार्थ्यांना PM-USP CSIS अंतर्गत पूर्ण व्याज सवलत मिळते.",
+   "department": "शिक्षण मंत्रालय"
+  },
+  "up-kanya-sumangala": {
+   "src": {
+    "name": "e7ac335313",
+    "description": "b43251c44f",
+    "benefits": "7b58192ede",
+    "notes": "5d5fd1dc84",
+    "department": "088cc6e12e"
+   },
+   "name": "मुख्यमंत्री कन्या सुकन्या योजना",
+   "description": "मुलींच्या जन्मापासून ते पदवी किंवा डिप्लोमा प्रवेशापर्यंत टप्प्याटप्प्याने आर्थिक मदत.",
+   "benefits": "जन्म, लसीकरण आणि शाळा/कॉलेजमधील टप्प्यांवर मिळून सहा हप्त्यांमध्ये एकूण ₹25,000.",
+   "notes": "प्रत्येक कुटुंबातील जास्तीत जास्त दोन मुलींसाठी आणि कुटुंबाला जास्तीत जास्त दोन मुले असावीत (जुळी किंवा दत्तक मुलांच्या बाबतीत अपवाद आहे). मुलीची माहिती प्रोफाइलमध्ये भरावी.",
+   "department": "महिला आणि बाल विकास विभाग, UP"
+  },
+  "up-old-age-pension": {
+   "src": {
+    "name": "c5e7338c93",
+    "description": "5cccd619d7",
+    "benefits": "9df9a48abd",
+    "notes": "67abfef352",
+    "department": "9b6c401871"
+   },
+   "name": "UP वृद्धावस्था पेन्शन योजना",
+   "description": "UP मधील कमी उत्पन्न असलेल्या कुटुंबांमधील वृद्ध लोकांसाठी दरमहा पेन्शन.",
+   "benefits": "दरमहा ₹1,000, जे DBT द्वारे दर तीन महिन्यांनी दिले जातात.",
+   "notes": "उत्पन्नाची मर्यादा ₹46,080/वर्ष (ग्रामीण) किंवा ₹56,460/वर्ष (शहरी) आहे. काही स्त्रोतांच्या मते हे वाढवून ₹1,200/महिन्या केले आहे; पोर्टलवर खात्री करा.",
+   "department": "समाज कल्याण विभाग, UP"
+  },
+  "up-widow-pension": {
+   "src": {
+    "name": "bf74136dcf",
+    "description": "a040bff1da",
+    "benefits": "8b2b635719",
+    "department": "668ed85dcb"
+   },
+   "name": "UP निराश्रित महिला पेन्शन (विधवा पेन्शन)",
+   "description": "UP मधील विधवा आणि निराधार महिलांसाठी दरमहा पेन्शन.",
+   "benefits": "DBT द्वारे दरमहा ₹1,000.",
+   "department": "महिला कल्याण विभाग, UP"
+  },
+  "up-divyang-pension": {
+   "src": {
+    "name": "4a4821dea6",
+    "description": "15dc803dbe",
+    "benefits": "8b2b635719",
+    "notes": "2946990640",
+    "department": "0baac9e817"
+   },
+   "name": "UP दिव्यांग पेन्शन योजना",
+   "description": "UP मधील अपंग व्यक्तींसाठी दरमहा पेन्शन.",
+   "benefits": "DBT द्वारे दरमहा ₹1,000.",
+   "notes": "यासाठी वृद्धावस्था पेन्शनप्रमाणेच BPL पातळीची उत्पन्नाची मर्यादा लागू आहे.",
+   "department": "दिव्यांगजन सक्षमीकरण विभाग, UP"
+  },
+  "up-samuhik-vivah": {
+   "src": {
+    "name": "7e0cc71d0b",
+    "description": "ab323a0036",
+    "benefits": "1ad096f497",
+    "notes": "367fb277ee",
+    "department": "9b6c401871"
+   },
+   "name": "मुख्यमंत्री सामूहिक विवाह योजना",
+   "description": "सामूहिक विवाह कार्यक्रमांच्या माध्यमातून गरीब कुटुंबांमधील मुलींच्या लग्नासाठी आर्थिक मदत.",
+   "benefits": "सामूहिक विवाह कार्यक्रमात वधूला रोख रक्कम, लग्नाचे साहित्य आणि विवाहाचा खर्च.",
+   "notes": "April 2025 मध्ये उत्पन्नाची मर्यादा ₹2 लाखांवरून वाढवून ₹3 लाख करण्यात आली आहे. वराचे वय 21+ असणे आवश्यक आहे. विधवा आणि घटस्फोटीत महिला पुनर्विवाहासाठी अर्ज करू शकतात.",
+   "department": "समाज कल्याण विभाग, UP"
+  },
+  "up-abhyudaya": {
+   "src": {
+    "name": "d1d0271167",
+    "description": "9f7d4318b7",
+    "benefits": "97a4f8bd43",
+    "notes": "aac95cf9ce",
+    "department": "9b6c401871"
+   },
+   "name": "मुख्यमंत्री अभ्युदय योजना",
+   "description": "UPSC, राज्य PSC, JEE, NEET, SSC आणि इतर स्पर्धा परीक्षांसाठी मोफत कोचिंग.",
+   "benefits": "मोफत प्रत्यक्ष आणि ऑनलाईन कोचिंग, अभ्यास साहित्य आणि मार्गदर्शन.",
+   "notes": "निवड चाचणीद्वारे प्रवेश दिला जातो.",
+   "department": "समाज कल्याण विभाग, UP"
+  },
+  "up-dashmottar-sc-st": {
+   "src": {
+    "name": "01422e5635",
+    "description": "245c43e2ca",
+    "benefits": "89bd1919a4",
+    "notes": "47d8355472",
+    "department": "9b6c401871"
+   },
+   "name": "UP पोस्ट-मॅट्रिक (दशमोत्तर) शिष्यवृत्ती – SC/ST",
+   "description": "SC/ST विद्यार्थ्यांसाठी राज्य सरकारची पोस्ट-मॅट्रिक शिष्यवृत्ती आणि फी परतावा.",
+   "benefits": "फी परतावा आणि निर्वाह भत्ता (maintenance allowance).",
+   "notes": "संस्था UP मध्येच असली पाहिजे आणि अभ्यासक्रम राज्याच्या मास्टर डेटावर असला पाहिजे.",
+   "department": "समाज कल्याण विभाग, UP"
+  },
+  "up-dashmottar-other": {
+   "src": {
+    "name": "8e68b54b8e",
+    "description": "d772e4fbec",
+    "benefits": "89bd1919a4",
+    "notes": "dd426c32ce",
+    "department": "bab350cfa5"
+   },
+   "name": "UP पोस्ट-मॅट्रिक (दशमोत्तर) स्कॉलरशिप – जनरल/OBC/मायनॉरिटी",
+   "description": "जनरल, OBC आणि मायनॉरिटी विद्यार्थ्यांसाठी स्टेट पोस्ट-मॅट्रिक स्कॉलरशिप आणि फी परतावा.",
+   "benefits": "फी परतावा आणि निर्वाह भत्ता.",
+   "notes": "कोणत्याही प्रवर्गातील मायनॉरिटी विद्यार्थी सुद्धा इथे अर्ज करू शकतात.",
+   "department": "सोशल वेल्फेअर / बॅकवर्ड क्लास / मायनॉरिटी वेल्फेअर डिपार्टमेंट, UP"
+  },
+  "up-cm-yuva": {
+   "src": {
+    "name": "5cfa868dc5",
+    "description": "8ac4e32e07",
+    "benefits": "35b7e1bf08",
+    "notes": "41ee23f0c9",
+    "department": "f377ab9ac8"
+   },
+   "name": "मुख्यमंत्री युवा उद्यमी विकास अभियान (CM-YUVA)",
+   "description": "UP मधील तरुण पहिल्यांदाच व्यवसाय सुरू करणाऱ्यांसाठी व्याजरहित, विना-तारण कर्ज.",
+   "benefits": "पहिल्या टप्प्यात ₹5 लाख पर्यंत व्याजरहित कर्ज, सोबत मार्जिन मनीची मदत.",
+   "notes": "किमान इयत्ता 8 वी पास; स्किल ट्रेनिंग/सर्टिफिकेट असेल तर उत्तम.",
+   "department": "MSME डिपार्टमेंट, UP"
+  },
+  "up-tablet-smartphone": {
+   "src": {
+    "name": "f19e0483a7",
+    "description": "7343e12bed",
+    "benefits": "84f38e9558",
+    "notes": "c5fa250236",
+    "department": "acad2afeb1"
+   },
+   "name": "स्वामी विवेकानंद युवा सशक्तीकरण योजना (मोफत टॅबलेट/स्मार्टफोन)",
+   "description": "उच्च शिक्षण घेणाऱ्या विद्यार्थ्यांसाठी मोफत टॅबलेट किंवा स्मार्टफोन.",
+   "benefits": "तुमच्या कॉलेजमधून मोफत टॅबलेट किंवा स्मार्टफोन वाटप केला जातो.",
+   "notes": "कॉलेजमार्फत वाटप; तुमचे कॉलेज DigiShakti पोर्टलवर तुमची नोंदणी करते.",
+   "department": "डिपार्टमेंट ऑफ इलेक्ट्रॉनिक्स & IT, UP"
+  },
+  "up-krishak-durghatna": {
+   "src": {
+    "name": "3bab31dc03",
+    "description": "e7097b81db",
+    "benefits": "3bce81d814",
+    "notes": "fdebcbcd84",
+    "department": "e5ad9ecf8c"
+   },
+   "name": "मुख्यमंत्री कृषक दुर्घटना कल्याण योजना",
+   "description": "शेतकऱ्याचा अपघाती मृत्यू झाल्यास किंवा अपंगत्व आल्यास त्याच्या कुटुंबीयांना आर्थिक मदत.",
+   "benefits": "अपघाती मृत्यू किंवा अपंगत्व आल्यास ₹5 लाख पर्यंत मदत.",
+   "notes": "खातेदार/सह-खातेदार शेतकरी आणि त्यांच्या कुटुंबीयांसाठी; यात बटईने शेती करणारे आणि जमीनमालकाचे कुटुंबीय सुद्धा येतात.",
+   "department": "रेव्हेन्यू डिपार्टमेंट, UP"
+  },
+  "delhi-laxmi": {
+   "src": {
+    "name": "bb6a25e4ae",
+    "description": "422d120637",
+    "benefits": "c25ac1e25e",
+    "notes": "2a1817dde7",
+    "department": "6a13a2b942"
+   },
+   "name": "दिल्ली लक्ष्मी योजना (पूर्वीची महिला समृद्धी योजना)",
+   "description": "दिल्लीतील गरीब कुटुंबातील महिलांसाठी दरमहा आर्थिक मदत.",
+   "benefits": "DBT द्वारे दरमहा ₹2,500.",
+   "notes": "दिल्लीत 10+ वर्षे राहिलेले असावे; एका कुटुंबातील एक महिला (घरातील सर्वात मोठ्या पात्र महिलेला प्राधान्य); कुटुंबात कोणताही गुन्हेगारी रेकॉर्ड नसावा. नियम जुलै 2026 मध्ये फायनल झाले आहेत.",
+   "department": "वुमन & चाइल्ड डेव्हलपमेंट डिपार्टमेंट, दिल्ली"
+  },
+  "delhi-old-age": {
+   "src": {
+    "name": "9b6f60fee7",
+    "description": "6d3b4f062e",
+    "benefits": "c2b584c1ba",
+    "notes": "dfbe902ae0",
+    "department": "bb579eeea2"
+   },
+   "name": "दिल्ली ओल्ड एज पेन्शन (ज्येष्ठ नागरिकांसाठी आर्थिक मदत)",
+   "description": "दिल्लीत राहणाऱ्या वृद्ध नागरिकांसाठी मासिक पेन्शन.",
+   "benefits": "₹2,000/महिना (60–69 वयासाठी) आणि ₹2,500/महिना (70+ वयासाठी, आणि SC/ST/मायनॉरिटी ज्येष्ठ नागरिकांसाठी).",
+   "notes": "दिल्लीत 5+ वर्षे राहिलेले असावे आणि दुसरी कोणतीही पेन्शन मिळत नसावी.",
+   "department": "डिपार्टमेंट ऑफ सोशल वेल्फेअर, दिल्ली"
+  },
+  "delhi-women-distress": {
+   "src": {
+    "name": "beb6af41a6",
+    "description": "1cb46dc3a9",
+    "benefits": "c25ac1e25e",
+    "notes": "8b5b49a012",
+    "department": "6a13a2b942"
+   },
+   "name": "दिल्ली पेन्शन फॉर वुमन इन डिस्ट्रेस",
+   "description": "विधवा, घटस्फोटित, विभक्त झालेल्या, सोडून दिलेल्या आणि निराधार महिलांसाठी मासिक पेन्शन.",
+   "benefits": "DBT द्वारे दरमहा ₹2,500.",
+   "notes": "दिल्लीत 5+ वर्षे राहिलेले असावे.",
+   "department": "वुमन & चाइल्ड डेव्हलपमेंट डिपार्टमेंट, दिल्ली"
+  },
+  "delhi-disability-pension": {
+   "src": {
+    "name": "814e2c04f1",
+    "description": "a878c1fd93",
+    "benefits": "c25ac1e25e",
+    "notes": "8b5b49a012",
+    "department": "bb579eeea2"
+   },
+   "name": "दिल्ली डिसएबिलिटी पेन्शन",
+   "description": "दिल्लीत राहणाऱ्या अपंग व्यक्तींसाठी मासिक पेन्शन.",
+   "benefits": "DBT द्वारे दरमहा ₹2,500.",
+   "notes": "दिल्लीत 5+ वर्षे राहिलेले असावे.",
+   "department": "डिपार्टमेंट ऑफ सोशल वेल्फेअर, दिल्ली"
+  },
+  "delhi-ladli": {
+   "src": {
+    "name": "5048512056",
+    "description": "585186e7ec",
+    "benefits": "8abfd52b41",
+    "notes": "63b720a5d2",
+    "department": "6a13a2b942"
+   },
+   "name": "दिल्ली लाडकी योजना",
+   "description": "मुलीच्या जन्माच्या वेळी आणि शाळेच्या महत्त्वाच्या टप्प्यांवर तिच्या नावाने पैसे जमा केले जातात.",
+   "benefits": "टप्प्याटप्प्याने पैसे जमा केले जातात, जे मुलगी 18 वर्षांची झाल्यावर आणि 10 वी पास झाल्यावर (व्याजासह) मिळतात.",
+   "notes": "मुलगी दिल्लीत जन्मलेली असावी; पालकांनी दिल्लीत 3+ वर्षे राहिला असणे आवश्यक आहे; एका कुटुंबात जास्तीत जास्त दोन मुली.",
+   "department": "Women & Child Development Department, Delhi"
+  },
+  "delhi-pink-pass": {
+   "src": {
+    "name": "1f12a0a339",
+    "description": "4f32e33eb8",
+    "benefits": "163247591d",
+    "notes": "fbe1376246",
+    "department": "55f5271e28"
+   },
+   "name": "महिलांसाठी मोफत बस प्रवास (Pink Saheli कार्ड)",
+   "description": "DTC आणि क्लस्टर बसेसमध्ये महिला आणि ट्रान्सजेंडर व्यक्तींसाठी मोफत प्रवास.",
+   "benefits": "Pink Saheli स्मार्ट कार्डने DTC/क्लस्टर बसेसमध्ये मोफत बस प्रवास.",
+   "notes": "दिल्लीच्या रहिवाशांसाठी कागदी pink तिकीटांवरून Pink Saheli कार्डवर बदल केला जात आहे.",
+   "department": "Transport Department, Delhi"
+  },
+  "delhi-ayushman-vay-vandana": {
+   "src": {
+    "name": "500512b326",
+    "description": "bfa85667bb",
+    "benefits": "2429c96245",
+    "department": "82af198774"
+   },
+   "name": "आयुष्मान वय वंदना – दिल्ली (₹10 lakh)",
+   "description": "70+ वयाच्या वृद्धांसाठी केंद्रीय योजनेवर दिल्ली सरकारची अतिरिक्त मदत.",
+   "benefits": "दरवर्षी ₹10 lakh पर्यंतचा आरोग्य विमा (₹5 lakh केंद्र सरकार + ₹5 lakh दिल्ली सरकारची अतिरिक्त मदत).",
+   "department": "Health & Family Welfare Department, Delhi"
+  },
+  "mh-ladki-bahin": {
+   "src": {
+    "name": "7275ba76ee",
+    "description": "de54caf303",
+    "benefits": "1b9b215e8d",
+    "notes": "4b23b1c67b",
+    "department": "976ad4f0d1"
+   },
+   "name": "मुख्यमंत्री माझी लाडकी बहीण योजना",
+   "description": "महाराष्ट्रातील गरीब कुटुंबांतील महिलांसाठी दरमहा आर्थिक मदत.",
+   "benefits": "DBT द्वारे दरमहा ₹1,500.",
+   "notes": "कुटुंबातील कोणतीही व्यक्ती आयकर भरत असल्यास, सरकारी कर्मचारी/पेन्शनर असल्यास, किंवा चारचाकी गाडी (ट्रॅक्टर वगळून) असल्यास योजना लागू नाही. नमो शेतकरी योजना आधीच मिळत असलेल्या महिलांसाठी रक्कम कमी केली जाते.",
+   "department": "Women & Child Development Department, Maharashtra"
+  },
+  "mh-annapurna": {
+   "src": {
+    "name": "5f607179d3",
+    "description": "af3a02d6be",
+    "benefits": "f9ed8ef679",
+    "notes": "acffdf7231",
+    "department": "80481304b8"
+   },
+   "name": "मुख्यमंत्री अन्नपूर्णा योजना",
+   "description": "लाडकी बहीण आणि Ujjwala योजनेच्या महिला लाभार्थ्यांसाठी मोफत LPG सिलिंडर रिफिल.",
+   "benefits": "वर्षाला तीन मोफत LPG सिलिंडर रिफिल.",
+   "notes": "LPG कनेक्शन महिलेच्या नावाने असले पाहिजे; प्रामुख्याने लाडकी बहीण / Ujjwala लाभार्थ्यांसाठी.",
+   "department": "Food & Civil Supplies Department, Maharashtra"
+  },
+  "mh-namo-shetkari": {
+   "src": {
+    "name": "4fad6fda92",
+    "description": "c18bd327cd",
+    "benefits": "5fc7c64d84",
+    "notes": "3b8d156277",
+    "department": "b58820611b"
+   },
+   "name": "नमो शेतकरी महासन्मान निधी",
+   "description": "महाराष्ट्रातील शेतकऱ्यांसाठी PM-KISAN वर राज्य सरकारची अतिरिक्त मदत.",
+   "benefits": "PM-KISAN शिवाय दरवर्षी अतिरिक्त ₹6,000.",
+   "notes": "महाराष्ट्रातील PM-KISAN लाभार्थ्यांना आपोआप दिले जातात.",
+   "department": "Agriculture Department, Maharashtra"
+  },
+  "mh-mjpjay": {
+   "src": {
+    "name": "9bfb2cbcf0",
+    "description": "839b404637",
+    "benefits": "dd936b1e42",
+    "notes": "0698298a9c",
+    "department": "f5ca6a8d90"
+   },
+   "name": "महात्मा ज्योतिराव फुले जन आरोग्य योजना (MJPJAY)",
+   "description": "महाराष्ट्रातील कुटुंबांसाठी उपचाराचा मोफत खर्च (PM-JAY सोबत जोडलेली).",
+   "benefits": "यादीतील हॉस्पिटल्समध्ये प्रति कुटुंब प्रति वर्ष ₹5 lakh पर्यंतचा आरोग्य विमा.",
+   "notes": "महाराष्ट्रातील सर्व रेशनकार्ड धारक आणि स्थानिक रहिवासी कुटुंबांसाठी 2023 मध्ये वाढवण्यात आली.",
+   "department": "Public Health Department, Maharashtra"
+  },
+  "mh-lek-ladki": {
+   "src": {
+    "name": "3724d18046",
+    "description": "3f4072ee1e",
+    "benefits": "a47823c7ae",
+    "notes": "098d45402f",
+    "department": "976ad4f0d1"
+   },
+   "name": "लेक लाडकी योजना",
+   "description": "महाराष्ट्रातील गरीब कुटुंबांमध्ये जन्मलेल्या मुलींसाठी टप्प्याटप्प्याने मदत.",
+   "benefits": "जन्मापासून वयाच्या 18 व्या वर्षापर्यंत टप्प्याटप्प्याने एकूण ₹1,01,000.",
+   "notes": "max_age अशी ठेवली आहे की फक्त 1 April 2023 रोजी किंवा त्यानंतर जन्मलेल्या मुलीच पात्र ठरतात (दरवर्षी अपडेट करा). पिवळे किंवा पांढरे रेशन कार्ड असलेल्या कुटुंबांमध्ये 1 April 2023 रोजी किंवा त्यानंतर जन्मलेल्या मुलींसाठी.",
+   "department": "Women & Child Development Department, Maharashtra"
+  },
+  "mh-sanjay-gandhi": {
+   "src": {
+    "name": "c564f191a7",
+    "description": "f138b1ebd5",
+    "benefits": "35b5ddd3bd",
+    "notes": "e2d9390a2f",
+    "department": "6f3dea3827"
+   },
+   "name": "संजय गांधी निराधार अनुदान योजना",
+   "description": "65 वर्षांखालील निराधार, अपंग, विधवा आणि गंभीर आजारी व्यक्तींसाठी दरमहा पेन्शन.",
+   "benefits": "दरमहा ₹1,500 (Oct 2025 पासून पात्र अपंग व्यक्तींसाठी ₹2,500).",
+   "notes": "यात अनाथ, ट्रान्सजेंडर व्यक्ती आणि यादीत नमूद केलेल्या गंभीर आजार असलेल्या लोकांचाही समावेश आहे. वार्षिक उत्पन्न मर्यादा ₹21,000 (अपंग व्यक्तींसाठी ₹50,000).",
+   "department": "सामाजिक न्याय आणि विशेष सहाय्य विभाग, महाराष्ट्र"
+  },
+  "mh-shravanbal": {
+   "src": {
+    "name": "e84d86838b",
+    "description": "64f843e051",
+    "benefits": "6296fe4ffd",
+    "department": "6f3dea3827"
+   },
+   "name": "श्रवणबाळ सेवा राज्य निवृत्तीवेतन योजना",
+   "description": "অতি गरीब कुटुंबांतील 65+ वयाच्या ज्येष्ठांसाठी राज्य सरकारची वृद्धापकाळ पेन्शन.",
+   "benefits": "दरमहा ₹1,500.",
+   "department": "सामाजिक न्याय आणि विशेष सहाय्य विभाग, महाराष्ट्र"
+  },
+  "mh-shahu-maharaj": {
+   "src": {
+    "name": "d7427dd1cb",
+    "description": "52a5cbc26e",
+    "notes": "b7d19a51af",
+    "department": "1c1500a8cd"
+   },
+   "name": "राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क शिष्यवृत्ती",
+   "description": "आर्थिकदृष्ट्या मागास असलेल्या ओपन प्रवर्गातील विद्यार्थ्यांसाठी ट्यूशन फी परतफेड.",
+   "notes": "फक्त CAP द्वारे प्रवेश घेतलेल्या अभ्यासक्रमांसाठी; प्रति कुटुंब जास्तीत जास्त दोन मुले.",
+   "department": "उच्च व तंत्र शिक्षण विभाग, महाराष्ट्र"
+  },
+  "mh-yuva-karya": {
+   "src": {
+    "name": "03157a8efd",
+    "description": "6e88db83fa",
+    "department": "6f9a680622"
+   },
+   "name": "मुख्यमंत्री युवा कार्यप्रशिक्षण योजना",
+   "description": "बेरोजगार तरुणांसाठी नोकरीवर असताना दिले जाणारे पैशांचे प्रशिक्षण.",
+   "department": "कौशल्य, रोजगार, उद्योजकता आणि नाविन्यता विभाग, महाराष्ट्र"
+  },
+  "mh-gopinath-munde": {
+   "src": {
+    "name": "5d34782dc7",
+    "description": "bccae71152",
+    "benefits": "032c5b44aa",
+    "notes": "9c83811700",
+    "department": "b58820611b"
+   },
+   "name": "गोपीनाथ मुंडे शेतकरी अपघात सुरक्षा सानुग्रह अनुदान",
+   "description": "शेतकऱ्याचा अपघाती मृत्यू किंवा अपंगत्व आल्यास त्यांच्या कुटुंबाला मदत.",
+   "benefits": "अपघाती मृत्यू किंवा संपूर्ण अपंगत्व आल्यास ₹2 लाख; अंशतः अपंगत्व आल्यास ₹1 लाख.",
+   "notes": "नोंदणीकृत शेतकरी आणि जमीन नसलेल्या कुटुंबातील एका सदस्याचा समावेश आहे.",
+   "department": "कृषी विभाग, महाराष्ट्र"
+  },
+  "mh-magel-tyala-saur": {
+   "src": {
+    "name": "deb8c15753",
+    "description": "c052edf195",
+    "notes": "531697e6f9",
+    "department": "f4f6d2ec8d"
+   },
+   "name": "मागेल त्याला सौर कृषी पंप योजना",
+   "description": "मागणीनुसार शेतकऱ्यांना मोठ्या सबसिडीवर सौर कृषी पंप.",
+   "notes": "जमिनीवर सिंचनाचा खात्रीशीर स्त्रोत असावा.",
+   "department": "ऊर्जा विभाग, महाराष्ट्र"
+  },
+  "mh-ramai-awas": {
+   "src": {
+    "name": "4ff113fcf6",
+    "description": "e4f0b6083c",
+    "benefits": "10ecdaabe5",
+    "notes": "bec4a21654",
+    "department": "183680ee64"
+   },
+   "name": "रमाई आवास योजना",
+   "description": "पक्के घर नसलेल्या SC आणि नव buddhist कुटुंबांसाठी घरकुल योजना.",
+   "benefits": "पक्के घर बांधण्यासाठी आर्थिक मदत.",
+   "notes": "ग्रामीण, नगरपरिषद आणि महानगरपालिका क्षेत्रांसाठी उत्पन्नाच्या मर्यादा वेगवेगळ्या आहेत.",
+   "department": "सामाजिक न्याय विभाग, महाराष्ट्र"
+  },
+  "rj-maa-yojana": {
+   "src": {
+    "name": "64ba822c4a",
+    "description": "a0839d5dc5",
+    "benefits": "3d66f8ea3b",
+    "notes": "a2683b690b",
+    "department": "e1766526de"
+   },
+   "name": "मुख्यमंत्री आयुष्मान आरोग्य (MAA) योजना",
+   "description": "राजस्थानमधील कुटुंबांसाठी राज्य आरोग्य विमा योजना (पूर्वीची चिरंजीवी).",
+   "benefits": "यादीत असलेल्या रुग्णालयांमध्ये प्रति कुटुंब प्रतिवर्षी ₹25 लाख पर्यंतचा कॅशलेस उपचाराचा खर्च.",
+   "notes": "NFSA/SECC कुटुंबे, छोटे आणि सीमांत शेतकरी, कंत्राटी कामगार आणि इतर काही लोकांसाठी मोफत; इतर कुटुंबे फी भरून सामील होऊ शकतात. नोंदणीसाठी Jan Aadhaar वापरले जाते.",
+   "department": "वैद्यकीय, आरोग्य व कुटुंब कल्याण विभाग, राजस्थान"
+  },
+  "rj-old-age-pension": {
+   "src": {
+    "name": "ba7024ccd9",
+    "description": "135ac32857",
+    "department": "82f1a2bea3"
+   },
+   "name": "मुख्यमंत्री वृद्धजन सम्मान पेंशन योजना",
+   "description": "राजस्थानमधील गरीब कुटुंबांतील वृद्धांसाठी दरमहा पेन्शन.",
+   "department": "सामाजिक न्याय आणि अधिकारिता विभाग, राजस्थान"
+  },
+  "rj-ekal-nari": {
+   "src": {
+    "name": "52456a5040",
+    "description": "0ac2ef8e05",
+    "notes": "122c4d876d",
+    "department": "82f1a2bea3",
+    "benefits": "2813e7fda3"
+   },
+   "name": "मुख्यमंत्री एकल नारी सम्मान पेंशन योजना",
+   "description": "राजस्थानमधील विधवा, घटस्फोषित आणि निराधार महिलांसाठी दरमहा पेन्शन.",
+   "notes": "उत्पन्नाची मर्यादा जुन्या नियमांनुसार आहे; पोर्टलवर खात्री करा.",
+   "department": "सामाजिक न्याय आणि अधिकारिता विभाग, राजस्थान",
+   "benefits": "दरमहा पेन्शन (वय 75 किंवा त्याहून अधिक असल्यास जास्त मिळते)."
+  },
+  "rj-disability-pension": {
+   "src": {
+    "name": "32cf575079",
+    "description": "45cf3ffdb4",
+    "benefits": "461e3fe40a",
+    "notes": "2bc3e2a3ba",
+    "department": "82f1a2bea3"
+   },
+   "name": "मुख्यमंत्री विशेष योग्यजन सम्मान पेंशन योजना",
+   "description": "राजस्थानमधील दिव्यांगांसाठी दरमहा पेन्शन.",
+   "benefits": "दरमहा पेन्शन (रक्कम वेळोवेळी बदलली जाते).",
+   "notes": "कोणतेही वय; वार्षिक उत्पन्न ₹60,000 पर्यंत.",
+   "department": "सामाजिक न्याय आणि अधिकारिता विभाग, राजस्थान"
+  },
+  "rj-kalibai-scooty": {
+   "src": {
+    "name": "d70a1eb5fc",
+    "description": "c65ac50ef6",
+    "benefits": "2f6e2ac12c",
+    "department": "2cb6231b6a",
+    "notes": "4fc86dc511"
+   },
+   "name": "काली बाई भील मेधावी छात्रा स्कूटी योजना",
+   "description": "कॉलेजमध्ये प्रवेश घेणाऱ्या हुशार मुलींसाठी मोफत स्कूटी.",
+   "benefits": "विमा आणि इंधन खर्चाच्या मदतीसह मोफत स्कूटी.",
+   "department": "कॉलेज शिक्षण विभाग, राजस्थान",
+   "notes": "इयत्ता 12 वी मध्ये RBSE मधून 65% किंवा CBSE मधून 75% गुण असणे आणि राजस्थानमधील रेग्युलर UG कोर्सला प्रवेश घेतलेला असावा."
+  },
+  "rj-anuprati": {
+   "src": {
+    "name": "f00e542068",
+    "description": "28fdb15a9d",
+    "benefits": "8afbc4cc5c",
+    "notes": "b32dcad6b6",
+    "department": "82f1a2bea3"
+   },
+   "name": "मुख्यमंत्री अनुप्रति कोचिंग योजना",
+   "description": "स्पर्धा परीक्षांसाठी (UPSC, RPSC, JEE, NEET, CLAT इत्यादी) मोफत कोचिंग.",
+   "benefits": "निवडक इन्स्टिट्यूटमध्ये मोफत कोचिंग आणि राहण्याच्या खर्चासाठी मदत.",
+   "notes": "SC/ST/OBC/MBC/EWS आणि अल्पसंख्याक विद्यार्थ्यांसाठी, तसेच पे लेव्हल 11 पर्यंतच्या काही सरकारी कर्मचाऱ्यांच्या मुलांसाठी.",
+   "department": "सामाजिक न्याय आणि अधिकारिता विभाग, राजस्थान"
+  },
+  "rj-yuva-sambal": {
+   "src": {
+    "name": "72d1a9870b",
+    "description": "25454067a3",
+    "notes": "134d9307a2",
+    "department": "6a27519202",
+    "benefits": "7d2bf6dbeb"
+   },
+   "name": "मुख्यमंत्री युवा संबल योजना (बेरोजगारी भत्ता)",
+   "description": "राजस्थानमधील शिकलेल्या बेरोजगार तरुणांसाठी बेरोजगारी भत्ता.",
+   "notes": "पदवी असणे आवश्यक; भत्ता घेत असताना इंटर्नशिप किंवा स्किल ट्रेनिंग करणे बंधनकारक आहे.",
+   "department": "कौशल्य, रोजगार आणि उद्योजकता विभाग, राजस्थान",
+   "benefits": "दरमहा भत्ता ₹4,000 (पुरुष) / ₹4,500 (महिला, ट्रान्सजेंडर, PwD) जास्तीत जास्त 2 वर्षे."
+  },
+  "rj-kisan-samman": {
+   "src": {
+    "name": "89499f967f",
+    "description": "9f27c0036d",
+    "benefits": "4e4eb6a882",
+    "notes": "7f9df6599d",
+    "department": "bf0a23b73a"
+   },
+   "name": "मुख्यमंत्री किसान सम्मान निधी",
+   "description": "राजस्थानमधील शेतकऱ्यांसाठी PM-KISAN मधील अतिरिक्त राज्य मदत.",
+   "benefits": "PM-KISAN व्यतिरिक्त दरवर्षी अतिरिक्त रक्कम (अलीकडील राज्य अर्थसंकल्पात वाढवली आहे).",
+   "notes": "राजस्थानमधील PM-KISAN च्या लाभार्थ्यांना दिले जाते.",
+   "department": "कृषी विभाग, राजस्थान"
+  },
+  "rj-kanyadan": {
+   "src": {
+    "name": "5e8c69fad5",
+    "description": "eee1160d10",
+    "benefits": "a77a56fe3b",
+    "notes": "deec29bfc4",
+    "department": "82f1a2bea3"
+   },
+   "name": "मुख्यमंत्री कन्यादान योजना",
+   "description": "गरीब कुटुंबांतील मुलींच्या लग्नासाठी आर्थिक मदत.",
+   "benefits": "मुलीची जात/वर्ग आणि शिक्षणावर आधारित ₹31,000 ते ₹41,000 ची मदत.",
+   "notes": "BPL, अंत्योदय आणि आस्ता कार्डधारक कुटुंबांसाठी, आणि काही विधवा/निराधार वर्गांसाठी.",
+   "department": "सामाजिक न्याय आणि अधिकारिता विभाग, राजस्थान"
+  }
+ },
+ "documents": {
+  "Aadhaar card": {
+   "text": "आधार कार्ड",
+   "src": {
+    "text": "97fd2e8fc4"
+   }
+  },
+  "Admission letter": {
+   "text": "प्रवेश पत्र",
+   "src": {
+    "text": "88dbb44205"
+   }
+  },
+  "Admission letter from foreign university": {
+   "text": "परदेशी विद्यापीठाचे प्रवेश पत्र",
+   "src": {
+    "text": "fe13ae7532"
+   }
+  },
+  "Age proof (birth certificate / school certificate / Aadhaar)": {
+   "text": "वयाचा दाखला (जन्माचा दाखला / शाळेचा दाखला / आधार)",
+   "src": {
+    "text": "23f6d36c0d"
+   }
+  },
+  "BPL card / job card / SHG membership proof": {
+   "text": "BPL कार्ड / जॉब कार्ड / SHG सदस्य असल्याचा पुरावा",
+   "src": {
+    "text": "751a68c562"
+   }
+  },
+  "BPL card / ration card": {
+   "text": "BPL कार्ड / रेशन कार्ड",
+   "src": {
+    "text": "6c7bbd3079"
+   }
+  },
+  "Bank passbook / account details": {
+   "text": "बँक पासबुक / खात्याची माहिती",
+   "src": {
+    "text": "bb5a9536c5"
+   }
+  },
+  "Birth certificate": {
+   "text": "जन्म दाखला",
+   "src": {
+    "text": "9ee1758650"
+   }
+  },
+  "Business plan / proof": {
+   "text": "व्यवसायाचा प्लॅन / पुरावा",
+   "src": {
+    "text": "b96c884f80"
+   }
+  },
+  "Caste certificate": {
+   "text": "जातीचा दाखला",
+   "src": {
+    "text": "5ac6fbaf12"
+   }
+  },
+  "Caste certificate (if applicable)": {
+   "text": "जातीचा दाखला (लागू असल्यास)",
+   "src": {
+    "text": "71c9b0afbb"
+   }
+  },
+  "College admission proof": {
+   "text": "कॉलेजमध्ये ऍडमिट झाल्याचा पुरावा",
+   "src": {
+    "text": "864ac4a469"
+   }
+  },
+  "Community self-declaration": {
+   "text": "समाजाबद्दलचे स्वतःचे घोषणापत्र",
+   "src": {
+    "text": "8dbf76be31"
+   }
+  },
+  "Death certificate / divorce or separation proof": {
+   "text": "मृत्यूचा दाखला / घटस्फोट किंवा विभक्त झाल्याचा पुरावा",
+   "src": {
+    "text": "d7af7934c2"
+   }
+  },
+  "Disability / death / medical certificate as applicable": {
+   "text": "अपंगत्व / मृत्यू / वैद्यकीय दाखला, जिथे लागू असेल तिथे",
+   "src": {
+    "text": "d28895489f"
+   }
+  },
+  "Disability certificate / UDID card": {
+   "text": "अपंगत्वाचा दाखला / UDID कार्ड",
+   "src": {
+    "text": "d3588a7925"
+   }
+  },
+  "Domicile / residence certificate": {
+   "text": "अधिवास / रहिवासी दाखला",
+   "src": {
+    "text": "56a0dfd271"
+   }
+  },
+  "Educational certificate": {
+   "text": "शिक्षणाचा दाखला",
+   "src": {
+    "text": "71e8d3bd65"
+   }
+  },
+  "Educational certificates": {
+   "text": "शिक्षणाचे दाखले",
+   "src": {
+    "text": "5b3e913400"
+   }
+  },
+  "Electricity bill": {
+   "text": "वीज बिल",
+   "src": {
+    "text": "148656cab0"
+   }
+  },
+  "Enrolment in a UP institution": {
+   "text": "UP मधील एखाद्या संस्थेत प्रवेश घेतल्याचा पुरावा",
+   "src": {
+    "text": "2b05ed736c"
+   }
+  },
+  "FIR / post-mortem report": {
+   "text": "FIR / पोस्ट-मॉर्टम रिपोर्ट",
+   "src": {
+    "text": "d966ad28ea"
+   }
+  },
+  "Fee receipt / admission proof": {
+   "text": "फी पावती / प्रवेश घेतल्याचा पुरावा",
+   "src": {
+    "text": "3a40dad02d"
+   }
+  },
+  "Graduation certificate": {
+   "text": "पदवीचे प्रमाणपत्र",
+   "src": {
+    "text": "80b66658cf"
+   }
+  },
+  "Husband's death certificate": {
+   "text": "पतीचे मृत्यू प्रमाणपत्र",
+   "src": {
+    "text": "6a30393850"
+   }
+  },
+  "Income certificate": {
+   "text": "उत्पन्नाचा दाखला",
+   "src": {
+    "text": "34772dc166"
+   }
+  },
+  "Income certificate or BPL card": {
+   "text": "उत्पन्नाचा दाखला किंवा BPL कार्ड",
+   "src": {
+    "text": "ffc10c4997"
+   }
+  },
+  "Jan Aadhaar card": {
+   "text": "Jan Aadhaar कार्ड",
+   "src": {
+    "text": "e167415f7a"
+   }
+  },
+  "Job card": {
+   "text": "जॉब कार्ड",
+   "src": {
+    "text": "e9bcd2b01d"
+   }
+  },
+  "Job card (VB-G RAM G / MGNREGA)": {
+   "text": "Job card (VB-G RAM G / MGNREGA)",
+   "src": {
+    "text": "37ca70a498"
+   }
+  },
+  "LPG connection in the woman's name": {
+   "text": "घरातीत महिलेच्या नावावर LPG कनेक्शन",
+   "src": {
+    "text": "9dbd2a2fdb"
+   }
+  },
+  "Land records": {
+   "text": "जमिनीचे कागदपत्रे / सातबारा",
+   "src": {
+    "text": "ce599545e5"
+   }
+  },
+  "MCP card": {
+   "text": "MCP कार्ड",
+   "src": {
+    "text": "74c2eba7ef"
+   }
+  },
+  "MCP card (mother & child protection card)": {
+   "text": "MCP कार्ड (mother & child protection card)",
+   "src": {
+    "text": "f653228911"
+   }
+  },
+  "Medical records": {
+   "text": "वैद्यकीय कागदपत्रे",
+   "src": {
+    "text": "4543b481f1"
+   }
+  },
+  "Mobile number linked with Aadhaar": {
+   "text": "आधारशी लिंक असलेला मोबाईल नंबर",
+   "src": {
+    "text": "c11fe2ed78"
+   }
+  },
+  "Mother's bank account": {
+   "text": "आईचे बँक खाते",
+   "src": {
+    "text": "5c3481d863"
+   }
+  },
+  "NET-JRF result": {
+   "text": "NET-JRF निकाल",
+   "src": {
+    "text": "839264b0a8"
+   }
+  },
+  "NMMS exam result": {
+   "text": "NMMS परीक्षेचा निकाल",
+   "src": {
+    "text": "5a9697db07"
+   }
+  },
+  "PAN card": {
+   "text": "PAN कार्ड",
+   "src": {
+    "text": "1a5fa13267"
+   }
+  },
+  "Parent's Aadhaar and PAN": {
+   "text": "आई-वडिलांचे Aadhaar आणि PAN",
+   "src": {
+    "text": "e23dc3553b"
+   }
+  },
+  "Passport": {
+   "text": "पासपोर्ट",
+   "src": {
+    "text": "d5ed1ca0e3"
+   }
+  },
+  "Passport-size photo": {
+   "text": "पासपोर्ट साईझ फोटो",
+   "src": {
+    "text": "d5022c7f02"
+   }
+  },
+  "PhD admission proof": {
+   "text": "PhD प्रवेश घेतल्याचा पुरावा",
+   "src": {
+    "text": "37fd4352cb"
+   }
+  },
+  "Previous exam marksheet": {
+   "text": "मागील परीक्षेची गुणपत्रिका",
+   "src": {
+    "text": "f893d6372e"
+   }
+  },
+  "Project report": {
+   "text": "प्रकल्प अहवाल",
+   "src": {
+    "text": "800416d7e2"
+   }
+  },
+  "Proof of house ownership": {
+   "text": "घर मालकीचा पुरावा",
+   "src": {
+    "text": "ed55723245"
+   }
+  },
+  "Proof of no pucca house": {
+   "text": "पक्के घर नसल्याचा पुरावा",
+   "src": {
+    "text": "4114923fa5"
+   }
+  },
+  "Ration card": {
+   "text": "रेशन कार्ड",
+   "src": {
+    "text": "42ce5c1636"
+   }
+  },
+  "School certificate": {
+   "text": "शाळेचे प्रमाणपत्र",
+   "src": {
+    "text": "294dbb363e"
+   }
+  },
+  "School enrolment": {
+   "text": "शाळेत नाव नोंदणी",
+   "src": {
+    "text": "970d1b0dd5"
+   }
+  },
+  "Self-declaration of no pucca house": {
+   "text": "पक्के घर नसल्याचे स्वयंपत्र",
+   "src": {
+    "text": "4e2ea31af5"
+   }
+  },
+  "Sowing certificate / crop declaration": {
+   "text": "पेरणी प्रमाणपत्र / पीक घोषणापत्र",
+   "src": {
+    "text": "442606f7bd"
+   }
+  },
+  "Transgender certificate / ID from the National Portal": {
+   "text": "नॅशनल पोर्टलवरून ट्रान्सजेंडर प्रमाणपत्र / ID",
+   "src": {
+    "text": "db4c8f33a7"
+   }
+  },
+  "Vending certificate / ID card or Letter of Recommendation": {
+   "text": "फेरीवाला प्रमाणपत्र / ID कार्ड किंवा शिफारस पत्र",
+   "src": {
+    "text": "899021bd9c"
+   }
+  },
+  "Yellow or orange ration card": {
+   "text": "पिवळे किंवा केशर रेशन कार्ड",
+   "src": {
+    "text": "6398c16c3b"
+   }
+  }
+ }
+}

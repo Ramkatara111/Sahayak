@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "@fontsource/mukta/400.css";
+@import "@fontsource/mukta/500.css";
+@import "@fontsource/mukta/700.css";
+@import "@fontsource/mukta/800.css";
+/* other scripts: each file declares a unicode-range, so a browser downloads a script's font
+   only when text in that script is on screen */
+@import "@fontsource/noto-sans-bengali/400.css";
+@import "@fontsource/noto-sans-bengali/700.css";
+@import "@fontsource/noto-sans-tamil/400.css";
+@import "@fontsource/noto-sans-tamil/700.css";
+@import "@fontsource/noto-sans-telugu/400.css";
+@import "@fontsource/noto-sans-telugu/700.css";
+@import "@fontsource/noto-sans-gujarati/400.css";
+@import "@fontsource/noto-sans-gujarati/700.css";
+@import "@fontsource/noto-sans-kannada/400.css";
+@import "@fontsource/noto-sans-kannada/700.css";
+@import "@fontsource/noto-sans-malayalam/400.css";
+@import "@fontsource/noto-sans-malayalam/700.css";
+@import "@fontsource/noto-sans-gurmukhi/400.css";
+@import "@fontsource/noto-sans-gurmukhi/700.css";
+
+/* Ration-card / passbook palette */
+@theme {
+  --color-paper: #f3f6f1;        /* page: pale grey-green, like ration-card stock */
+  --color-paper-deep: #e4ece5;   /* panels, filled fields */
+  --color-ink: #1d2b4f;          /* fountain-pen navy: all text */
+  --color-ink-soft: #4a5775;
+  --color-rule: #c3cfc8;         /* ruled lines */
+  --color-stamp: #6a2c91;        /* rubber-stamp violet: confirmed schemes */
+  --color-stamp-soft: #efe6f5;
+  --color-haldi: #7a5a06;        /* turmeric: "maybe" (text-safe shade) */
+  --color-haldi-soft: #f6ecd2;
+  --color-nil: #6f7a74;          /* not eligible */
+  --font-sans: "Mukta", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Bengali",
+    "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Gujarati", "Noto Sans Kannada",
+    "Noto Sans Malayalam", "Noto Sans Gurmukhi", system-ui, sans-serif;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-stamp-soft); }
+
+:focus-visible { outline: 3px solid var(--color-stamp); outline-offset: 2px; border-radius: 4px; }
+
+/* the one moment of motion: a stamp pressed onto a newly confirmed scheme */
+@keyframes stamp-press {
+  0%   { opacity: 0; transform: rotate(-16deg) scale(1.7); }
+  60%  { opacity: 1; transform: rotate(-7deg) scale(0.94); }
+  100% { opacity: 1; transform: rotate(-8deg) scale(1); }
+}
+.stamp { transform: rotate(-8deg); }
+.stamp-new { animation: stamp-press 420ms cubic-bezier(.2,.8,.3,1.2) both; }
+@media (prefers-reduced-motion: reduce) { .stamp-new { animation: none; } }
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* action-plan markdown */
+.plan h3 { font-weight: 700; font-size: 1.15rem; margin: 1.5rem 0 .4rem; }
+.plan p { margin: .35rem 0; }
+.plan ul { list-style: disc; padding-left: 1.25rem; margin: .3rem 0; }
+.plan ol { list-style: decimal; padding-left: 1.25rem; margin: .3rem 0; }
+.plan a { color: var(--color-stamp); text-decoration: underline; word-break: break-all; }

@@ -1,0 +1,1620 @@
+{
+  "as_entered": {
+    "metrics": {
+      "mode": "as_entered",
+      "profiles": 50,
+      "schemes": 104,
+      "pairs_scored": 5193,
+      "truly_eligible": 467,
+      "tp": 420,
+      "fp": 5,
+      "missed": 0,
+      "deferred": 47,
+      "maybe_but_not_eligible": 64,
+      "tn": 4657,
+      "precision": 0.9882,
+      "recall": 0.8994,
+      "coverage": 1.0,
+      "miss_rate": 0.0,
+      "accuracy": 0.9777,
+      "perfect_profiles": 24,
+      "avg_questions": 0.0,
+      "max_questions": 0
+    },
+    "per_scheme": {
+      "ab-pmjay": {
+        "deferred": [
+          "p01",
+          "p04",
+          "p08",
+          "p10",
+          "p14",
+          "p16",
+          "p18",
+          "p25",
+          "p26",
+          "p31",
+          "p35",
+          "p36",
+          "p41",
+          "p47",
+          "p48"
+        ]
+      },
+      "pmay-g": {
+        "deferred": [
+          "p01",
+          "p04",
+          "p10",
+          "p25",
+          "p36",
+          "p41"
+        ]
+      },
+      "pmay-u-2": {
+        "deferred": [
+          "p02"
+        ]
+      },
+      "up-kanya-sumangala": {
+        "deferred": [
+          "p03"
+        ]
+      },
+      "pmuy": {
+        "deferred": [
+          "p04",
+          "p14",
+          "p25",
+          "p31",
+          "p36"
+        ]
+      },
+      "up-samuhik-vivah": {
+        "deferred": [
+          "p07"
+        ]
+      },
+      "pmmsy": {
+        "fp": [
+          "p08",
+          "p40",
+          "p45"
+        ]
+      },
+      "pmgkay": {
+        "deferred": [
+          "p08",
+          "p26",
+          "p48"
+        ]
+      },
+      "delhi-laxmi": {
+        "deferred": [
+          "p13",
+          "p16"
+        ]
+      },
+      "delhi-old-age": {
+        "deferred": [
+          "p15"
+        ]
+      },
+      "delhi-women-distress": {
+        "deferred": [
+          "p16"
+        ]
+      },
+      "delhi-disability-pension": {
+        "deferred": [
+          "p18"
+        ]
+      },
+      "apy": {
+        "deferred": [
+          "p21"
+        ]
+      },
+      "mh-ladki-bahin": {
+        "deferred": [
+          "p21"
+        ]
+      },
+      "mh-annapurna": {
+        "deferred": [
+          "p21"
+        ]
+      },
+      "pm-old-age-pension": {
+        "deferred": [
+          "p26"
+        ]
+      },
+      "csss": {
+        "deferred": [
+          "p33"
+        ]
+      },
+      "rj-kanyadan": {
+        "deferred": [
+          "p35"
+        ]
+      },
+      "nlm-entrepreneurship": {
+        "fp": [
+          "p40",
+          "p45"
+        ]
+      },
+      "pm-kmy": {
+        "deferred": [
+          "p41"
+        ]
+      },
+      "pragati-aicte": {
+        "deferred": [
+          "p42"
+        ]
+      },
+      "eshram": {
+        "deferred": [
+          "p45"
+        ]
+      },
+      "nmmss": {
+        "deferred": [
+          "p46"
+        ]
+      }
+    },
+    "per_profile": {
+      "p01": {
+        "deferred": [
+          "ab-pmjay",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p02": {
+        "deferred": [
+          "pmay-u-2"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p03": {
+        "deferred": [
+          "up-kanya-sumangala"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p04": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p05": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p06": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p07": {
+        "deferred": [
+          "up-samuhik-vivah"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p08": {
+        "fp": [
+          "pmmsy"
+        ],
+        "deferred": [
+          "ab-pmjay",
+          "pmgkay"
+        ]
+      },
+      "p09": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p10": {
+        "deferred": [
+          "ab-pmjay",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p11": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p12": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p13": {
+        "deferred": [
+          "delhi-laxmi"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p14": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p15": {
+        "deferred": [
+          "delhi-old-age"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p16": {
+        "deferred": [
+          "ab-pmjay",
+          "delhi-laxmi",
+          "delhi-women-distress"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p17": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p18": {
+        "deferred": [
+          "ab-pmjay",
+          "delhi-disability-pension"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p19": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p20": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p21": {
+        "deferred": [
+          "apy",
+          "mh-ladki-bahin",
+          "mh-annapurna"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p22": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p23": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p24": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p25": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p26": {
+        "deferred": [
+          "ab-pmjay",
+          "pm-old-age-pension",
+          "pmgkay"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p27": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p28": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p29": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p30": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p31": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p32": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p33": {
+        "deferred": [
+          "csss"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p34": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p35": {
+        "deferred": [
+          "ab-pmjay",
+          "rj-kanyadan"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p36": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p37": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p38": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p39": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p40": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ]
+      },
+      "p41": {
+        "deferred": [
+          "pm-kmy",
+          "ab-pmjay",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p42": {
+        "deferred": [
+          "pragati-aicte"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p43": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p44": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p45": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ],
+        "deferred": [
+          "eshram"
+        ]
+      },
+      "p46": {
+        "deferred": [
+          "nmmss"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p47": {
+        "deferred": [
+          "ab-pmjay"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p48": {
+        "deferred": [
+          "ab-pmjay",
+          "pmgkay"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p49": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p50": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      }
+    }
+  },
+  "short_followup": {
+    "metrics": {
+      "mode": "short_followup",
+      "profiles": 50,
+      "schemes": 104,
+      "pairs_scored": 5193,
+      "truly_eligible": 467,
+      "tp": 467,
+      "fp": 5,
+      "missed": 0,
+      "deferred": 0,
+      "maybe_but_not_eligible": 31,
+      "tn": 4690,
+      "precision": 0.9894,
+      "recall": 1.0,
+      "coverage": 1.0,
+      "miss_rate": 0.0,
+      "accuracy": 0.9931,
+      "perfect_profiles": 47,
+      "avg_questions": 8.46,
+      "max_questions": 13
+    },
+    "per_scheme": {
+      "pmmsy": {
+        "fp": [
+          "p08",
+          "p40",
+          "p45"
+        ]
+      },
+      "nlm-entrepreneurship": {
+        "fp": [
+          "p40",
+          "p45"
+        ]
+      }
+    },
+    "per_profile": {
+      "p01": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p02": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p03": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p04": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p05": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p06": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p07": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p08": {
+        "fp": [
+          "pmmsy"
+        ]
+      },
+      "p09": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p10": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p11": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p12": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p13": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p14": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p15": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p16": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p17": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p18": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p19": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p20": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p21": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p22": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p23": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p24": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p25": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p26": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p27": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p28": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p29": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p30": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p31": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p32": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p33": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p34": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p35": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p36": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p37": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p38": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p39": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p40": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ]
+      },
+      "p41": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p42": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p43": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p44": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p45": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ]
+      },
+      "p46": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p47": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p48": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p49": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p50": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      }
+    }
+  },
+  "short_followup_5": {
+    "metrics": {
+      "mode": "short_followup_5",
+      "profiles": 50,
+      "schemes": 104,
+      "pairs_scored": 5193,
+      "truly_eligible": 467,
+      "tp": 408,
+      "fp": 5,
+      "missed": 0,
+      "deferred": 59,
+      "maybe_but_not_eligible": 115,
+      "tn": 4606,
+      "precision": 0.9879,
+      "recall": 0.8737,
+      "coverage": 1.0,
+      "miss_rate": 0.0,
+      "accuracy": 0.9655,
+      "perfect_profiles": 20,
+      "avg_questions": 4.84,
+      "max_questions": 5
+    },
+    "per_scheme": {
+      "ab-pmjay": {
+        "deferred": [
+          "p01",
+          "p04",
+          "p08",
+          "p10",
+          "p14",
+          "p16",
+          "p18",
+          "p25",
+          "p26",
+          "p31",
+          "p35",
+          "p36",
+          "p41",
+          "p47",
+          "p48"
+        ]
+      },
+      "eshram": {
+        "deferred": [
+          "p01",
+          "p04",
+          "p16",
+          "p25",
+          "p29",
+          "p32"
+        ]
+      },
+      "pmay-g": {
+        "deferred": [
+          "p01",
+          "p04",
+          "p10",
+          "p25",
+          "p36",
+          "p41"
+        ]
+      },
+      "pmay-u-2": {
+        "deferred": [
+          "p02",
+          "p14",
+          "p16",
+          "p40"
+        ]
+      },
+      "pmuy": {
+        "deferred": [
+          "p04",
+          "p14",
+          "p31",
+          "p36"
+        ]
+      },
+      "apy": {
+        "deferred": [
+          "p05"
+        ]
+      },
+      "up-abhyudaya": {
+        "deferred": [
+          "p05"
+        ]
+      },
+      "pm-internship": {
+        "deferred": [
+          "p07",
+          "p10",
+          "p28"
+        ]
+      },
+      "up-samuhik-vivah": {
+        "deferred": [
+          "p07"
+        ]
+      },
+      "pmmsy": {
+        "fp": [
+          "p08",
+          "p40",
+          "p45"
+        ]
+      },
+      "pm-vishwakarma": {
+        "deferred": [
+          "p08"
+        ]
+      },
+      "pmmvy": {
+        "deferred": [
+          "p10"
+        ]
+      },
+      "delhi-laxmi": {
+        "deferred": [
+          "p13",
+          "p16"
+        ]
+      },
+      "delhi-old-age": {
+        "deferred": [
+          "p15"
+        ]
+      },
+      "delhi-women-distress": {
+        "deferred": [
+          "p16"
+        ]
+      },
+      "delhi-disability-pension": {
+        "deferred": [
+          "p18"
+        ]
+      },
+      "mh-ladki-bahin": {
+        "deferred": [
+          "p21"
+        ]
+      },
+      "mh-annapurna": {
+        "deferred": [
+          "p21"
+        ]
+      },
+      "pm-kmy": {
+        "deferred": [
+          "p22",
+          "p41"
+        ]
+      },
+      "pm-surya-ghar": {
+        "deferred": [
+          "p22",
+          "p32"
+        ]
+      },
+      "csss": {
+        "deferred": [
+          "p33"
+        ]
+      },
+      "rj-anuprati": {
+        "deferred": [
+          "p34"
+        ]
+      },
+      "rj-kanyadan": {
+        "deferred": [
+          "p35"
+        ]
+      },
+      "nlm-entrepreneurship": {
+        "fp": [
+          "p40",
+          "p45"
+        ]
+      },
+      "pmgkay": {
+        "deferred": [
+          "p41"
+        ]
+      },
+      "pragati-aicte": {
+        "deferred": [
+          "p42"
+        ]
+      }
+    },
+    "per_profile": {
+      "p01": {
+        "deferred": [
+          "ab-pmjay",
+          "eshram",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p02": {
+        "deferred": [
+          "pmay-u-2"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p03": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p04": {
+        "deferred": [
+          "ab-pmjay",
+          "eshram",
+          "pmuy",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p05": {
+        "deferred": [
+          "apy",
+          "up-abhyudaya"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p06": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p07": {
+        "deferred": [
+          "pm-internship",
+          "up-samuhik-vivah"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p08": {
+        "fp": [
+          "pmmsy"
+        ],
+        "deferred": [
+          "ab-pmjay",
+          "pm-vishwakarma"
+        ]
+      },
+      "p09": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p10": {
+        "deferred": [
+          "ab-pmjay",
+          "pmmvy",
+          "pmay-g",
+          "pm-internship"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p11": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p12": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p13": {
+        "deferred": [
+          "delhi-laxmi"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p14": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy",
+          "pmay-u-2"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p15": {
+        "deferred": [
+          "delhi-old-age"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p16": {
+        "deferred": [
+          "ab-pmjay",
+          "eshram",
+          "pmay-u-2",
+          "delhi-laxmi",
+          "delhi-women-distress"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p17": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p18": {
+        "deferred": [
+          "ab-pmjay",
+          "delhi-disability-pension"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p19": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p20": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p21": {
+        "deferred": [
+          "mh-ladki-bahin",
+          "mh-annapurna"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p22": {
+        "deferred": [
+          "pm-kmy",
+          "pm-surya-ghar"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p23": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p24": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p25": {
+        "deferred": [
+          "ab-pmjay",
+          "eshram",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p26": {
+        "deferred": [
+          "ab-pmjay"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p27": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p28": {
+        "deferred": [
+          "pm-internship"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p29": {
+        "deferred": [
+          "eshram"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p30": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p31": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p32": {
+        "deferred": [
+          "eshram",
+          "pm-surya-ghar"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p33": {
+        "deferred": [
+          "csss"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p34": {
+        "deferred": [
+          "rj-anuprati"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p35": {
+        "deferred": [
+          "ab-pmjay",
+          "rj-kanyadan"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p36": {
+        "deferred": [
+          "ab-pmjay",
+          "pmuy",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p37": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p38": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p39": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p40": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ],
+        "deferred": [
+          "pmay-u-2"
+        ]
+      },
+      "p41": {
+        "deferred": [
+          "pm-kmy",
+          "ab-pmjay",
+          "pmgkay",
+          "pmay-g"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p42": {
+        "deferred": [
+          "pragati-aicte"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p43": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p44": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p45": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ]
+      },
+      "p46": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p47": {
+        "deferred": [
+          "ab-pmjay"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p48": {
+        "deferred": [
+          "ab-pmjay"
+        ],
+        "fp": [],
+        "missed": []
+      },
+      "p49": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p50": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      }
+    }
+  },
+  "all_answered": {
+    "metrics": {
+      "mode": "all_answered",
+      "profiles": 50,
+      "schemes": 104,
+      "pairs_scored": 5193,
+      "truly_eligible": 467,
+      "tp": 467,
+      "fp": 5,
+      "missed": 0,
+      "deferred": 0,
+      "maybe_but_not_eligible": 31,
+      "tn": 4690,
+      "precision": 0.9894,
+      "recall": 1.0,
+      "coverage": 1.0,
+      "miss_rate": 0.0,
+      "accuracy": 0.9931,
+      "perfect_profiles": 47,
+      "avg_questions": 0.0,
+      "max_questions": 0
+    },
+    "per_scheme": {
+      "pmmsy": {
+        "fp": [
+          "p08",
+          "p40",
+          "p45"
+        ]
+      },
+      "nlm-entrepreneurship": {
+        "fp": [
+          "p40",
+          "p45"
+        ]
+      }
+    },
+    "per_profile": {
+      "p01": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p02": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p03": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p04": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p05": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p06": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p07": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p08": {
+        "fp": [
+          "pmmsy"
+        ]
+      },
+      "p09": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p10": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p11": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p12": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p13": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p14": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p15": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p16": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p17": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p18": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p19": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p20": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p21": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p22": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p23": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p24": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p25": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p26": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p27": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p28": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p29": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p30": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p31": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p32": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p33": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p34": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p35": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p36": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p37": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p38": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p39": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p40": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ]
+      },
+      "p41": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p42": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p43": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p44": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p45": {
+        "fp": [
+          "pmmsy",
+          "nlm-entrepreneurship"
+        ]
+      },
+      "p46": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p47": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p48": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p49": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      },
+      "p50": {
+        "fp": [],
+        "missed": [],
+        "deferred": []
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "file": "01_income_up_clean.png",
+    "expected": {
+      "age": 34,
+      "annual_income": 120000,
+      "category": null,
+      "state": "Uttar Pradesh",
+      "gender": "Female"
+    },
+    "note": ""
+  },
+  {
+    "file": "02_caste_rajasthan_sc.png",
+    "expected": {
+      "age": null,
+      "annual_income": null,
+      "category": "SC",
+      "state": "Rajasthan",
+      "gender": "Male"
+    },
+    "note": ""
+  },
+  {
+    "file": "03_domicile_delhi.png",
+    "expected": {
+      "age": 41,
+      "annual_income": null,
+      "category": null,
+      "state": "Delhi",
+      "gender": "Female"
+    },
+    "note": ""
+  },
+  {
+    "file": "04_income_mh_lakh.png",
+    "expected": {
+      "age": 52,
+      "annual_income": 240000,
+      "category": null,
+      "state": "Maharashtra",
+      "gender": "Male"
+    },
+    "note": ""
+  },
+  {
+    "file": "05_obc_up.png",
+    "expected": {
+      "age": null,
+      "annual_income": null,
+      "category": "OBC",
+      "state": "Uttar Pradesh",
+      "gender": "Female"
+    },
+    "note": ""
+  },
+  {
+    "file": "06_ews_rajasthan.png",
+    "expected": {
+      "age": 22,
+      "annual_income": 650000,
+      "category": "EWS",
+      "state": "Rajasthan",
+      "gender": "Male"
+    },
+    "note": ""
+  },
+  {
+    "file": "07_income_blurred.png",
+    "expected": {
+      "age": 29,
+      "annual_income": 95000,
+      "category": null,
+      "state": "Maharashtra",
+      "gender": "Female"
+    },
+    "note": ""
+  },
+  {
+    "file": "08_st_tilted.png",
+    "expected": {
+      "age": null,
+      "annual_income": null,
+      "category": "ST",
+      "state": "Rajasthan",
+      "gender": "Female"
+    },
+    "note": ""
+  },
+  {
+    "file": "09_income_words_only.png",
+    "expected": {
+      "age": null,
+      "annual_income": 80000,
+      "category": null,
+      "state": "Uttar Pradesh",
+      "gender": "Male"
+    },
+    "note": ""
+  },
+  {
+    "file": "10_low_contrast.png",
+    "expected": {
+      "age": 63,
+      "annual_income": 72000,
+      "category": null,
+      "state": "Delhi",
+      "gender": "Female"
+    },
+    "note": ""
+  },
+  {
+    "file": "11_noisy_scan.png",
+    "expected": {
+      "age": null,
+      "annual_income": null,
+      "category": "SC",
+      "state": "Maharashtra",
+      "gender": "Male"
+    },
+    "note": ""
+  },
+  {
+    "file": "12_monthly_income.png",
+    "expected": {
+      "age": 38,
+      "annual_income": 108000,
+      "category": null,
+      "state": "Uttar Pradesh",
+      "gender": "Female"
+    },
+    "note": "Tests conversion from monthly to annual income (9,000 x 12)."
+  }
+]

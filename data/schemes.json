@@ -2,109 +2,3882 @@
   {
     "id": "pm-kisan",
     "name": "PM-KISAN",
-    "description": "Income support for farmer families.",
-    "benefits": "Rs 6,000 per year in three instalments directly to bank account.",
-    "documents": ["Aadhaar", "Land records", "Bank passbook"],
+    "level": "Central",
+    "department": "Ministry of Agriculture & Farmers Welfare",
+    "description": "Direct income support for landholding farmer families.",
+    "benefits": "Rs 6,000 per year in three equal instalments directly to the bank account.",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Bank passbook / account details"
+    ],
     "apply_url": "https://pmkisan.gov.in",
-    "rules": {"max_income": null, "min_age": 18, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": ["Farmer"]}
+    "source_url": "https://pmkisan.gov.in",
+    "tags": [
+      "agriculture",
+      "income support",
+      "DBT"
+    ],
+    "rules": {
+      "min_age": 18,
+      "occupations": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true,
+        "income_tax_payer": false
+      },
+      "exclude_occupations": [
+        "Government Employee"
+      ]
+    },
+    "notes": "Exclusions simplified: also excludes constitutional post holders, professionals (doctors, CAs etc.) and pensioners getting Rs 10,000+/month.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-kmy",
+    "name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+    "level": "Central",
+    "department": "Ministry of Agriculture & Farmers Welfare",
+    "description": "Voluntary contributory pension scheme for small and marginal farmers.",
+    "benefits": "Assured pension of Rs 3,000 per month after age 60; government matches the farmer's contribution.",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://maandhan.in",
+    "source_url": "https://maandhan.in",
+    "tags": [
+      "agriculture",
+      "pension"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "occupations": [
+        "Farmer"
+      ],
+      "max_land_acres": 4.94,
+      "requires": {
+        "owns_farmland": true,
+        "epf_esic_member": false
+      }
+    },
+    "notes": "Land limit is 2 hectares (~4.94 acres). Monthly contribution depends on entry age (Rs 55–200).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "level": "Central",
+    "department": "Ministry of Agriculture & Farmers Welfare",
+    "description": "Crop insurance against yield loss from natural calamities, pests and diseases.",
+    "benefits": "Insurance cover for notified crops at a low farmer premium (2% kharif, 1.5% rabi, 5% commercial/horticulture).",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Bank passbook / account details",
+      "Sowing certificate / crop declaration"
+    ],
+    "apply_url": "https://pmfby.gov.in",
+    "source_url": "https://pmfby.gov.in",
+    "tags": [
+      "agriculture",
+      "insurance"
+    ],
+    "rules": {
+      "min_age": 18,
+      "occupations": [
+        "Farmer"
+      ]
+    },
+    "notes": "Tenant and sharecropper farmers can also enrol; crop and area must be notified in your state.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card (KCC)",
+    "level": "Central",
+    "department": "Department of Financial Services / RBI",
+    "description": "Short-term credit card for farmers, fishers and animal-husbandry farmers.",
+    "benefits": "Collateral-free crop loans at concessional interest, with extra interest relief for prompt repayment.",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Passport-size photo",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://www.myscheme.gov.in/schemes/kcc",
+    "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+    "tags": [
+      "agriculture",
+      "credit",
+      "fisheries"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 75,
+      "occupations": [
+        "Farmer",
+        "Fisher"
+      ]
+    },
+    "notes": "Borrowers above 60 may need a co-borrower. Loan limits and interest subvention are revised from time to time.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-kusum-b",
+    "name": "PM-KUSUM (Component B) – Solar Pumps",
+    "level": "Central",
+    "department": "Ministry of New & Renewable Energy",
+    "description": "Subsidy for standalone solar agricultural pumps.",
+    "benefits": "Central subsidy of 30% (50% in some hilly / NE states) plus state subsidy on solar pumps.",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://pmkusum.mnre.gov.in",
+    "source_url": "https://pmkusum.mnre.gov.in",
+    "tags": [
+      "agriculture",
+      "energy",
+      "subsidy"
+    ],
+    "rules": {
+      "min_age": 18,
+      "occupations": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true
+      }
+    },
+    "notes": "Implemented through state nodal agencies; state share varies.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "soil-health-card",
+    "name": "Soil Health Card Scheme",
+    "level": "Central",
+    "department": "Ministry of Agriculture & Farmers Welfare",
+    "description": "Free soil testing with crop-wise fertiliser recommendations.",
+    "benefits": "Free soil test report and fertiliser advice for your land.",
+    "documents": [
+      "Aadhaar card",
+      "Land records"
+    ],
+    "apply_url": "https://soilhealth.dac.gov.in",
+    "source_url": "https://soilhealth.dac.gov.in",
+    "tags": [
+      "agriculture"
+    ],
+    "rules": {
+      "occupations": [
+        "Farmer"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmmsy",
+    "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+    "level": "Central",
+    "department": "Department of Fisheries",
+    "description": "Support for fishers and fish farmers to start or expand fisheries activities.",
+    "benefits": "Project subsidy of 40% (60% for SC/ST/women) on approved fisheries projects.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Caste certificate (if applicable)",
+      "Project report"
+    ],
+    "apply_url": "https://pmmsy.dof.gov.in",
+    "source_url": "https://pmmsy.dof.gov.in",
+    "tags": [
+      "fisheries",
+      "subsidy"
+    ],
+    "rules": {
+      "min_age": 18,
+      "any_of": [
+        {
+          "occupations": [
+            "Fisher"
+          ]
+        },
+        {
+          "requires": {
+            "wants_business": true
+          }
+        }
+      ]
+    },
+    "notes": "Fishers get direct support (insurance, livelihood support); others qualify with a fisheries project.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "nlm-entrepreneurship",
+    "name": "National Livestock Mission – Entrepreneurship",
+    "level": "Central",
+    "department": "Department of Animal Husbandry & Dairying",
+    "description": "Capital subsidy for poultry, sheep/goat, piggery and fodder enterprises.",
+    "benefits": "50% capital subsidy (subject to caps) on approved livestock projects.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Project report",
+      "Land records"
+    ],
+    "apply_url": "https://nlm.udyamimitra.in",
+    "source_url": "https://nlm.udyamimitra.in",
+    "tags": [
+      "livestock",
+      "subsidy"
+    ],
+    "rules": {
+      "min_age": 18,
+      "requires": {
+        "wants_business": true
+      },
+      "occupations": [
+        "Farmer",
+        "Self-employed / Small Business",
+        "Unemployed / Job Seeker"
+      ]
+    },
+    "notes": "Individuals, SHGs, FPOs and cooperatives can apply.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
     "id": "ab-pmjay",
     "name": "Ayushman Bharat PM-JAY",
-    "description": "Free hospital health insurance for low-income families.",
-    "benefits": "Health cover up to Rs 5 lakh per family per year for hospitalisation.",
-    "documents": ["Aadhaar", "Ration card", "Income certificate"],
-    "apply_url": "https://pmjay.gov.in",
-    "rules": {"max_income": 250000, "min_age": null, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": null}
+    "level": "Central",
+    "department": "National Health Authority",
+    "description": "Cashless hospital treatment for poor and vulnerable families.",
+    "benefits": "Health cover of Rs 5 lakh per family per year at empanelled hospitals.",
+    "documents": [
+      "Aadhaar card",
+      "Ration card"
+    ],
+    "apply_url": "https://beneficiary.nha.gov.in",
+    "source_url": "https://pmjay.gov.in",
+    "tags": [
+      "health",
+      "insurance"
+    ],
+    "rules": {
+      "requires": {
+        "on_pmjay_list": true
+      }
+    },
+    "notes": "Eligibility comes from SECC 2011 and state lists. Check whether your family's name is on the list at beneficiary.nha.gov.in (Aadhaar or ration card number).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
-    "id": "pmuy",
-    "name": "PM Ujjwala Yojana",
-    "description": "Free LPG connection for women from poor households.",
-    "benefits": "Deposit-free LPG connection and a subsidy support.",
-    "documents": ["Aadhaar", "Ration card / BPL proof", "Bank passbook"],
-    "apply_url": "https://www.pmuy.gov.in",
-    "rules": {"max_income": 100000, "min_age": 18, "max_age": null, "categories": null, "states": null, "genders": ["Female"], "occupations": null}
+    "id": "ayushman-vay-vandana",
+    "name": "Ayushman Vay Vandana Card",
+    "level": "Central",
+    "department": "National Health Authority",
+    "description": "PM-JAY health cover for every senior citizen aged 70+, regardless of income.",
+    "benefits": "Rs 5 lakh per year health cover for seniors 70+ (shared with family if already under PM-JAY).",
+    "documents": [
+      "Aadhaar card"
+    ],
+    "apply_url": "https://beneficiary.nha.gov.in",
+    "source_url": "https://www.nha.gov.in",
+    "tags": [
+      "health",
+      "insurance",
+      "senior citizens"
+    ],
+    "rules": {
+      "min_age": 70
+    },
+    "notes": "Age is taken from Aadhaar. People in CGHS/ECHS/CAPF must choose one scheme.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf"
+    }
+  },
+  {
+    "id": "pmmvy",
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "level": "Central",
+    "department": "Ministry of Women & Child Development",
+    "description": "Maternity benefit for pregnant and breastfeeding women.",
+    "benefits": "Rs 5,000 for the first child; Rs 6,000 for a second child if it is a girl.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "MCP card (mother & child protection card)"
+    ],
+    "apply_url": "https://pmmvy.wcd.gov.in",
+    "source_url": "https://pmmvy.wcd.gov.in",
+    "tags": [
+      "women",
+      "maternity",
+      "health"
+    ],
+    "rules": {
+      "min_age": 19,
+      "genders": [
+        "Female"
+      ],
+      "exclude_occupations": [
+        "Government Employee"
+      ],
+      "requires": {
+        "is_pregnant_or_lactating": true,
+        "epf_esic_member": false
+      }
+    },
+    "notes": "Second child only if it is a girl. Women in regular government/PSU jobs are excluded.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "jsy",
+    "name": "Janani Suraksha Yojana (JSY)",
+    "level": "Central",
+    "department": "Ministry of Health & Family Welfare",
+    "description": "Cash assistance to promote delivery in health facilities.",
+    "benefits": "Cash assistance for institutional delivery (amount differs by state and rural/urban).",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "MCP card",
+      "Ration card"
+    ],
+    "apply_url": "https://nhm.gov.in",
+    "source_url": "https://nhm.gov.in",
+    "tags": [
+      "women",
+      "maternity",
+      "health"
+    ],
+    "rules": {
+      "min_age": 19,
+      "genders": [
+        "Female"
+      ],
+      "requires": {
+        "is_pregnant_or_lactating": true
+      },
+      "any_of": [
+        {
+          "states": [
+            "Uttar Pradesh",
+            "Uttarakhand",
+            "Bihar",
+            "Jharkhand",
+            "Madhya Pradesh",
+            "Chhattisgarh",
+            "Assam",
+            "Rajasthan",
+            "Odisha"
+          ]
+        },
+        {
+          "categories": [
+            "SC",
+            "ST"
+          ]
+        },
+        {
+          "requires": {
+            "bpl_card": true
+          }
+        }
+      ]
+    },
+    "notes": "In high-performing states only BPL/SC/ST women qualify; in low-performing states all women delivering in government facilities qualify.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
     "id": "apy",
-    "name": "Atal Pension Yojana",
-    "description": "Guaranteed monthly pension for unorganised-sector workers.",
-    "benefits": "Fixed pension of Rs 1,000-5,000 per month after age 60.",
-    "documents": ["Aadhaar", "Bank account", "Mobile number"],
-    "apply_url": "https://www.myscheme.gov.in",
-    "rules": {"max_income": null, "min_age": 18, "max_age": 40, "categories": null, "states": null, "genders": null, "occupations": null}
+    "name": "Atal Pension Yojana (APY)",
+    "level": "Central",
+    "department": "PFRDA / Ministry of Finance",
+    "description": "Guaranteed pension scheme for workers, mainly in the unorganised sector.",
+    "benefits": "Guaranteed monthly pension of Rs 1,000–5,000 after age 60, based on contribution.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://www.npscra.nsdl.co.in/scheme-details.php",
+    "source_url": "https://www.pfrda.org.in",
+    "tags": [
+      "pension",
+      "social security"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "requires": {
+        "income_tax_payer": false
+      }
+    },
+    "notes": "Income-tax payers cannot join APY (since Oct 2022).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-sym",
+    "name": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+    "level": "Central",
+    "department": "Ministry of Labour & Employment",
+    "description": "Pension scheme for unorganised workers with low monthly income.",
+    "benefits": "Assured pension of Rs 3,000 per month after 60; government matches your contribution.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://maandhan.in",
+    "source_url": "https://maandhan.in",
+    "tags": [
+      "pension",
+      "unorganised workers"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "max_income": 180000,
+      "occupations": [
+        "Agricultural Labourer",
+        "Fisher",
+        "Street Vendor",
+        "Artisan / Craftsperson",
+        "Construction Worker",
+        "Domestic / Unorganised Worker",
+        "Self-employed / Small Business",
+        "Salaried (Private)"
+      ],
+      "requires": {
+        "epf_esic_member": false,
+        "income_tax_payer": false
+      }
+    },
+    "notes": "Limit is Rs 15,000 per month of the worker's own income; family income is used here as a proxy.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "eshram",
+    "name": "e-Shram Card",
+    "level": "Central",
+    "department": "Ministry of Labour & Employment",
+    "description": "National database registration for unorganised workers; links them to welfare schemes.",
+    "benefits": "Universal account number (UAN) for unorganised workers and access to linked schemes.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Mobile number linked with Aadhaar"
+    ],
+    "apply_url": "https://eshram.gov.in",
+    "source_url": "https://eshram.gov.in",
+    "tags": [
+      "unorganised workers",
+      "registration"
+    ],
+    "rules": {
+      "min_age": 16,
+      "max_age": 59,
+      "occupations": [
+        "Agricultural Labourer",
+        "Fisher",
+        "Street Vendor",
+        "Artisan / Craftsperson",
+        "Construction Worker",
+        "Domestic / Unorganised Worker",
+        "Farmer",
+        "Self-employed / Small Business",
+        "Salaried (Private)"
+      ],
+      "requires": {
+        "epf_esic_member": false,
+        "income_tax_payer": false
+      }
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmsby",
+    "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "level": "Central",
+    "department": "Department of Financial Services",
+    "description": "Low-cost accidental death and disability insurance.",
+    "benefits": "Rs 2 lakh accident cover (Rs 1 lakh for partial disability) for Rs 20 per year.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://jansuraksha.gov.in",
+    "source_url": "https://jansuraksha.gov.in",
+    "tags": [
+      "insurance"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 70
+    },
+    "notes": "Needs a savings bank or post office account.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmjjby",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "level": "Central",
+    "department": "Department of Financial Services",
+    "description": "Low-cost life insurance.",
+    "benefits": "Rs 2 lakh life cover for Rs 436 per year.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://jansuraksha.gov.in",
+    "source_url": "https://jansuraksha.gov.in",
+    "tags": [
+      "insurance"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 50
+    },
+    "notes": "Cover can continue up to 55 if you join before 50.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmjdy",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "level": "Central",
+    "department": "Department of Financial Services",
+    "description": "Zero-balance basic bank account for everyone.",
+    "benefits": "Zero-balance account with RuPay debit card, accident cover and overdraft facility.",
+    "documents": [
+      "Aadhaar card",
+      "Passport-size photo"
+    ],
+    "apply_url": "https://pmjdy.gov.in",
+    "source_url": "https://pmjdy.gov.in",
+    "tags": [
+      "banking",
+      "financial inclusion"
+    ],
+    "rules": {
+      "min_age": 10
+    },
+    "notes": "Minors aged 10+ can open an account operated with a guardian.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-old-age-pension",
+    "name": "Pradhan Mantri Vridhavastha Pension Yojana (formerly IGNOAPS)",
+    "level": "Central",
+    "department": "Ministry of Rural Development (NSAP)",
+    "description": "Old age pension for elderly people from BPL households.",
+    "benefits": "Central pension of Rs 200/month (60–79) and Rs 500/month (80+); most states add a top-up.",
+    "documents": [
+      "Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "BPL card / ration card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://nsap.nic.in",
+    "source_url": "https://nsap.nic.in",
+    "tags": [
+      "pension",
+      "senior citizens"
+    ],
+    "rules": {
+      "min_age": 60,
+      "requires": {
+        "bpl_card": true
+      }
+    },
+    "notes": "Renamed from Indira Gandhi National Old Age Pension Scheme in October 2026. Apply through your state's social welfare department.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://en.vikaspedia.in/viewcontent/schemesall/central-government-schemes/pradhan-mantri-vridhavastha-pension-yojana?lgn=en"
+    }
+  },
+  {
+    "id": "ignwps",
+    "name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "level": "Central",
+    "department": "Ministry of Rural Development (NSAP)",
+    "description": "Pension for widows from BPL households.",
+    "benefits": "Central pension of Rs 300/month (Rs 500 at 80+); states add their own top-up.",
+    "documents": [
+      "Aadhaar card",
+      "Husband's death certificate",
+      "BPL card / ration card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://nsap.nic.in",
+    "source_url": "https://nsap.nic.in",
+    "tags": [
+      "pension",
+      "women",
+      "widow"
+    ],
+    "rules": {
+      "min_age": 40,
+      "max_age": 79,
+      "genders": [
+        "Female"
+      ],
+      "marital_statuses": [
+        "Widowed"
+      ],
+      "requires": {
+        "bpl_card": true
+      }
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "igndps",
+    "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "level": "Central",
+    "department": "Ministry of Rural Development (NSAP)",
+    "description": "Pension for persons with severe disability from BPL households.",
+    "benefits": "Central pension of Rs 300/month (Rs 500 at 80+); states add their own top-up.",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "BPL card / ration card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://nsap.nic.in",
+    "source_url": "https://nsap.nic.in",
+    "tags": [
+      "pension",
+      "disability"
+    ],
+    "rules": {
+      "min_age": 18,
+      "max_age": 79,
+      "min_disability_percent": 80,
+      "requires": {
+        "bpl_card": true
+      }
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rashtriya-vayoshri",
+    "name": "Rashtriya Vayoshri Yojana",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Free assistive devices for senior citizens.",
+    "benefits": "Free aids like walking sticks, hearing aids, spectacles, wheelchairs and dentures.",
+    "documents": [
+      "Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Income certificate or BPL card"
+    ],
+    "apply_url": "https://www.alimco.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "senior citizens",
+      "assistive devices"
+    ],
+    "rules": {
+      "min_age": 60,
+      "any_of": [
+        {
+          "requires": {
+            "bpl_card": true
+          }
+        },
+        {
+          "max_income": 180000
+        }
+      ]
+    },
+    "notes": "Income limit is Rs 15,000 per month, or BPL card.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "scss",
+    "name": "Senior Citizens Savings Scheme (SCSS)",
+    "level": "Central",
+    "department": "Ministry of Finance (Post Office / banks)",
+    "description": "Government-backed savings scheme for senior citizens.",
+    "benefits": "Fixed deposit-style savings with a government-set interest rate (revised quarterly), paid every quarter.",
+    "documents": [
+      "Aadhaar card",
+      "PAN card",
+      "Passport-size photo",
+      "Age proof (birth certificate / school certificate / Aadhaar)"
+    ],
+    "apply_url": "https://www.indiapost.gov.in",
+    "source_url": "https://www.indiapost.gov.in",
+    "tags": [
+      "savings",
+      "senior citizens"
+    ],
+    "rules": {
+      "min_age": 60
+    },
+    "notes": "Retired defence personnel can join from 50, other retirees from 55 (within 1 month of retirement).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmgkay",
+    "name": "PM Garib Kalyan Anna Yojana (PMGKAY)",
+    "level": "Central",
+    "department": "Department of Food & Public Distribution",
+    "description": "Free food grains for families covered under the National Food Security Act.",
+    "benefits": "5 kg free food grains per person per month (35 kg per Antyodaya household).",
+    "documents": [
+      "Ration card",
+      "Aadhaar card"
+    ],
+    "apply_url": "https://nfsa.gov.in",
+    "source_url": "https://nfsa.gov.in",
+    "tags": [
+      "food"
+    ],
+    "rules": {
+      "requires": {
+        "bpl_card": true
+      }
+    },
+    "notes": "You need an NFSA (priority or Antyodaya) ration card.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmuy",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "level": "Central",
+    "department": "Ministry of Petroleum & Natural Gas",
+    "description": "Free LPG connection for women from poor households.",
+    "benefits": "Deposit-free LPG connection with first refill and stove free; subsidy on refills.",
+    "documents": [
+      "Aadhaar card",
+      "Ration card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://pmuy.gov.in",
+    "source_url": "https://pmuy.gov.in",
+    "tags": [
+      "women",
+      "LPG",
+      "energy"
+    ],
+    "rules": {
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "requires": {
+        "bpl_card": true,
+        "has_lpg_connection": false
+      }
+    },
+    "notes": "No LPG connection should exist in the household. Poor households without a BPL card can qualify via listed categories or a 14-point declaration; BPL card is used here as a proxy.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmay-u-2",
+    "name": "Pradhan Mantri Awas Yojana – Urban 2.0",
+    "level": "Central",
+    "department": "Ministry of Housing & Urban Affairs",
+    "description": "Help for urban EWS/LIG/MIG families to build, buy or rent a house.",
+    "benefits": "Construction assistance, affordable housing, or home-loan interest subsidy up to Rs 1.80 lakh.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Bank passbook / account details",
+      "Self-declaration of no pucca house"
+    ],
+    "apply_url": "https://pmaymis.gov.in/PMAYMIS2_2024/",
+    "source_url": "https://pmaymis.gov.in/PMAYMIS2_2024/",
+    "tags": [
+      "housing"
+    ],
+    "rules": {
+      "min_age": 18,
+      "areas": [
+        "Urban"
+      ],
+      "max_income": 900000,
+      "requires": {
+        "has_pucca_house": false
+      }
+    },
+    "notes": "EWS up to Rs 3 lakh, LIG Rs 3–6 lakh, MIG Rs 6–9 lakh. Which vertical you get depends on income.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://pmaymis.gov.in/PMAYMIS2_2024/"
+    }
+  },
+  {
+    "id": "pmay-g",
+    "name": "Pradhan Mantri Awas Yojana – Gramin",
+    "level": "Central",
+    "department": "Ministry of Rural Development",
+    "description": "Assistance to rural families without a pucca house to build one.",
+    "benefits": "Rs 1.20 lakh (plains) / Rs 1.30 lakh (hilly/difficult areas) for house construction, plus toilet support.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Job card (VB-G RAM G / MGNREGA)"
+    ],
+    "apply_url": "https://pmayg.nic.in",
+    "source_url": "https://pmayg.nic.in",
+    "tags": [
+      "housing",
+      "rural"
+    ],
+    "rules": {
+      "min_age": 18,
+      "areas": [
+        "Rural"
+      ],
+      "requires": {
+        "has_pucca_house": false,
+        "on_awaas_list": true
+      }
+    },
+    "notes": "Check your name on the Awaas list at pmayg.nic.in. Beneficiaries are selected from SECC 2011 and the Awaas+ survey lists.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-surya-ghar",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "level": "Central",
+    "department": "Ministry of New & Renewable Energy",
+    "description": "Subsidy for rooftop solar on your own house.",
+    "benefits": "Subsidy up to Rs 78,000 for rooftop solar; up to 300 units/month of free electricity.",
+    "documents": [
+      "Aadhaar card",
+      "Electricity bill",
+      "Bank passbook / account details",
+      "Proof of house ownership"
+    ],
+    "apply_url": "https://pmsuryaghar.gov.in",
+    "source_url": "https://pmsuryaghar.gov.in",
+    "tags": [
+      "energy",
+      "housing"
+    ],
+    "rules": {
+      "min_age": 18,
+      "requires": {
+        "owns_house": true
+      }
+    },
+    "notes": "House must have a suitable roof and a valid electricity connection.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
     "id": "ssy",
-    "name": "Sukanya Samriddhi Yojana",
-    "description": "Savings scheme for the education and marriage of a girl child.",
-    "benefits": "High-interest, tax-benefit savings account for a girl child.",
-    "documents": ["Girl's birth certificate", "Parent's Aadhaar", "Address proof"],
-    "apply_url": "https://www.myscheme.gov.in",
-    "rules": {"max_income": null, "min_age": 0, "max_age": 10, "categories": null, "states": null, "genders": ["Female"], "occupations": null}
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "level": "Central",
+    "department": "Ministry of Finance (Post Office / banks)",
+    "description": "High-interest small savings account for a girl child.",
+    "benefits": "Tax-free savings at a government-set rate; deposits from Rs 250 to Rs 1.5 lakh a year.",
+    "documents": [
+      "Birth certificate",
+      "Parent's Aadhaar and PAN",
+      "Passport-size photo"
+    ],
+    "apply_url": "https://www.indiapost.gov.in",
+    "source_url": "https://www.indiapost.gov.in",
+    "tags": [
+      "girl child",
+      "savings"
+    ],
+    "rules": {
+      "min_age": 0,
+      "max_age": 9,
+      "genders": [
+        "Female"
+      ]
+    },
+    "notes": "Account must be opened before the girl turns 10. Opened by parent/guardian; fill the girl's details as the profile.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
-    "id": "pmay",
-    "name": "Pradhan Mantri Awas Yojana",
-    "description": "Housing assistance for economically weaker and low-income families.",
-    "benefits": "Financial assistance / interest subsidy to build or buy a house.",
-    "documents": ["Aadhaar", "Income certificate", "Bank passbook", "Land/property documents"],
-    "apply_url": "https://pmaymis.gov.in",
-    "rules": {"max_income": 300000, "min_age": 18, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": null}
+    "id": "nps-vatsalya",
+    "name": "NPS Vatsalya",
+    "level": "Central",
+    "department": "PFRDA",
+    "description": "Pension savings account opened by parents for a child.",
+    "benefits": "Long-term NPS account for the child; converts to a regular NPS account at 18.",
+    "documents": [
+      "Birth certificate",
+      "Parent's Aadhaar and PAN"
+    ],
+    "apply_url": "https://enps.nsdl.com",
+    "source_url": "https://www.pfrda.org.in",
+    "tags": [
+      "children",
+      "savings",
+      "pension"
+    ],
+    "rules": {
+      "min_age": 0,
+      "max_age": 17
+    },
+    "notes": "Opened by a parent/guardian. Fill the child's details as the profile.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
-    "id": "post-matric-sc",
-    "name": "Post Matric Scholarship for SC Students",
-    "description": "Scholarship for Scheduled Caste students studying after Class 10.",
-    "benefits": "Tuition fee reimbursement and maintenance allowance.",
-    "documents": ["Caste certificate", "Income certificate", "Admission proof", "Bank passbook"],
-    "apply_url": "https://scholarships.gov.in",
-    "rules": {"max_income": 250000, "min_age": null, "max_age": null, "categories": ["SC"], "states": null, "genders": null, "occupations": ["Student"]}
+    "id": "day-nrlm",
+    "name": "DAY-NRLM (Self-Help Groups)",
+    "level": "Central",
+    "department": "Ministry of Rural Development",
+    "description": "Organises rural poor women into self-help groups for credit and livelihoods.",
+    "benefits": "Revolving fund, community investment fund and bank loans at subsidised interest via SHGs.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://aajeevika.gov.in",
+    "source_url": "https://aajeevika.gov.in",
+    "tags": [
+      "women",
+      "livelihood",
+      "rural"
+    ],
+    "rules": {
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "areas": [
+        "Rural"
+      ]
+    },
+    "notes": "Join through your village SHG / block mission office. Lakhpati Didi support works through SHGs.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-poshan",
+    "name": "PM POSHAN (Mid-Day Meal)",
+    "level": "Central",
+    "department": "Ministry of Education",
+    "description": "Free hot cooked meal for children in government and aided schools.",
+    "benefits": "Free nutritious meal every school day.",
+    "documents": [
+      "School enrolment"
+    ],
+    "apply_url": "https://pmposhan.education.gov.in",
+    "source_url": "https://pmposhan.education.gov.in",
+    "tags": [
+      "children",
+      "food",
+      "education"
+    ],
+    "rules": {
+      "study_levels": [
+        "Class 1-8"
+      ]
+    },
+    "notes": "Only in government and government-aided schools (and Balvatika).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "vb-g-ram-g",
+    "name": "VB-G RAM G (rural employment guarantee, replaced MGNREGA)",
+    "level": "Central",
+    "department": "Ministry of Rural Development",
+    "description": "Guaranteed wage employment for rural households willing to do unskilled manual work.",
+    "benefits": "Up to 125 days of paid work per household per year, with a national floor wage.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Job card"
+    ],
+    "apply_url": "https://rural.gov.in",
+    "source_url": "https://rural.gov.in",
+    "tags": [
+      "employment",
+      "rural"
+    ],
+    "rules": {
+      "min_age": 18,
+      "areas": [
+        "Rural"
+      ]
+    },
+    "notes": "Replaced MGNREGA from 1 July 2026. Work is paused during peak agricultural seasons.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf"
+    }
+  },
+  {
+    "id": "pm-internship",
+    "name": "Prime Minister's Internship Scheme (PMIS)",
+    "level": "Central",
+    "department": "Ministry of Corporate Affairs",
+    "description": "12-month paid internships in top companies.",
+    "benefits": "Monthly stipend plus a one-time grant and insurance cover during a 12-month internship.",
+    "documents": [
+      "Aadhaar card",
+      "Educational certificates",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://pminternship.mca.gov.in",
+    "source_url": "https://www.myscheme.gov.in/schemes/pmis",
+    "tags": [
+      "youth",
+      "internship",
+      "employment"
+    ],
+    "rules": {
+      "max_income": 800000,
+      "requires": {
+        "govt_employee_in_family": false
+      },
+      "any_of": [
+        {
+          "occupations": [
+            "Student"
+          ],
+          "min_age": 18,
+          "max_age": 25,
+          "requires": {
+            "final_year_student": true
+          }
+        },
+        {
+          "occupations": [
+            "Unemployed / Job Seeker",
+            "Homemaker",
+            "Other"
+          ],
+          "min_age": 21,
+          "max_age": 24
+        }
+      ]
+    },
+    "notes": "Since April 2026: final-year students 18–25 can apply (with college NOC); others 21–24. Excludes IIT/IIM/IISER graduates and CA/CS/MBBS/MBA/master's holders. Income limit applies to each family member (self, parents, spouse).",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.businesstoday.in/latest/economy/story/eligibility-expanded-in-pm-internship-scheme-read-all-about-new-criteria-526943-2026-04-22"
+    }
+  },
+  {
+    "id": "pmkvy",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+    "level": "Central",
+    "department": "Ministry of Skill Development & Entrepreneurship",
+    "description": "Free short-term skill training with certification.",
+    "benefits": "Free industry-relevant training, certification and placement support.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Educational certificates"
+    ],
+    "apply_url": "https://www.skillindiadigital.gov.in",
+    "source_url": "https://www.msde.gov.in",
+    "tags": [
+      "skilling",
+      "youth"
+    ],
+    "rules": {
+      "min_age": 15,
+      "max_age": 45,
+      "exclude_occupations": [
+        "Government Employee"
+      ]
+    },
+    "notes": "Includes Recognition of Prior Learning (RPL) for people already working.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "ddu-gky",
+    "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+    "level": "Central",
+    "department": "Ministry of Rural Development",
+    "description": "Placement-linked skill training for rural poor youth.",
+    "benefits": "Free residential/non-residential training with guaranteed placement support.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "BPL card / job card / SHG membership proof"
+    ],
+    "apply_url": "https://kaushal.rural.gov.in",
+    "source_url": "https://kaushal.rural.gov.in",
+    "tags": [
+      "skilling",
+      "rural",
+      "youth"
+    ],
+    "rules": {
+      "min_age": 15,
+      "max_age": 35,
+      "areas": [
+        "Rural"
+      ],
+      "occupations": [
+        "Unemployed / Job Seeker",
+        "Agricultural Labourer",
+        "Homemaker",
+        "Other"
+      ]
+    },
+    "notes": "Upper age is 45 for women, SC/ST, PwD and other special groups.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "naps",
+    "name": "National Apprenticeship Promotion Scheme (NAPS)",
+    "level": "Central",
+    "department": "Ministry of Skill Development & Entrepreneurship",
+    "description": "Paid apprenticeships in industry with part of the stipend shared by government.",
+    "benefits": "Monthly stipend during apprenticeship, with government sharing part of it.",
+    "documents": [
+      "Aadhaar card",
+      "Educational certificates",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://www.apprenticeshipindia.gov.in",
+    "source_url": "https://www.apprenticeshipindia.gov.in",
+    "tags": [
+      "apprenticeship",
+      "youth"
+    ],
+    "rules": {
+      "min_age": 14,
+      "occupations": [
+        "Student",
+        "Unemployed / Job Seeker",
+        "Other"
+      ]
+    },
+    "notes": "Minimum age is 18 for hazardous trades.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
     "id": "pm-svanidhi",
     "name": "PM SVANidhi",
+    "level": "Central",
+    "department": "Ministry of Housing & Urban Affairs",
     "description": "Collateral-free working-capital loans for street vendors.",
-    "benefits": "Loan starting at Rs 10,000 with interest subsidy on timely repayment.",
-    "documents": ["Aadhaar", "Vending certificate / ID", "Bank passbook"],
+    "benefits": "Loans of up to Rs 15,000, then Rs 25,000, then Rs 50,000; 7% interest subsidy, digital cashback and a UPI-linked RuPay credit card after repaying the second loan.",
+    "documents": [
+      "Aadhaar card",
+      "Vending certificate / ID card or Letter of Recommendation",
+      "Bank passbook / account details"
+    ],
     "apply_url": "https://pmsvanidhi.mohua.gov.in",
-    "rules": {"max_income": null, "min_age": 18, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": ["Street Vendor"]}
-  },
-  {
-    "id": "ignoaps",
-    "name": "Indira Gandhi National Old Age Pension",
-    "description": "Monthly pension for senior citizens from poor households.",
-    "benefits": "Monthly pension paid to the bank account.",
-    "documents": ["Aadhaar", "Age proof", "BPL / income proof", "Bank passbook"],
-    "apply_url": "https://www.myscheme.gov.in",
-    "rules": {"max_income": 100000, "min_age": 60, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": null}
-  },
-  {
-    "id": "pmmvy",
-    "name": "PM Matru Vandana Yojana",
-    "description": "Cash support for pregnant and lactating women.",
-    "benefits": "Rs 5,000 in instalments for the first living child.",
-    "documents": ["Aadhaar", "MCP card", "Bank passbook"],
-    "apply_url": "https://www.myscheme.gov.in",
-    "rules": {"max_income": null, "min_age": 19, "max_age": null, "categories": null, "states": null, "genders": ["Female"], "occupations": null}
+    "source_url": "https://pmsvanidhi.mohua.gov.in",
+    "tags": [
+      "street vendors",
+      "credit"
+    ],
+    "rules": {
+      "min_age": 18,
+      "occupations": [
+        "Street Vendor"
+      ]
+    },
+    "notes": "Restructured in Aug 2025 and extended to 31 March 2030.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/"
+    }
   },
   {
     "id": "pm-vishwakarma",
     "name": "PM Vishwakarma",
-    "description": "Support for traditional artisans and craftspeople.",
-    "benefits": "Skill training, toolkit incentive, and collateral-free credit.",
-    "documents": ["Aadhaar", "Proof of trade", "Bank passbook"],
+    "level": "Central",
+    "department": "Ministry of MSME",
+    "description": "Support for traditional artisans and craftspeople in 18 trades.",
+    "benefits": "Recognition certificate, Rs 15,000 toolkit incentive, skill training with stipend, and collateral-free loans (Rs 1 lakh + Rs 2 lakh) at 5% interest.",
+    "documents": [
+      "Aadhaar card",
+      "Bank passbook / account details",
+      "Ration card"
+    ],
     "apply_url": "https://pmvishwakarma.gov.in",
-    "rules": {"max_income": null, "min_age": 18, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": ["Artisan / Self-employed"]}
+    "source_url": "https://pmvishwakarma.gov.in",
+    "tags": [
+      "artisans",
+      "credit",
+      "skilling"
+    ],
+    "rules": {
+      "min_age": 18,
+      "occupations": [
+        "Artisan / Craftsperson"
+      ],
+      "requires": {
+        "govt_employee_in_family": false
+      }
+    },
+    "notes": "Only one member per family; must work in one of the 18 listed trades (carpenter, potter, tailor, etc.).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   },
   {
     "id": "mudra",
-    "name": "PM Mudra Yojana",
-    "description": "Loans for small and micro business owners.",
-    "benefits": "Collateral-free business loans (Shishu, Kishore, Tarun categories).",
-    "documents": ["Aadhaar", "Business plan / proof", "Bank statements"],
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "level": "Central",
+    "department": "Department of Financial Services",
+    "description": "Collateral-free loans for non-farm micro and small businesses.",
+    "benefits": "Loans: Shishu up to Rs 50,000, Kishore up to Rs 5 lakh, Tarun up to Rs 10 lakh, Tarun Plus up to Rs 20 lakh.",
+    "documents": [
+      "Aadhaar card",
+      "PAN card",
+      "Bank passbook / account details",
+      "Business plan / proof"
+    ],
     "apply_url": "https://www.mudra.org.in",
-    "rules": {"max_income": null, "min_age": 18, "max_age": null, "categories": null, "states": null, "genders": null, "occupations": ["Artisan / Self-employed"]}
+    "source_url": "https://www.mudra.org.in",
+    "tags": [
+      "credit",
+      "business"
+    ],
+    "rules": {
+      "min_age": 18,
+      "requires": {
+        "wants_business": true
+      },
+      "occupations": [
+        "Self-employed / Small Business",
+        "Artisan / Craftsperson",
+        "Street Vendor",
+        "Unemployed / Job Seeker"
+      ]
+    },
+    "notes": "Tarun Plus is only for those who repaid an earlier Tarun loan.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "stand-up-india",
+    "name": "Stand-Up India",
+    "level": "Central",
+    "department": "Department of Financial Services / SIDBI",
+    "description": "Bank loans for SC/ST and women entrepreneurs to start a new enterprise.",
+    "benefits": "Composite loan between Rs 10 lakh and Rs 1 crore for a greenfield enterprise.",
+    "documents": [
+      "Aadhaar card",
+      "PAN card",
+      "Caste certificate (if applicable)",
+      "Project report"
+    ],
+    "apply_url": "https://www.standupmitra.in",
+    "source_url": "https://www.standupmitra.in",
+    "tags": [
+      "credit",
+      "business",
+      "women"
+    ],
+    "rules": {
+      "min_age": 18,
+      "requires": {
+        "wants_business": true
+      },
+      "any_of": [
+        {
+          "categories": [
+            "SC",
+            "ST"
+          ]
+        },
+        {
+          "genders": [
+            "Female"
+          ]
+        }
+      ]
+    },
+    "notes": "For a first-time (greenfield) venture in manufacturing, services, trading or agri-allied activities.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pmegp",
+    "name": "PM Employment Generation Programme (PMEGP)",
+    "level": "Central",
+    "department": "Ministry of MSME / KVIC",
+    "description": "Credit-linked subsidy to set up new micro-enterprises.",
+    "benefits": "Margin money subsidy of 15–35% of project cost (higher for rural areas and special categories).",
+    "documents": [
+      "Aadhaar card",
+      "Project report",
+      "Educational certificate",
+      "Caste certificate (if applicable)"
+    ],
+    "apply_url": "https://www.kviconline.gov.in/pmegpeportal",
+    "source_url": "https://www.kviconline.gov.in/pmegpeportal",
+    "tags": [
+      "credit",
+      "business",
+      "subsidy"
+    ],
+    "rules": {
+      "min_age": 18,
+      "requires": {
+        "wants_business": true
+      },
+      "occupations": [
+        "Unemployed / Job Seeker",
+        "Self-employed / Small Business",
+        "Artisan / Craftsperson",
+        "Other"
+      ]
+    },
+    "notes": "Class 8 pass needed for projects above Rs 10 lakh (manufacturing) / Rs 5 lakh (services).",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "udid",
+    "name": "Unique Disability ID (UDID) Card",
+    "level": "Central",
+    "department": "Department of Empowerment of PwD",
+    "description": "Single national disability certificate and ID card.",
+    "benefits": "Nationally valid disability certificate and ID used for all disability benefits.",
+    "documents": [
+      "Aadhaar card",
+      "Passport-size photo",
+      "Medical records"
+    ],
+    "apply_url": "https://www.swavlambancard.gov.in",
+    "source_url": "https://www.swavlambancard.gov.in",
+    "tags": [
+      "disability"
+    ],
+    "rules": {
+      "min_disability_percent": 1
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "adip",
+    "name": "ADIP Scheme (Aids & Appliances for PwD)",
+    "level": "Central",
+    "department": "Department of Empowerment of PwD",
+    "description": "Free or subsidised aids and appliances for persons with disabilities.",
+    "benefits": "Free assistive devices (100% if income ≤ Rs 22,500/month; 50% up to Rs 30,000/month).",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate"
+    ],
+    "apply_url": "https://www.alimco.in",
+    "source_url": "https://depwd.gov.in",
+    "tags": [
+      "disability",
+      "assistive devices"
+    ],
+    "rules": {
+      "min_disability_percent": 40,
+      "max_income": 360000
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pre-matric-pwd",
+    "name": "Pre-Matric Scholarship for Students with Disabilities",
+    "level": "Central",
+    "department": "Department of Empowerment of PwD",
+    "description": "Scholarship for students with disabilities in Class 9–10.",
+    "benefits": "Monthly maintenance allowance plus book and disability allowances.",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://depwd.gov.in",
+    "tags": [
+      "scholarship",
+      "disability"
+    ],
+    "rules": {
+      "min_disability_percent": 40,
+      "max_income": 250000,
+      "study_levels": [
+        "Class 9-10"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "post-matric-pwd",
+    "name": "Post-Matric Scholarship for Students with Disabilities",
+    "level": "Central",
+    "department": "Department of Empowerment of PwD",
+    "description": "Scholarship for students with disabilities from Class 11 to PhD.",
+    "benefits": "Maintenance allowance, fee reimbursement and disability-specific allowances.",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://depwd.gov.in",
+    "tags": [
+      "scholarship",
+      "disability"
+    ],
+    "rules": {
+      "min_disability_percent": 40,
+      "max_income": 250000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "smile-transgender",
+    "name": "SMILE – Support for Transgender Persons",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Welfare and rehabilitation support for transgender persons.",
+    "benefits": "Scholarships, skilling, shelter homes (Garima Greh), and health cover via the National Portal.",
+    "documents": [
+      "Aadhaar card",
+      "Transgender certificate / ID from the National Portal"
+    ],
+    "apply_url": "https://transgender.dosje.gov.in",
+    "source_url": "https://transgender.dosje.gov.in",
+    "tags": [
+      "transgender"
+    ],
+    "rules": {
+      "genders": [
+        "Other"
+      ]
+    },
+    "notes": "Get your transgender certificate and ID card from the National Portal first.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "post-matric-sc",
+    "name": "Post-Matric Scholarship for SC Students",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Scholarship for SC students from Class 11 to PhD.",
+    "benefits": "Full compulsory fees plus academic allowance, paid via DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "scholarship",
+      "SC"
+    ],
+    "rules": {
+      "categories": [
+        "SC"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pre-matric-sc",
+    "name": "Pre-Matric Scholarship for SC Students (Class 9–10)",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Scholarship for SC students in Class 9 and 10.",
+    "benefits": "Annual scholarship of Rs 3,500 (day scholars) / Rs 7,000 (hostellers) plus ad-hoc grant.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "scholarship",
+      "SC"
+    ],
+    "rules": {
+      "categories": [
+        "SC"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 9-10"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "post-matric-st",
+    "name": "Post-Matric Scholarship for ST Students",
+    "level": "Central",
+    "department": "Ministry of Tribal Affairs",
+    "description": "Scholarship for ST students from Class 11 to PhD.",
+    "benefits": "Fee reimbursement plus maintenance allowance.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://tribal.nic.in",
+    "tags": [
+      "scholarship",
+      "ST"
+    ],
+    "rules": {
+      "categories": [
+        "ST"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pre-matric-st",
+    "name": "Pre-Matric Scholarship for ST Students (Class 9–10)",
+    "level": "Central",
+    "department": "Ministry of Tribal Affairs",
+    "description": "Scholarship for ST students in Class 9 and 10.",
+    "benefits": "Monthly scholarship for 10 months (higher for hostellers).",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://tribal.nic.in",
+    "tags": [
+      "scholarship",
+      "ST"
+    ],
+    "rules": {
+      "categories": [
+        "ST"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 9-10"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-yasasvi-post",
+    "name": "PM YASASVI Post-Matric Scholarship (OBC/EBC/DNT)",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Post-matric scholarship for OBC, EBC and DNT students.",
+    "benefits": "Maintenance allowance and fee reimbursement (as per state norms).",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "scholarship",
+      "OBC"
+    ],
+    "rules": {
+      "categories": [
+        "OBC"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "EBC (economically backward General) and DNT students also qualify; they are not separate categories in this app.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-yasasvi-pre",
+    "name": "PM YASASVI Pre-Matric Scholarship (OBC/EBC/DNT, Class 9–10)",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Pre-matric scholarship for OBC, EBC and DNT students in Class 9–10.",
+    "benefits": "Annual scholarship of Rs 4,000.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "scholarship",
+      "OBC"
+    ],
+    "rules": {
+      "categories": [
+        "OBC"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 9-10"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "top-class-sc",
+    "name": "Scholarship for Top Class Education for SC Students",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Full support for SC students admitted to notified top institutions (IITs, IIMs, NITs, AIIMS etc.).",
+    "benefits": "Full tuition and non-refundable fees, living expenses, books and a laptop.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Admission letter",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "scholarship",
+      "SC"
+    ],
+    "rules": {
+      "categories": [
+        "SC"
+      ],
+      "max_income": 800000,
+      "study_levels": [
+        "Undergraduate",
+        "Postgraduate"
+      ],
+      "requires": {
+        "quality_institution": true
+      }
+    },
+    "notes": "Only for students in the notified list of institutions.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "nos-sc",
+    "name": "National Overseas Scholarship for SC Students",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Funding for SC students to do a master's or PhD abroad.",
+    "benefits": "Tuition, living allowance, visa fees and air fare for study at top-ranked foreign universities.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Admission letter from foreign university",
+      "Passport"
+    ],
+    "apply_url": "https://nosmsje.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "scholarship",
+      "SC",
+      "study abroad"
+    ],
+    "rules": {
+      "categories": [
+        "SC"
+      ],
+      "max_income": 800000,
+      "max_age": 34,
+      "study_levels": [
+        "Postgraduate",
+        "PhD"
+      ],
+      "requires": {
+        "admitted_abroad": true
+      }
+    },
+    "notes": "Must be below 35 years. Also open to denotified tribes, landless agricultural labourers and traditional artisans.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "nfsc",
+    "name": "National Fellowship for SC Students (PhD)",
+    "level": "Central",
+    "department": "Ministry of Social Justice & Empowerment",
+    "description": "Research fellowship for SC students doing MPhil/PhD.",
+    "benefits": "JRF/SRF-level fellowship plus contingency and HRA.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "NET-JRF result",
+      "PhD admission proof"
+    ],
+    "apply_url": "https://socialjustice.gov.in",
+    "source_url": "https://socialjustice.gov.in",
+    "tags": [
+      "fellowship",
+      "SC",
+      "PhD"
+    ],
+    "rules": {
+      "categories": [
+        "SC"
+      ],
+      "study_levels": [
+        "PhD"
+      ]
+    },
+    "notes": "Selection is through UGC-NET / CSIR-NET JRF.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pre-matric-minority",
+    "name": "Pre-Matric Scholarship for Minorities (Class 9–10)",
+    "level": "Central",
+    "department": "Ministry of Minority Affairs",
+    "description": "Scholarship for minority community students in Class 9–10.",
+    "benefits": "Admission/tuition fee and maintenance allowance.",
+    "documents": [
+      "Aadhaar card",
+      "Community self-declaration",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.minorityaffairs.gov.in",
+    "tags": [
+      "scholarship",
+      "minority"
+    ],
+    "rules": {
+      "requires": {
+        "is_minority": true
+      },
+      "max_income": 100000,
+      "study_levels": [
+        "Class 9-10"
+      ]
+    },
+    "notes": "Needs 50% marks in the previous exam. Classes 1–8 were removed from the scheme in 2022.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "post-matric-minority",
+    "name": "Post-Matric Scholarship for Minorities",
+    "level": "Central",
+    "department": "Ministry of Minority Affairs",
+    "description": "Scholarship for minority community students from Class 11 to PhD.",
+    "benefits": "Admission/tuition fee and maintenance allowance.",
+    "documents": [
+      "Aadhaar card",
+      "Community self-declaration",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.minorityaffairs.gov.in",
+    "tags": [
+      "scholarship",
+      "minority"
+    ],
+    "rules": {
+      "requires": {
+        "is_minority": true
+      },
+      "max_income": 200000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "Needs 50% marks in the previous exam.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mcm-minority",
+    "name": "Merit-cum-Means Scholarship for Minorities (professional courses)",
+    "level": "Central",
+    "department": "Ministry of Minority Affairs",
+    "description": "Scholarship for minority students in technical and professional courses.",
+    "benefits": "Course fee up to Rs 20,000 per year plus maintenance allowance.",
+    "documents": [
+      "Aadhaar card",
+      "Community self-declaration",
+      "Income certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.minorityaffairs.gov.in",
+    "tags": [
+      "scholarship",
+      "minority"
+    ],
+    "rules": {
+      "requires": {
+        "is_minority": true
+      },
+      "max_income": 250000,
+      "study_levels": [
+        "Undergraduate",
+        "Postgraduate"
+      ]
+    },
+    "notes": "Only for technical/professional courses; needs 50% marks.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "csss",
+    "name": "Central Sector Scheme of Scholarship for College Students",
+    "level": "Central",
+    "department": "Ministry of Education",
+    "description": "Merit scholarship for students in the top 20 percentile of their Class 12 board.",
+    "benefits": "Rs 12,000/year for the first three years of graduation and Rs 20,000/year for postgraduation.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Class 12 marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.education.gov.in",
+    "tags": [
+      "scholarship",
+      "merit"
+    ],
+    "rules": {
+      "max_income": 450000,
+      "study_levels": [
+        "Undergraduate",
+        "Postgraduate"
+      ],
+      "requires": {
+        "class12_top20_percentile": true
+      }
+    },
+    "notes": "Must be above the 80th percentile in your Class 12 board and in a regular course.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "nmmss",
+    "name": "National Means-cum-Merit Scholarship (NMMSS)",
+    "level": "Central",
+    "department": "Ministry of Education",
+    "description": "Scholarship for meritorious students from low-income families, Class 9–12.",
+    "benefits": "Rs 12,000 per year from Class 9 to Class 12.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "NMMS exam result",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.education.gov.in",
+    "tags": [
+      "scholarship",
+      "merit"
+    ],
+    "rules": {
+      "max_income": 350000,
+      "study_levels": [
+        "Class 9-10",
+        "Class 11-12"
+      ],
+      "requires": {
+        "nmms_cleared": true
+      }
+    },
+    "notes": "Selection is through the state NMMS exam taken in Class 8; only government/aided/local-body schools.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "ishan-uday",
+    "name": "Ishan Uday Scholarship (North-East)",
+    "level": "Central",
+    "department": "UGC",
+    "description": "Scholarship for students from the North-Eastern region in general degree courses.",
+    "benefits": "Rs 7,800 per month (general degree) or Rs 8,000 per month (technical/medical).",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate",
+      "Income certificate",
+      "Class 12 marksheet",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.ugc.gov.in",
+    "tags": [
+      "scholarship",
+      "north-east"
+    ],
+    "rules": {
+      "states": [
+        "Arunachal Pradesh",
+        "Assam",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Sikkim",
+        "Tripura"
+      ],
+      "max_income": 450000,
+      "study_levels": [
+        "Undergraduate"
+      ]
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pragati-aicte",
+    "name": "AICTE Pragati Scholarship for Girls",
+    "level": "Central",
+    "department": "AICTE",
+    "description": "Scholarship for girls in AICTE-approved degree and diploma courses.",
+    "benefits": "Rs 50,000 per year for tuition and other expenses.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Admission letter",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.aicte-india.org",
+    "tags": [
+      "scholarship",
+      "women",
+      "technical"
+    ],
+    "rules": {
+      "genders": [
+        "Female"
+      ],
+      "max_income": 800000,
+      "study_levels": [
+        "Diploma / ITI",
+        "Undergraduate"
+      ],
+      "requires": {
+        "technical_course": true
+      }
+    },
+    "notes": "Only first or second year (lateral entry) of an AICTE-approved technical course; max 2 girls per family.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "saksham-aicte",
+    "name": "AICTE Saksham Scholarship (specially-abled)",
+    "level": "Central",
+    "department": "AICTE",
+    "description": "Scholarship for specially-abled students in AICTE-approved courses.",
+    "benefits": "Rs 50,000 per year for tuition and other expenses.",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate",
+      "Admission letter",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "source_url": "https://www.aicte-india.org",
+    "tags": [
+      "scholarship",
+      "disability",
+      "technical"
+    ],
+    "rules": {
+      "min_disability_percent": 40,
+      "max_income": 800000,
+      "study_levels": [
+        "Diploma / ITI",
+        "Undergraduate"
+      ],
+      "requires": {
+        "technical_course": true
+      }
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "pm-vidyalaxmi",
+    "name": "PM Vidyalaxmi (education loans)",
+    "level": "Central",
+    "department": "Ministry of Education",
+    "description": "Collateral-free education loans for students in quality higher-education institutions.",
+    "benefits": "75% credit guarantee on loans up to Rs 7.5 lakh; 3% interest subvention on loans up to Rs 10 lakh for family income up to Rs 8 lakh.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Admission letter",
+      "Fee receipt / admission proof"
+    ],
+    "apply_url": "https://pmvidyalaxmi.co.in",
+    "source_url": "https://www.education.gov.in",
+    "tags": [
+      "education loan",
+      "higher education"
+    ],
+    "rules": {
+      "max_income": 800000,
+      "study_levels": [
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ],
+      "requires": {
+        "quality_institution": true
+      }
+    },
+    "notes": "Only for admission to a notified Quality Higher Education Institution. Not combinable with other government scholarships or fee reimbursement. Students up to Rs 4.5 lakh income in technical courses get full interest subvention under PM-USP CSIS instead.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://education.gov.in/sites/upload_files/mhrd/files/document-reports/PM_Vidyalaxmi_Scheme_Guidelines.pdf"
+    }
+  },
+  {
+    "id": "up-kanya-sumangala",
+    "name": "Mukhyamantri Kanya Sumangala Yojana",
+    "level": "Uttar Pradesh",
+    "department": "Women & Child Development Department, UP",
+    "description": "Staged cash support for girls from birth until graduation/diploma admission.",
+    "benefits": "Rs 25,000 in six instalments at birth, vaccination, and school/college milestones.",
+    "documents": [
+      "Aadhaar card",
+      "Birth certificate",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Mother's bank account"
+    ],
+    "apply_url": "https://mksy.up.gov.in",
+    "source_url": "https://mksy.up.gov.in",
+    "tags": [
+      "girl child",
+      "education"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "genders": [
+        "Female"
+      ],
+      "max_age": 21,
+      "max_income": 300000,
+      "max_children_in_family": 2
+    },
+    "notes": "Max two girls per family and family must have max two children (exceptions for twins/adoption). Fill the girl's details as the profile.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://mksy.up.gov.in"
+    }
+  },
+  {
+    "id": "up-old-age-pension",
+    "name": "UP Vridhavastha Pension Yojana",
+    "level": "Uttar Pradesh",
+    "department": "Social Welfare Department, UP",
+    "description": "Monthly pension for elderly people from low-income families in UP.",
+    "benefits": "Rs 1,000 per month, paid quarterly by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://sspy-up.gov.in",
+    "source_url": "https://sspy-up.gov.in",
+    "tags": [
+      "pension",
+      "senior citizens"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "min_age": 60,
+      "any_of": [
+        {
+          "areas": [
+            "Rural"
+          ],
+          "max_income": 46080
+        },
+        {
+          "areas": [
+            "Urban"
+          ],
+          "max_income": 56460
+        }
+      ]
+    },
+    "notes": "Income limit is Rs 46,080/year (rural) or Rs 56,460/year (urban). Some sources report a raise to Rs 1,200/month; confirm on the portal.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://myscheme.gov.in/schemes/upoaps"
+    }
+  },
+  {
+    "id": "up-widow-pension",
+    "name": "UP Nirashrit Mahila Pension (Widow Pension)",
+    "level": "Uttar Pradesh",
+    "department": "Women Welfare Department, UP",
+    "description": "Monthly pension for widowed and destitute women in UP.",
+    "benefits": "Rs 1,000 per month by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Husband's death certificate",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://sspy-up.gov.in",
+    "source_url": "https://sspy-up.gov.in",
+    "tags": [
+      "pension",
+      "women",
+      "widow"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "marital_statuses": [
+        "Widowed"
+      ],
+      "max_income": 200000
+    },
+    "notes": "",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-divyang-pension",
+    "name": "UP Divyang Pension Yojana",
+    "level": "Uttar Pradesh",
+    "department": "Divyangjan Empowerment Department, UP",
+    "description": "Monthly pension for persons with disabilities in UP.",
+    "benefits": "Rs 1,000 per month by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://sspy-up.gov.in",
+    "source_url": "https://sspy-up.gov.in",
+    "tags": [
+      "pension",
+      "disability"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "min_age": 18,
+      "min_disability_percent": 40,
+      "any_of": [
+        {
+          "areas": [
+            "Rural"
+          ],
+          "max_income": 46080
+        },
+        {
+          "areas": [
+            "Urban"
+          ],
+          "max_income": 56460
+        }
+      ]
+    },
+    "notes": "Uses the same BPL-level income limits as the old age pension.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-samuhik-vivah",
+    "name": "Mukhyamantri Samuhik Vivah Yojana",
+    "level": "Uttar Pradesh",
+    "department": "Social Welfare Department, UP",
+    "description": "Financial help for marriage of daughters from poor families through mass weddings.",
+    "benefits": "Cash to the bride, wedding items and ceremony expenses at a mass wedding event.",
+    "documents": [
+      "Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://cmsvy.upsdc.gov.in",
+    "source_url": "https://cmsvy.upsdc.gov.in",
+    "tags": [
+      "women",
+      "marriage"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "marital_statuses": [
+        "Unmarried",
+        "Widowed",
+        "Divorced / Separated"
+      ],
+      "max_income": 300000,
+      "requires": {
+        "marriage_planned": true
+      }
+    },
+    "notes": "Income limit raised from Rs 2 lakh to Rs 3 lakh in April 2025. Groom must be 21+. Widows and divorcees can apply for remarriage.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://theprint.in/india/up-govt-raises-annual-income-ceiling-for-mass-wedding-scheme-to-rs-3-lakh/2602706"
+    }
+  },
+  {
+    "id": "up-abhyudaya",
+    "name": "Mukhyamantri Abhyuday Yojana",
+    "level": "Uttar Pradesh",
+    "department": "Social Welfare Department, UP",
+    "description": "Free coaching for UPSC, state PSC, JEE, NEET, SSC and other competitive exams.",
+    "benefits": "Free physical and online coaching, study material and mentoring.",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate",
+      "Educational certificates"
+    ],
+    "apply_url": "https://abhyuday.up.gov.in",
+    "source_url": "https://abhyuday.up.gov.in",
+    "tags": [
+      "coaching",
+      "youth",
+      "education"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "occupations": [
+        "Student",
+        "Unemployed / Job Seeker"
+      ],
+      "requires": {
+        "preparing_for_exams": true
+      }
+    },
+    "notes": "Admission is through a selection test.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-dashmottar-sc-st",
+    "name": "UP Post-Matric (Dashmottar) Scholarship – SC/ST",
+    "level": "Uttar Pradesh",
+    "department": "Social Welfare Department, UP",
+    "description": "State post-matric scholarship and fee reimbursement for SC/ST students.",
+    "benefits": "Fee reimbursement and maintenance allowance.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarship.up.gov.in",
+    "source_url": "https://scholarship.up.gov.in",
+    "tags": [
+      "scholarship",
+      "SC",
+      "ST"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "categories": [
+        "SC",
+        "ST"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "Institution must be in UP and the course must be on the state's master data.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-dashmottar-other",
+    "name": "UP Post-Matric (Dashmottar) Scholarship – General/OBC/Minority",
+    "level": "Uttar Pradesh",
+    "department": "Social Welfare / Backward Class / Minority Welfare Departments, UP",
+    "description": "State post-matric scholarship and fee reimbursement for General, OBC and minority students.",
+    "benefits": "Fee reimbursement and maintenance allowance.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate (if applicable)",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://scholarship.up.gov.in",
+    "source_url": "https://scholarship.up.gov.in",
+    "tags": [
+      "scholarship",
+      "OBC",
+      "minority"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "categories": [
+        "General",
+        "EWS",
+        "OBC"
+      ],
+      "max_income": 200000,
+      "study_levels": [
+        "Class 11-12",
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "Minority students of any category also apply here.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-cm-yuva",
+    "name": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+    "level": "Uttar Pradesh",
+    "department": "MSME Department, UP",
+    "description": "Interest-free, collateral-free loans for young first-time entrepreneurs in UP.",
+    "benefits": "Interest-free loan up to Rs 5 lakh in the first phase, with margin money support.",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate",
+      "Class 8+ certificate",
+      "Project report",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://cmyuva.iid.org.in",
+    "source_url": "https://cmyuva.iid.org.in",
+    "tags": [
+      "credit",
+      "business",
+      "youth"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "min_age": 21,
+      "max_age": 40,
+      "requires": {
+        "wants_business": true
+      },
+      "occupations": [
+        "Unemployed / Job Seeker",
+        "Self-employed / Small Business",
+        "Artisan / Craftsperson",
+        "Student"
+      ]
+    },
+    "notes": "Minimum Class 8 pass; skill training/certification preferred.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-tablet-smartphone",
+    "name": "Swami Vivekanand Yuva Sashaktikaran Yojana (free tablet/smartphone)",
+    "level": "Uttar Pradesh",
+    "department": "Department of Electronics & IT, UP",
+    "description": "Free tablet or smartphone for students in higher education.",
+    "benefits": "Free tablet or smartphone distributed through your institution.",
+    "documents": [
+      "Aadhaar card",
+      "Enrolment in a UP institution"
+    ],
+    "apply_url": "https://digishakti.up.gov.in",
+    "source_url": "https://digishakti.up.gov.in",
+    "tags": [
+      "students",
+      "digital"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "study_levels": [
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate",
+        "PhD"
+      ]
+    },
+    "notes": "Distributed through colleges; your institution registers you on the DigiShakti portal.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "up-krishak-durghatna",
+    "name": "Mukhyamantri Krishak Durghatna Kalyan Yojana",
+    "level": "Uttar Pradesh",
+    "department": "Revenue Department, UP",
+    "description": "Compensation for farmer families on accidental death or disability of a farmer.",
+    "benefits": "Up to Rs 5 lakh on accidental death or disability.",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "FIR / post-mortem report",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://mkdky.up.gov.in",
+    "source_url": "https://mkdky.up.gov.in",
+    "tags": [
+      "agriculture",
+      "insurance"
+    ],
+    "rules": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "min_age": 18,
+      "max_age": 70,
+      "occupations": [
+        "Farmer"
+      ]
+    },
+    "notes": "For khatedar/co-khatedar farmers and their families; also covers sharecroppers and family members of the landholder.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "delhi-laxmi",
+    "name": "Delhi Laxmi Yojana (formerly Mahila Samriddhi Yojana)",
+    "level": "Delhi",
+    "department": "Women & Child Development Department, Delhi",
+    "description": "Monthly financial support for women from economically weaker families in Delhi.",
+    "benefits": "Rs 2,500 per month by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://wcd.delhi.gov.in",
+    "source_url": "https://www.businesstoday.in/india/story/delhi-laxmi-yojana-who-can-get-rs2500-every-month-govt-unveils-final-eligibility-rules-542725-2026-07-14",
+    "tags": [
+      "women",
+      "income support"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "min_age": 21,
+      "max_age": 60,
+      "genders": [
+        "Female"
+      ],
+      "max_income": 250000,
+      "min_years_in_state": 10
+    },
+    "notes": "Must have lived in Delhi for 10+ years; one woman per family (eldest eligible woman preferred); no criminal record in the family. Rules finalised July 2026.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.businesstoday.in/india/story/delhi-laxmi-yojana-who-can-get-rs2500-every-month-govt-unveils-final-eligibility-rules-542725-2026-07-14"
+    }
+  },
+  {
+    "id": "delhi-old-age",
+    "name": "Delhi Old Age Pension (Financial Assistance to Senior Citizens)",
+    "level": "Delhi",
+    "department": "Department of Social Welfare, Delhi",
+    "description": "Monthly pension for elderly residents of Delhi.",
+    "benefits": "Rs 2,000/month (60–69) and Rs 2,500/month (70+, and SC/ST/minority seniors).",
+    "documents": [
+      "Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://edistrict.delhigovt.nic.in",
+    "source_url": "https://socialwelfare.delhi.gov.in",
+    "tags": [
+      "pension",
+      "senior citizens"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "min_age": 60,
+      "max_income": 100000,
+      "min_years_in_state": 5
+    },
+    "notes": "Must have lived in Delhi for 5+ years and not receive another pension.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "delhi-women-distress",
+    "name": "Delhi Pension for Women in Distress",
+    "level": "Delhi",
+    "department": "Women & Child Development Department, Delhi",
+    "description": "Monthly pension for widowed, divorced, separated, abandoned and destitute women.",
+    "benefits": "Rs 2,500 per month by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Death certificate / divorce or separation proof",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://edistrict.delhigovt.nic.in",
+    "source_url": "https://wcd.delhi.gov.in",
+    "tags": [
+      "pension",
+      "women",
+      "widow"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "min_age": 18,
+      "max_age": 59,
+      "genders": [
+        "Female"
+      ],
+      "marital_statuses": [
+        "Widowed",
+        "Divorced / Separated"
+      ],
+      "max_income": 100000,
+      "min_years_in_state": 5
+    },
+    "notes": "Must have lived in Delhi for 5+ years.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "delhi-disability-pension",
+    "name": "Delhi Disability Pension",
+    "level": "Delhi",
+    "department": "Department of Social Welfare, Delhi",
+    "description": "Monthly pension for persons with disabilities living in Delhi.",
+    "benefits": "Rs 2,500 per month by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://edistrict.delhigovt.nic.in",
+    "source_url": "https://socialwelfare.delhi.gov.in",
+    "tags": [
+      "pension",
+      "disability"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "min_disability_percent": 40,
+      "max_income": 100000,
+      "min_years_in_state": 5
+    },
+    "notes": "Must have lived in Delhi for 5+ years.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "delhi-ladli",
+    "name": "Delhi Ladli Scheme",
+    "level": "Delhi",
+    "department": "Women & Child Development Department, Delhi",
+    "description": "Deposits in the name of a girl child at birth and school milestones.",
+    "benefits": "Staged deposits that mature (with interest) when the girl turns 18 and passes Class 10.",
+    "documents": [
+      "Birth certificate",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "School certificate"
+    ],
+    "apply_url": "https://wcd.delhi.gov.in",
+    "source_url": "https://wcd.delhi.gov.in",
+    "tags": [
+      "girl child",
+      "education"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "genders": [
+        "Female"
+      ],
+      "max_age": 17,
+      "max_income": 100000
+    },
+    "notes": "Girl must be born in Delhi; parents must have lived in Delhi for 3+ years; max two girls per family.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "delhi-pink-pass",
+    "name": "Free Bus Travel for Women (Pink Saheli card)",
+    "level": "Delhi",
+    "department": "Transport Department, Delhi",
+    "description": "Free travel for women and transgender persons in DTC and cluster buses.",
+    "benefits": "Free bus rides on DTC/cluster buses with a Pink Saheli smart card.",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate"
+    ],
+    "apply_url": "https://transport.delhi.gov.in",
+    "source_url": "https://transport.delhi.gov.in",
+    "tags": [
+      "women",
+      "transport"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "min_age": 12,
+      "any_of": [
+        {
+          "genders": [
+            "Female"
+          ]
+        },
+        {
+          "genders": [
+            "Other"
+          ]
+        }
+      ]
+    },
+    "notes": "Moving from paper pink tickets to the Pink Saheli card for Delhi residents.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "delhi-ayushman-vay-vandana",
+    "name": "Ayushman Vay Vandana – Delhi (Rs 10 lakh)",
+    "level": "Delhi",
+    "department": "Health & Family Welfare Department, Delhi",
+    "description": "Delhi's top-up on the central scheme for seniors 70+.",
+    "benefits": "Health cover up to Rs 10 lakh per year (Rs 5 lakh central + Rs 5 lakh Delhi top-up).",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate"
+    ],
+    "apply_url": "https://beneficiary.nha.gov.in",
+    "source_url": "https://www.business-standard.com/health/ayushman-vay-vandana-health-cover-10-lakh-senior-citizens-delhi-125042800781_1.html",
+    "tags": [
+      "health",
+      "insurance",
+      "senior citizens"
+    ],
+    "rules": {
+      "states": [
+        "Delhi"
+      ],
+      "min_age": 70
+    },
+    "notes": "",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.business-standard.com/health/ayushman-vay-vandana-health-cover-10-lakh-senior-citizens-delhi-125042800781_1.html"
+    }
+  },
+  {
+    "id": "mh-ladki-bahin",
+    "name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+    "level": "Maharashtra",
+    "department": "Women & Child Development Department, Maharashtra",
+    "description": "Monthly cash support for women from lower-income families in Maharashtra.",
+    "benefits": "Rs 1,500 per month by DBT.",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate",
+      "Income certificate",
+      "Bank passbook / account details",
+      "Ration card"
+    ],
+    "apply_url": "https://ladakibahin.maharashtra.gov.in",
+    "source_url": "https://myscheme.gov.in/schemes/mmlby",
+    "tags": [
+      "women",
+      "income support"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 21,
+      "max_age": 65,
+      "genders": [
+        "Female"
+      ],
+      "max_income": 250000,
+      "requires": {
+        "income_tax_payer": false,
+        "govt_employee_in_family": false
+      }
+    },
+    "notes": "Excluded if a family member pays income tax, is a government employee/pensioner, or owns a four-wheeler (tractors excepted). Amount reduced for women already getting Namo Shetkari.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://pune.gov.in/scheme/mukhyamantri-majhi-ladki-bahin-yojana/"
+    }
+  },
+  {
+    "id": "mh-annapurna",
+    "name": "Mukhyamantri Annapurna Yojana",
+    "level": "Maharashtra",
+    "department": "Food & Civil Supplies Department, Maharashtra",
+    "description": "Free LPG refills for women beneficiaries of Ladki Bahin and Ujjwala.",
+    "benefits": "Three free LPG cylinder refills per year.",
+    "documents": [
+      "Aadhaar card",
+      "LPG connection in the woman's name",
+      "Ration card"
+    ],
+    "apply_url": "https://mahafood.gov.in",
+    "source_url": "https://mahafood.gov.in",
+    "tags": [
+      "women",
+      "LPG"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "max_income": 250000,
+      "requires": {
+        "has_lpg_connection": true
+      }
+    },
+    "notes": "LPG connection must be in the woman's name; mainly for Ladki Bahin / Ujjwala beneficiaries.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-namo-shetkari",
+    "name": "Namo Shetkari Mahasanman Nidhi",
+    "level": "Maharashtra",
+    "department": "Agriculture Department, Maharashtra",
+    "description": "State top-up to PM-KISAN for farmers in Maharashtra.",
+    "benefits": "Additional Rs 6,000 per year on top of PM-KISAN.",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://nsmny.mahait.org",
+    "source_url": "https://nsmny.mahait.org",
+    "tags": [
+      "agriculture",
+      "income support"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 18,
+      "occupations": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true,
+        "income_tax_payer": false
+      }
+    },
+    "notes": "Paid automatically to PM-KISAN beneficiaries in Maharashtra.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-mjpjay",
+    "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+    "level": "Maharashtra",
+    "department": "Public Health Department, Maharashtra",
+    "description": "Cashless hospital treatment for families in Maharashtra (integrated with PM-JAY).",
+    "benefits": "Health cover of up to Rs 5 lakh per family per year at empanelled hospitals.",
+    "documents": [
+      "Aadhaar card",
+      "Ration card",
+      "Domicile / residence certificate"
+    ],
+    "apply_url": "https://www.jeevandayee.gov.in",
+    "source_url": "https://www.jeevandayee.gov.in",
+    "tags": [
+      "health",
+      "insurance"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ]
+    },
+    "notes": "Extended in 2023 to all ration-card holders and domiciled families in Maharashtra.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-lek-ladki",
+    "name": "Lek Ladki Yojana",
+    "level": "Maharashtra",
+    "department": "Women & Child Development Department, Maharashtra",
+    "description": "Staged support for girls born in poor families in Maharashtra.",
+    "benefits": "Rs 1,01,000 in instalments from birth till age 18.",
+    "documents": [
+      "Birth certificate",
+      "Aadhaar card",
+      "Yellow or orange ration card",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://womenchild.maharashtra.gov.in",
+    "source_url": "https://womenchild.maharashtra.gov.in",
+    "tags": [
+      "girl child",
+      "education"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "genders": [
+        "Female"
+      ],
+      "max_age": 3,
+      "max_income": 100000
+    },
+    "notes": "max_age is set so only girls born on/after 1 April 2023 match (update every year). For girls born on/after 1 April 2023 in families with a yellow or orange ration card.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-sanjay-gandhi",
+    "name": "Sanjay Gandhi Niradhar Anudan Yojana",
+    "level": "Maharashtra",
+    "department": "Social Justice & Special Assistance Department, Maharashtra",
+    "description": "Monthly pension for destitute, disabled, widowed and seriously ill persons below 65.",
+    "benefits": "Rs 1,500 per month (Rs 2,500 for eligible persons with disabilities, from Oct 2025).",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Disability / death / medical certificate as applicable",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://sas.mahait.org",
+    "source_url": "https://sas.mahait.org",
+    "tags": [
+      "pension",
+      "disability",
+      "widow"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 18,
+      "max_age": 64,
+      "any_of": [
+        {
+          "marital_statuses": [
+            "Widowed",
+            "Divorced / Separated"
+          ],
+          "max_income": 21000
+        },
+        {
+          "min_disability_percent": 40,
+          "max_income": 50000
+        }
+      ]
+    },
+    "notes": "Also covers orphans, transgender persons and people with listed serious illnesses. Income limit Rs 21,000/year (Rs 50,000 for persons with disabilities).",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.lokmattimes.com/maharashtra/sanjay-gandhi-niradhar-yojana-maharashtra-govt-to-increase-monthly-financial-assistance-to-rs-2500-from-rs-1500-a517"
+    }
+  },
+  {
+    "id": "mh-shravanbal",
+    "name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+    "level": "Maharashtra",
+    "department": "Social Justice & Special Assistance Department, Maharashtra",
+    "description": "State old age pension for seniors 65+ from very low-income families.",
+    "benefits": "Rs 1,500 per month.",
+    "documents": [
+      "Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://sas.mahait.org",
+    "source_url": "https://sas.mahait.org",
+    "tags": [
+      "pension",
+      "senior citizens"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 65,
+      "max_income": 21000
+    },
+    "notes": "",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://gadchiroli.gov.in/sanjay-gandhi-yojana/"
+    }
+  },
+  {
+    "id": "mh-shahu-maharaj",
+    "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti",
+    "level": "Maharashtra",
+    "department": "Higher & Technical Education Department, Maharashtra",
+    "description": "Tuition fee reimbursement for economically backward open-category students.",
+    "benefits": "50% (or more) of tuition and exam fees reimbursed for professional courses.",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Previous exam marksheet",
+      "Fee receipt / admission proof",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://mahadbt.maharashtra.gov.in",
+    "source_url": "https://mahadbt.maharashtra.gov.in",
+    "tags": [
+      "scholarship",
+      "fee reimbursement"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "categories": [
+        "General",
+        "EWS"
+      ],
+      "max_income": 800000,
+      "study_levels": [
+        "Diploma / ITI",
+        "Undergraduate",
+        "Postgraduate"
+      ]
+    },
+    "notes": "Only for courses admitted through CAP; max two children per family.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-yuva-karya",
+    "name": "Mukhyamantri Yuva Karya Prashikshan Yojana",
+    "level": "Maharashtra",
+    "department": "Skill, Employment, Entrepreneurship & Innovation Department, Maharashtra",
+    "description": "Paid on-the-job training for unemployed youth.",
+    "benefits": "Monthly stipend of Rs 6,000 (Class 12) to Rs 10,000 (graduates) during 6 months of training.",
+    "documents": [
+      "Aadhaar card",
+      "Domicile / residence certificate",
+      "Educational certificates",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://rojgar.mahaswayam.gov.in",
+    "source_url": "https://rojgar.mahaswayam.gov.in",
+    "tags": [
+      "youth",
+      "employment",
+      "training"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 18,
+      "max_age": 35,
+      "occupations": [
+        "Unemployed / Job Seeker"
+      ]
+    },
+    "notes": "Minimum Class 12 / ITI / diploma / graduate.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-gopinath-munde",
+    "name": "Gopinath Munde Shetkari Apghat Suraksha Sanugrah Anudan",
+    "level": "Maharashtra",
+    "department": "Agriculture Department, Maharashtra",
+    "description": "Compensation for farmer families on accidental death or disability.",
+    "benefits": "Rs 2 lakh on accidental death or total disability; Rs 1 lakh on partial disability.",
+    "documents": [
+      "Aadhaar card",
+      "7/12 extract",
+      "FIR / post-mortem report",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://krishi.maharashtra.gov.in",
+    "source_url": "https://krishi.maharashtra.gov.in",
+    "tags": [
+      "agriculture",
+      "insurance"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "min_age": 10,
+      "max_age": 75,
+      "occupations": [
+        "Farmer"
+      ]
+    },
+    "notes": "Covers the registered farmer and one family member not holding land.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-magel-tyala-saur",
+    "name": "Magel Tyala Saur Krushi Pump Yojana",
+    "level": "Maharashtra",
+    "department": "Energy Department, Maharashtra",
+    "description": "Solar agricultural pumps for farmers on demand at heavy subsidy.",
+    "benefits": "Solar pump at 90% subsidy (95% for SC/ST farmers).",
+    "documents": [
+      "Aadhaar card",
+      "7/12 extract",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://www.mahadiscom.in",
+    "source_url": "https://www.mahadiscom.in",
+    "tags": [
+      "agriculture",
+      "energy",
+      "subsidy"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "occupations": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true
+      }
+    },
+    "notes": "Land must have an assured water source.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "mh-ramai-awas",
+    "name": "Ramai Awas Yojana",
+    "level": "Maharashtra",
+    "department": "Social Justice Department, Maharashtra",
+    "description": "Housing for SC and Neo-Buddhist families without a pucca house.",
+    "benefits": "Financial assistance to build a pucca house.",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate",
+      "Income certificate",
+      "Domicile / residence certificate",
+      "Proof of no pucca house"
+    ],
+    "apply_url": "https://sjsa.maharashtra.gov.in",
+    "source_url": "https://sjsa.maharashtra.gov.in",
+    "tags": [
+      "housing",
+      "SC"
+    ],
+    "rules": {
+      "states": [
+        "Maharashtra"
+      ],
+      "categories": [
+        "SC"
+      ],
+      "requires": {
+        "has_pucca_house": false
+      }
+    },
+    "notes": "Income limits differ for rural, municipal council and municipal corporation areas.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-maa-yojana",
+    "name": "Mukhyamantri Ayushman Arogya (MAA) Yojana",
+    "level": "Rajasthan",
+    "department": "Medical, Health & Family Welfare Department, Rajasthan",
+    "description": "State health insurance for families in Rajasthan (formerly Chiranjeevi).",
+    "benefits": "Cashless cover of up to Rs 25 lakh per family per year at empanelled hospitals.",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card"
+    ],
+    "apply_url": "https://sso.rajasthan.gov.in",
+    "source_url": "https://www.bankbazaar.com/health-insurance/mukhyamantri-ayushman-arogya-yojana.html",
+    "tags": [
+      "health",
+      "insurance"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ]
+    },
+    "notes": "Free for NFSA/SECC families, small and marginal farmers, contract workers and some others; other families can join by paying a premium. Registration uses Jan Aadhaar.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://www.bankbazaar.com/health-insurance/mukhyamantri-ayushman-arogya-yojana.html"
+    }
+  },
+  {
+    "id": "rj-old-age-pension",
+    "name": "Mukhyamantri Vridhjan Samman Pension Yojana",
+    "level": "Rajasthan",
+    "department": "Social Justice & Empowerment Department, Rajasthan",
+    "description": "Monthly pension for elderly people from low-income families in Rajasthan.",
+    "benefits": "Monthly pension (increased in steps since 2023; check the portal for the current amount).",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://ssp.rajasthan.gov.in",
+    "source_url": "https://ssp.rajasthan.gov.in",
+    "tags": [
+      "pension",
+      "senior citizens"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "max_income": 48000,
+      "any_of": [
+        {
+          "genders": [
+            "Female"
+          ],
+          "min_age": 55
+        },
+        {
+          "genders": [
+            "Male",
+            "Other"
+          ],
+          "min_age": 58
+        }
+      ]
+    },
+    "notes": "Women 55+, men 58+; income up to Rs 48,000/year.",
+    "verification": {
+      "status": "spot-checked",
+      "checked_on": "2026-12-06",
+      "checked_against": "https://business.outlookindia.com/ampstories/personal-finance/retirement/7-things-to-know-about-rajasthan-pension-scheme-for-seniors"
+    }
+  },
+  {
+    "id": "rj-ekal-nari",
+    "name": "Mukhyamantri Ekal Nari Samman Pension Yojana",
+    "level": "Rajasthan",
+    "department": "Social Justice & Empowerment Department, Rajasthan",
+    "description": "Monthly pension for widowed, divorced and abandoned women in Rajasthan.",
+    "benefits": "Monthly pension (higher at 75+).",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "Death certificate / divorce or separation proof",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://ssp.rajasthan.gov.in",
+    "source_url": "https://ssp.rajasthan.gov.in",
+    "tags": [
+      "pension",
+      "women",
+      "widow"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "marital_statuses": [
+        "Widowed",
+        "Divorced / Separated"
+      ],
+      "max_income": 48000
+    },
+    "notes": "Income limit taken from older guidelines; confirm on the portal.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-disability-pension",
+    "name": "Mukhyamantri Vishesh Yogyajan Samman Pension Yojana",
+    "level": "Rajasthan",
+    "department": "Social Justice & Empowerment Department, Rajasthan",
+    "description": "Monthly pension for persons with disabilities in Rajasthan.",
+    "benefits": "Monthly pension (amount revised periodically).",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "Disability certificate / UDID card",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://ssp.rajasthan.gov.in",
+    "source_url": "https://ssp.rajasthan.gov.in",
+    "tags": [
+      "pension",
+      "disability"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "min_disability_percent": 40,
+      "max_income": 60000
+    },
+    "notes": "Any age; income up to Rs 60,000/year.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-kalibai-scooty",
+    "name": "Kali Bai Bheel Meritorious Girl Student Scooty Yojana",
+    "level": "Rajasthan",
+    "department": "College Education Department, Rajasthan",
+    "description": "Free scooty for meritorious girls joining college.",
+    "benefits": "Free scooty with insurance and fuel support.",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "Class 12 marksheet",
+      "Income certificate",
+      "College admission proof"
+    ],
+    "apply_url": "https://hte.rajasthan.gov.in",
+    "source_url": "https://hte.rajasthan.gov.in",
+    "tags": [
+      "girls",
+      "education"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "genders": [
+        "Female"
+      ],
+      "max_income": 250000,
+      "study_levels": [
+        "Undergraduate"
+      ]
+    },
+    "notes": "Needs 65% (RBSE) / 75% (CBSE) in Class 12 and admission to a regular UG course in Rajasthan.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-anuprati",
+    "name": "Mukhyamantri Anuprati Coaching Yojana",
+    "level": "Rajasthan",
+    "department": "Social Justice & Empowerment Department, Rajasthan",
+    "description": "Free coaching for competitive exams (UPSC, RPSC, JEE, NEET, CLAT etc.).",
+    "benefits": "Free coaching at selected institutes plus support for accommodation.",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "Caste certificate (if applicable)",
+      "Income certificate",
+      "Previous exam marksheet"
+    ],
+    "apply_url": "https://sje.rajasthan.gov.in",
+    "source_url": "https://sje.rajasthan.gov.in",
+    "tags": [
+      "coaching",
+      "youth"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "max_income": 800000,
+      "occupations": [
+        "Student",
+        "Unemployed / Job Seeker"
+      ],
+      "requires": {
+        "preparing_for_exams": true
+      },
+      "any_of": [
+        {
+          "categories": [
+            "SC",
+            "ST",
+            "OBC",
+            "EWS"
+          ]
+        },
+        {
+          "requires": {
+            "is_minority": true
+          }
+        }
+      ]
+    },
+    "notes": "For SC/ST/OBC/MBC/EWS and minority students, and children of some government employees up to pay level 11.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-yuva-sambal",
+    "name": "Mukhyamantri Yuva Sambal Yojana (unemployment allowance)",
+    "level": "Rajasthan",
+    "department": "Skill, Employment & Entrepreneurship Department, Rajasthan",
+    "description": "Unemployment allowance for educated unemployed youth in Rajasthan.",
+    "benefits": "Monthly allowance of Rs 4,000 (men) / Rs 4,500 (women, transgender, PwD) for up to 2 years.",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "Graduation certificate",
+      "Income certificate",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://employment.livelihood.rajasthan.gov.in",
+    "source_url": "https://employment.livelihood.rajasthan.gov.in",
+    "tags": [
+      "youth",
+      "unemployment allowance"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "min_age": 21,
+      "max_age": 35,
+      "max_income": 200000,
+      "occupations": [
+        "Unemployed / Job Seeker"
+      ]
+    },
+    "notes": "Graduate degree required; must do internship/skill training while receiving the allowance.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-kisan-samman",
+    "name": "Mukhyamantri Kisan Samman Nidhi",
+    "level": "Rajasthan",
+    "department": "Agriculture Department, Rajasthan",
+    "description": "State top-up to PM-KISAN for farmers in Rajasthan.",
+    "benefits": "Additional annual amount on top of PM-KISAN (increased in recent state budgets).",
+    "documents": [
+      "Aadhaar card",
+      "Land records",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://rajkisan.rajasthan.gov.in",
+    "source_url": "https://rajkisan.rajasthan.gov.in",
+    "tags": [
+      "agriculture",
+      "income support"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "occupations": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true,
+        "income_tax_payer": false
+      }
+    },
+    "notes": "Paid to PM-KISAN beneficiaries in Rajasthan.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
+  },
+  {
+    "id": "rj-kanyadan",
+    "name": "Mukhyamantri Kanyadan Yojana",
+    "level": "Rajasthan",
+    "department": "Social Justice & Empowerment Department, Rajasthan",
+    "description": "Marriage assistance for daughters of poor families.",
+    "benefits": "Rs 31,000–41,000 depending on category and education of the bride.",
+    "documents": [
+      "Aadhaar card",
+      "Jan Aadhaar card",
+      "BPL card / ration card",
+      "Age proof (birth certificate / school certificate / Aadhaar)",
+      "Bank passbook / account details"
+    ],
+    "apply_url": "https://sje.rajasthan.gov.in",
+    "source_url": "https://sje.rajasthan.gov.in",
+    "tags": [
+      "women",
+      "marriage"
+    ],
+    "rules": {
+      "states": [
+        "Rajasthan"
+      ],
+      "min_age": 18,
+      "genders": [
+        "Female"
+      ],
+      "marital_statuses": [
+        "Unmarried"
+      ],
+      "requires": {
+        "bpl_card": true,
+        "marriage_planned": true
+      }
+    },
+    "notes": "For BPL, Antyodaya and Astha card holder families, and some widow/destitute categories.",
+    "verification": {
+      "status": "unverified",
+      "checked_on": null,
+      "checked_against": null
+    }
   }
 ]

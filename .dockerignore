@@ -1,0 +1,11 @@
+.env
+.git
+venv/
+**/__pycache__/
+.pytest_cache/
+web/node_modules/
+web/dist/
+data/embeddings.npz
+data/embeddings.npy
+evals/
+tests/

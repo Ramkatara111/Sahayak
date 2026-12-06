@@ -1,5 +1,5 @@
+-r requirements-api.txt
 streamlit
-google-genai
-numpy
-python-dotenv
 pytest
+httpx
+pillow

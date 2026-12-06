@@ -1,0 +1,259 @@
+{
+ "language": {
+  "code": "mr",
+  "name": "Marathi",
+  "native": "मराठी"
+ },
+ "options": {
+  "gender": {
+   "Male": "पुरुष",
+   "Female": "स्त्री",
+   "Other": "ट्रान्सजेंडर / इतर"
+  },
+  "state": {
+   "Andhra Pradesh": "आंध्र प्रदेश",
+   "Arunachal Pradesh": "अरुणाचल प्रदेश",
+   "Assam": "आसाम",
+   "Bihar": "बिहार",
+   "Chhattisgarh": "छत्तीसगड",
+   "Delhi": "दिल्ली",
+   "Goa": "गोवा",
+   "Gujarat": "गुजरात",
+   "Haryana": "हरियाणा",
+   "Himachal Pradesh": "हिमाचल प्रदेश",
+   "Jharkhand": "झारखंड",
+   "Karnataka": "कर्नाटक",
+   "Kerala": "केरळ",
+   "Madhya Pradesh": "मध्य प्रदेश",
+   "Maharashtra": "महाराष्ट्र",
+   "Manipur": "मणिपूर",
+   "Meghalaya": "मेघालय",
+   "Mizoram": "मिझोराम",
+   "Nagaland": "नागालँड",
+   "Odisha": "ओडिशा",
+   "Punjab": "पंजाब",
+   "Rajasthan": "राजस्थान",
+   "Sikkim": "सिक्कीम",
+   "Tamil Nadu": "तमिळनाडू",
+   "Telangana": "तेलंगणा",
+   "Tripura": "त्रिपुरा",
+   "Uttar Pradesh": "उत्तर प्रदेश",
+   "Uttarakhand": "उत्तराखंड",
+   "West Bengal": "पश्चिम बंगाल",
+   "Other UT / State": "इतर केंद्रशासित प्रदेश / राज्य"
+  },
+  "area": {
+   "Rural": "गाव",
+   "Urban": "शहर / नगर"
+  },
+  "category": {
+   "General": "खुला / सामान्य",
+   "OBC": "इतर मागासवर्ग (OBC)",
+   "SC": "अनुसूचित जाती (SC)",
+   "ST": "अनुसूचित जमाती (ST)",
+   "EWS": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+  },
+  "occupation": {
+   "Farmer": "शेतकरी",
+   "Agricultural Labourer": "शेतमजूर",
+   "Fisher": "मच्छीमार",
+   "Student": "विद्यार्थी",
+   "Street Vendor": "फेरीवाला",
+   "Artisan / Craftsperson": "कारागीर / हस्तकलाकार",
+   "Self-employed / Small Business": "स्वयंरोजगार / लहान व्यवसाय",
+   "Construction Worker": "बांधकाम कामगार",
+   "Domestic / Unorganised Worker": "घरकामगार / असंघटित कामगार",
+   "Salaried (Private)": "खासगी नोकरी (पगारदार)",
+   "Government Employee": "सरकारी कर्मचारी",
+   "Unemployed / Job Seeker": "बेरोजगार / नोकरीच्या शोधात",
+   "Homemaker": "गृहिणी",
+   "Retired": "निवृत्त",
+   "Other": "इतर"
+  },
+  "marital_status": {
+   "Unmarried": "अविवाहित",
+   "Married": "विवाहित",
+   "Widowed": "विधवा / विधुर",
+   "Divorced / Separated": "घटस्फोटित / विभक्त"
+  },
+  "study_level": {
+   "Not studying": "नाही, शिक्षण सुरू नाही",
+   "Class 1-8": "इयत्ता 1-8",
+   "Class 9-10": "इयत्ता 9-10",
+   "Class 11-12": "इयत्ता 11-12",
+   "Diploma / ITI": "डिप्लोमा / ITI",
+   "Undergraduate": "पदवी (UG)",
+   "Postgraduate": "पदव्युत्तर (PG)",
+   "PhD": "पीएचडी (PhD)"
+  }
+ },
+ "levels": {
+  "Central": "केंद्र सरकार"
+ },
+ "fields": {
+  "age": "वय",
+  "gender": "लिंग",
+  "state": "राज्य",
+  "area": "क्षेत्र (गाव/शहर)",
+  "category": "प्रवर्ग",
+  "occupation": "व्यवसाय",
+  "income": "कुटुंबाचे वार्षिक उत्पन्न",
+  "marital_status": "वैवाहिक स्थिती",
+  "study_level": "सध्या कोणत्या इयत्तेत/अभ्यासक्रमात शिकत आहात",
+  "disability_percent": "दिव्यांगत्वाची टक्केवारी",
+  "land_acres": "शेतजमीन (एकर)",
+  "bpl_card": "BPL / अंत्योदय / प्राधान्य शिधापत्रिका",
+  "owns_farmland": "शेतजमीन आहे",
+  "has_pucca_house": "कुटुंबाचे पक्के घर आहे",
+  "owns_house": "राहते घर स्वतःच्या नावावर आहे",
+  "is_minority": "अधिसूचित अल्पसंख्याक समाजाचे",
+  "income_tax_payer": "आयकर भरतात",
+  "govt_employee_in_family": "कुटुंबात नियमित सरकारी कर्मचारी आहे",
+  "is_pregnant_or_lactating": "गर्भवती किंवा स्तनपान करणाऱ्या",
+  "epf_esic_member": "EPF / ESIC / NPS सदस्य",
+  "wants_business": "नवीन व्यवसाय सुरू करण्याची किंवा वाढवण्याची योजना",
+  "preparing_for_exams": "स्पर्धा परीक्षांची तयारी (UPSC, JEE, NEET, SSC…)",
+  "has_lpg_connection": "घरात LPG गॅस जोडणी आहे",
+  "years_in_state": "राज्यात राहण्याची वर्षे",
+  "children_in_family": "कुटुंबातील मुलांची संख्या",
+  "marriage_planned": "येत्या काही महिन्यांत लग्न ठरले आहे",
+  "final_year_student": "अभ्यासक्रमाच्या शेवटच्या वर्षात",
+  "technical_course": "AICTE मान्य तांत्रिक अभ्यासक्रमात (अभियांत्रिकी, औषधनिर्माणशास्त्र इ.)",
+  "class12_top20_percentile": "इयत्ता 12 बोर्डात वरच्या 20 पर्सेंटाइलमध्ये",
+  "nmms_cleared": "NMMS शिष्यवृत्ती परीक्षा उत्तीर्ण",
+  "quality_institution": "अधिसूचित अग्रगण्य संस्थेत प्रवेश (NIRF क्रमवारी / योजनेची यादी)",
+  "admitted_abroad": "परदेशी विद्यापीठाकडून प्रवेशाची ऑफर",
+  "on_pmjay_list": "कुटुंबाचे नाव आयुष्मान भारत (PM-JAY) यादीत आहे",
+  "on_awaas_list": "कुटुंबाचे नाव PMAY-ग्रामीण (आवास) यादीत आहे"
+ },
+ "questions": {
+  "marital_status": {
+   "text": "तुमची वैवाहिक स्थिती काय आहे?"
+  },
+  "study_level": {
+   "text": "तुम्ही सध्या शिकत आहात का? असल्यास कोणत्या इयत्तेत किंवा अभ्यासक्रमात?"
+  },
+  "disability_percent": {
+   "text": "तुम्हाला काही दिव्यांगत्व आहे का? असल्यास, दिव्यांगत्व प्रमाणपत्रावर लिहिलेली टक्केवारी टाका.",
+   "no_label": "कोणतेही दिव्यांगत्व नाही"
+  },
+  "is_pregnant_or_lactating": {
+   "text": "तुम्ही सध्या गर्भवती आहात किंवा बाळाला स्तनपान करत आहात का?"
+  },
+  "is_minority": {
+   "text": "तुम्ही अल्पसंख्याक समाजातील (मुस्लिम, ख्रिश्चन, शीख, बौद्ध, जैन किंवा पारशी) आहात का?"
+  },
+  "years_in_state": {
+   "text": "तुम्ही या राज्यात किती वर्षांपासून राहत आहात?"
+  },
+  "children_in_family": {
+   "text": "कुटुंबात किती मुले आहेत?"
+  },
+  "bpl_card": {
+   "text": "तुमच्या कुटुंबाकडे BPL, अंत्योदय किंवा प्राधान्य कुटुंब शिधापत्रिका आहे का?"
+  },
+  "income_tax_payer": {
+   "text": "तुमच्या कुटुंबातील कोणी आयकर भरते का?"
+  },
+  "govt_employee_in_family": {
+   "text": "तुमच्या कुटुंबातील कोणी नियमित सरकारी कर्मचारी किंवा सरकारी निवृत्तीवेतनधारक आहे का?"
+  },
+  "epf_esic_member": {
+   "text": "तुम्ही नोकरीमार्फत EPF, ESIC किंवा NPS चे सदस्य आहात का?"
+  },
+  "wants_business": {
+   "text": "तुम्ही नवीन व्यवसाय सुरू करण्याचा किंवा सध्याचा व्यवसाय वाढवण्याचा विचार करत आहात का?"
+  },
+  "preparing_for_exams": {
+   "text": "तुम्ही UPSC, राज्य PSC, SSC, JEE किंवा NEET सारख्या स्पर्धा परीक्षांची तयारी करत आहात का?"
+  },
+  "marriage_planned": {
+   "text": "येत्या काही महिन्यांत लग्न ठरले आहे का?"
+  },
+  "has_pucca_house": {
+   "text": "तुमच्या कुटुंबाचे भारतात कुठेही पक्के (वीट आणि सिमेंटचे) घर आहे का?"
+  },
+  "owns_house": {
+   "text": "तुम्ही राहता ते घर तुमच्या स्वतःच्या नावावर आहे का?"
+  },
+  "owns_farmland": {
+   "text": "तुमच्या नावावर शेतजमीन आहे का?"
+  },
+  "land_acres": {
+   "text": "तुमच्याकडे किती एकर शेतजमीन आहे?",
+   "help": "1 हेक्टर = 2.47 एकर."
+  },
+  "has_lpg_connection": {
+   "text": "तुमच्या घरात आधीच LPG गॅस जोडणी आहे का?"
+  },
+  "final_year_student": {
+   "text": "तुम्ही तुमच्या अभ्यासक्रमाच्या शेवटच्या वर्षात आहात का?"
+  },
+  "technical_course": {
+   "text": "तुमचा अभ्यासक्रम AICTE मान्य तांत्रिक अभ्यासक्रम (अभियांत्रिकी, औषधनिर्माणशास्त्र, वास्तुशास्त्र इ.) आहे का?"
+  },
+  "class12_top20_percentile": {
+   "text": "इयत्ता 12 मधील तुमचे गुण तुमच्या बोर्डातील वरच्या 20% विद्यार्थ्यांमध्ये होते का?",
+   "help": "तुमचे बोर्ड दरवर्षी यासाठी कट-ऑफ गुण जाहीर करते."
+  },
+  "nmms_cleared": {
+   "text": "तुम्ही इयत्ता 8 मध्ये NMMS (राष्ट्रीय साधन-सह-गुणवत्ता) शिष्यवृत्ती परीक्षा उत्तीर्ण केली होती का?"
+  },
+  "quality_institution": {
+   "text": "तुमचे महाविद्यालय सरकारच्या अग्रगण्य संस्थांच्या यादीत आहे का (उदा. IIT, IIM, NIT, AIIMS किंवा NIRF क्रमवारीतील)?"
+  },
+  "admitted_abroad": {
+   "text": "तुमच्याकडे परदेशी विद्यापीठाकडून प्रवेशाची ऑफर आहे का?"
+  },
+  "on_pmjay_list": {
+   "text": "तुमच्या कुटुंबाचे नाव आयुष्मान भारत (PM-JAY) यादीत आहे का?",
+   "help": "beneficiary.nha.gov.in वर तुमचा आधार किंवा शिधापत्रिका क्रमांक वापरून तपासा."
+  },
+  "on_awaas_list": {
+   "text": "तुमच्या कुटुंबाचे नाव प्रधानमंत्री आवास योजना – ग्रामीण यादीत आहे का?",
+   "help": "तुमच्या ग्रामपंचायतीकडे विचारा किंवा pmayg.nic.in वर शोधा."
+  }
+ },
+ "num_names": {
+  "min_age": "वय",
+  "max_age": "वय",
+  "max_income": "कुटुंबाचे उत्पन्न",
+  "min_disability_percent": "दिव्यांगत्व",
+  "max_land_acres": "शेतजमीन",
+  "min_years_in_state": "राज्यात राहण्याची वर्षे",
+  "max_children_in_family": "कुटुंबातील मुले"
+ },
+ "reasons": {
+  "min_pass": "{name}: {value} (किमान {limit} आवश्यक)",
+  "min_fail": "{name} {value} आहे, जे किमान मर्यादा {limit} पेक्षा कमी आहे",
+  "min_unknown": "{name}: किमान {limit} आवश्यक (अजून उत्तर दिलेले नाही)",
+  "max_pass": "{name}: {value} (कमाल {limit})",
+  "max_fail": "{name} {value} आहे, जे मर्यादा {limit} पेक्षा जास्त आहे",
+  "max_unknown": "{name}: कमाल {limit} (अजून उत्तर दिलेले नाही)",
+  "list_pass": "{label}: {value}",
+  "list_fail": "{label}: {value} — ही योजना फक्त {allowed} साठी आहे",
+  "list_unknown": "{label}: फक्त {allowed} साठी (अजून उत्तर दिलेले नाही)",
+  "exclude_pass": "{excluded} नाही",
+  "exclude_fail": "{value} साठी लागू नाही",
+  "exclude_unknown": "{excluded} साठी लागू नाही (अजून उत्तर दिलेले नाही)",
+  "req_pass": "{label}: {answer}",
+  "req_fail": "{label}: {answer} — यासाठी '{required}' आवश्यक आहे",
+  "req_unknown": "{label}? '{required}' आवश्यक (अजून उत्तर दिलेले नाही)",
+  "any_unknown": "यापैकी एकावर अवलंबून: {options}",
+  "any_fail": "कोणत्याही पर्यायाची अट पूर्ण होत नाही: {options}"
+ },
+ "words": {
+  "yes": "होय",
+  "no": "नाही",
+  "or": "किंवा",
+  "acres": "एकर",
+  "years": "वर्षे"
+ },
+ "guide": {
+  "why": "तुम्ही पात्र का आहात",
+  "get": "तुम्हाला काय मिळेल",
+  "check": "अर्ज करण्यापूर्वी तपासा",
+  "docs": "आवश्यक कागदपत्रे",
+  "how": "अर्ज कसा करावा"
+ }
+}

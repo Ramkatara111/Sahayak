@@ -1,0 +1,260 @@
+{
+ "_comment": "English source. Other locale files must have exactly the same keys. Option KEYS are the values the rule engine uses — never translate keys, only the right-hand side.",
+ "language": {
+  "code": "en",
+  "name": "English",
+  "native": "English"
+ },
+ "options": {
+  "gender": {
+   "Male": "Male",
+   "Female": "Female",
+   "Other": "Transgender / other"
+  },
+  "state": {
+   "Andhra Pradesh": "Andhra Pradesh",
+   "Arunachal Pradesh": "Arunachal Pradesh",
+   "Assam": "Assam",
+   "Bihar": "Bihar",
+   "Chhattisgarh": "Chhattisgarh",
+   "Delhi": "Delhi",
+   "Goa": "Goa",
+   "Gujarat": "Gujarat",
+   "Haryana": "Haryana",
+   "Himachal Pradesh": "Himachal Pradesh",
+   "Jharkhand": "Jharkhand",
+   "Karnataka": "Karnataka",
+   "Kerala": "Kerala",
+   "Madhya Pradesh": "Madhya Pradesh",
+   "Maharashtra": "Maharashtra",
+   "Manipur": "Manipur",
+   "Meghalaya": "Meghalaya",
+   "Mizoram": "Mizoram",
+   "Nagaland": "Nagaland",
+   "Odisha": "Odisha",
+   "Punjab": "Punjab",
+   "Rajasthan": "Rajasthan",
+   "Sikkim": "Sikkim",
+   "Tamil Nadu": "Tamil Nadu",
+   "Telangana": "Telangana",
+   "Tripura": "Tripura",
+   "Uttar Pradesh": "Uttar Pradesh",
+   "Uttarakhand": "Uttarakhand",
+   "West Bengal": "West Bengal",
+   "Other UT / State": "Other UT / State"
+  },
+  "area": {
+   "Rural": "Village",
+   "Urban": "Town / city"
+  },
+  "category": {
+   "General": "General",
+   "OBC": "OBC",
+   "SC": "SC",
+   "ST": "ST",
+   "EWS": "EWS"
+  },
+  "occupation": {
+   "Farmer": "Farmer",
+   "Agricultural Labourer": "Agricultural Labourer",
+   "Fisher": "Fisher",
+   "Student": "Student",
+   "Street Vendor": "Street Vendor",
+   "Artisan / Craftsperson": "Artisan / Craftsperson",
+   "Self-employed / Small Business": "Self-employed / Small Business",
+   "Construction Worker": "Construction Worker",
+   "Domestic / Unorganised Worker": "Domestic / Unorganised Worker",
+   "Salaried (Private)": "Salaried (Private)",
+   "Government Employee": "Government Employee",
+   "Unemployed / Job Seeker": "Unemployed / Job Seeker",
+   "Homemaker": "Homemaker",
+   "Retired": "Retired",
+   "Other": "Other"
+  },
+  "marital_status": {
+   "Unmarried": "Unmarried",
+   "Married": "Married",
+   "Widowed": "Widowed",
+   "Divorced / Separated": "Divorced / Separated"
+  },
+  "study_level": {
+   "Not studying": "No, not studying",
+   "Class 1-8": "Class 1-8",
+   "Class 9-10": "Class 9-10",
+   "Class 11-12": "Class 11-12",
+   "Diploma / ITI": "Diploma / ITI",
+   "Undergraduate": "Undergraduate",
+   "Postgraduate": "Postgraduate",
+   "PhD": "PhD"
+  }
+ },
+ "levels": {
+  "Central": "Central govt"
+ },
+ "fields": {
+  "age": "Age",
+  "gender": "Gender",
+  "state": "State",
+  "area": "Area (rural/urban)",
+  "category": "Category",
+  "occupation": "Occupation",
+  "income": "Annual family income",
+  "marital_status": "Marital status",
+  "study_level": "Currently studying in",
+  "disability_percent": "Disability percentage",
+  "land_acres": "Farmland owned (acres)",
+  "bpl_card": "BPL / Antyodaya / priority ration card",
+  "owns_farmland": "Owns farmland",
+  "has_pucca_house": "Family owns a pucca house",
+  "owns_house": "Owns the house they live in (in their own name)",
+  "is_minority": "Belongs to a notified minority community",
+  "income_tax_payer": "Pays income tax",
+  "govt_employee_in_family": "Regular government employee in family",
+  "is_pregnant_or_lactating": "Pregnant or breastfeeding",
+  "epf_esic_member": "Member of EPF / ESIC / NPS",
+  "wants_business": "Planning to start or expand a business",
+  "preparing_for_exams": "Preparing for competitive exams (UPSC, JEE, NEET, SSC…)",
+  "has_lpg_connection": "Household has an LPG gas connection",
+  "years_in_state": "Years lived in the state",
+  "children_in_family": "Number of children in the family",
+  "marriage_planned": "Marriage planned in the coming months",
+  "final_year_student": "In the final year of the course",
+  "technical_course": "In an AICTE-approved technical course (engineering, pharmacy, etc.)",
+  "class12_top20_percentile": "In the top 20 percentile of the Class 12 board",
+  "nmms_cleared": "Cleared the NMMS scholarship exam",
+  "quality_institution": "Admitted to a notified top institution (NIRF-ranked / scheme list)",
+  "admitted_abroad": "Has an admission offer from a university abroad",
+  "on_pmjay_list": "Family's name is on the Ayushman Bharat (PM-JAY) list",
+  "on_awaas_list": "Family's name is on the PMAY-Gramin (Awaas) list"
+ },
+ "questions": {
+  "marital_status": {
+   "text": "What is your marital status?"
+  },
+  "study_level": {
+   "text": "Are you currently studying? If yes, in which class or course?"
+  },
+  "disability_percent": {
+   "text": "Do you have a disability? If yes, enter the percentage written on your disability certificate.",
+   "no_label": "No disability"
+  },
+  "is_pregnant_or_lactating": {
+   "text": "Are you pregnant or breastfeeding a baby right now?"
+  },
+  "is_minority": {
+   "text": "Do you belong to a minority community (Muslim, Christian, Sikh, Buddhist, Jain or Parsi)?"
+  },
+  "years_in_state": {
+   "text": "For how many years have you lived in this state?"
+  },
+  "children_in_family": {
+   "text": "How many children are there in the family?"
+  },
+  "bpl_card": {
+   "text": "Does your family have a BPL, Antyodaya or priority-household ration card?"
+  },
+  "income_tax_payer": {
+   "text": "Does anyone in your family pay income tax?"
+  },
+  "govt_employee_in_family": {
+   "text": "Is anyone in your family a regular government employee or government pensioner?"
+  },
+  "epf_esic_member": {
+   "text": "Are you a member of EPF, ESIC or NPS through your job?"
+  },
+  "wants_business": {
+   "text": "Are you planning to start a new business or expand an existing one?"
+  },
+  "preparing_for_exams": {
+   "text": "Are you preparing for competitive exams like UPSC, state PSC, SSC, JEE or NEET?"
+  },
+  "marriage_planned": {
+   "text": "Is a marriage planned in the coming months?"
+  },
+  "has_pucca_house": {
+   "text": "Does your family own a pucca (brick and concrete) house anywhere in India?"
+  },
+  "owns_house": {
+   "text": "Is the house you live in owned in your own name?"
+  },
+  "owns_farmland": {
+   "text": "Do you own farmland in your name?"
+  },
+  "land_acres": {
+   "text": "How many acres of farmland do you own?",
+   "help": "1 hectare = 2.47 acres."
+  },
+  "has_lpg_connection": {
+   "text": "Does your household already have an LPG gas connection?"
+  },
+  "final_year_student": {
+   "text": "Are you in the final year of your course?"
+  },
+  "technical_course": {
+   "text": "Is your course an AICTE-approved technical course (engineering, pharmacy, architecture, etc.)?"
+  },
+  "class12_top20_percentile": {
+   "text": "Were your Class 12 marks in the top 20% of students in your board?",
+   "help": "Your board publishes the cut-off marks for this every year."
+  },
+  "nmms_cleared": {
+   "text": "Did you clear the NMMS (National Means-cum-Merit) scholarship exam in Class 8?"
+  },
+  "quality_institution": {
+   "text": "Is your college on the government's list of top institutions (e.g. IIT, IIM, NIT, AIIMS, or NIRF-ranked)?"
+  },
+  "admitted_abroad": {
+   "text": "Do you have an admission offer from a university abroad?"
+  },
+  "on_pmjay_list": {
+   "text": "Is your family's name on the Ayushman Bharat (PM-JAY) list?",
+   "help": "Check at beneficiary.nha.gov.in with your Aadhaar or ration card number."
+  },
+  "on_awaas_list": {
+   "text": "Is your family's name on the PM Awas Yojana – Gramin list?",
+   "help": "Ask your gram panchayat or search on pmayg.nic.in."
+  }
+ },
+ "num_names": {
+  "min_age": "Age",
+  "max_age": "Age",
+  "max_income": "Family income",
+  "min_disability_percent": "Disability",
+  "max_land_acres": "Farmland",
+  "min_years_in_state": "Years lived in the state",
+  "max_children_in_family": "Children in the family"
+ },
+ "reasons": {
+  "min_pass": "{name} {value} — must be at least {limit}",
+  "min_fail": "{name} {value} is below the minimum of {limit}",
+  "min_unknown": "{name} must be at least {limit} (not answered yet)",
+  "max_pass": "{name} {value} — must be at most {limit}",
+  "max_fail": "{name} {value} is above the limit of {limit}",
+  "max_unknown": "{name} must be at most {limit} (not answered yet)",
+  "list_pass": "{label}: {value}",
+  "list_fail": "{label} is {value}, but this is only for {allowed}",
+  "list_unknown": "{label}: only for {allowed} (not answered yet)",
+  "exclude_pass": "Not a {excluded}",
+  "exclude_fail": "Not open to {value}",
+  "exclude_unknown": "Not open to {excluded} (not answered yet)",
+  "req_pass": "{label}: {answer}",
+  "req_fail": "{label}: {answer} — this needs '{required}'",
+  "req_unknown": "{label}? Needs '{required}' (not answered yet)",
+  "any_unknown": "Depends on one of: {options}",
+  "any_fail": "Meets none of the options: {options}"
+ },
+ "words": {
+  "yes": "Yes",
+  "no": "No",
+  "or": "or",
+  "acres": "acres",
+  "years": "years"
+ },
+ "guide": {
+  "why": "Why you qualify",
+  "get": "What you get",
+  "check": "Check before applying",
+  "docs": "Documents needed",
+  "how": "How to apply"
+ }
+}

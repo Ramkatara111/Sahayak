@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: sahayak
+    runtime: docker
+    plan: free
+    branch: v2
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: ""
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
