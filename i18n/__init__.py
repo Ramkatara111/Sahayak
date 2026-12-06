@@ -257,7 +257,7 @@ def localize_scheme(code, s) -> dict:
     data = content(code)
     entry = data.get("schemes", {}).get(s["id"], {})
     for f in CONTENT_FIELDS:
-        t = _lookup(entry, f, s.get(f, ""))
+        t = _usable(code, f, s.get(f, ""), _lookup(entry, f, s.get(f, "")))
         if t is not None:
             out[f] = t
         elif s.get(f):
@@ -265,7 +265,7 @@ def localize_scheme(code, s) -> dict:
     docs = data.get("documents", {})
     loc_docs = []
     for d in s.get("documents", []):
-        t = _lookup(docs.get(d), "text", d)
+        t = _usable(code, "document", d, _lookup(docs.get(d), "text", d))
         loc_docs.append(t if t is not None else d)
         if t is None:
             out["missing"].append(f"document:{d}")
@@ -274,11 +274,20 @@ def localize_scheme(code, s) -> dict:
     return out
 
 
+@lru_cache(maxsize=20000)
+def _usable(code, field, english, translated):
+    """A stored translation is shown only if it passes every check; otherwise English is shown and
+    the field counts as not translated. Protects users even if a bad file gets deployed."""
+    if translated is None or translation_problems(field, english, translated, code):
+        return None
+    return translated
+
+
 def document_label(code, english):
     code = normalize(code)
     if code == "en":
         return english
-    t = _lookup(content(code).get("documents", {}).get(english), "text", english)
+    t = _usable(code, "document", english, _lookup(content(code).get("documents", {}).get(english), "text", english))
     return t if t is not None else english
 
 
@@ -293,9 +302,32 @@ def _nums(text):
     return {n.replace(",", "").rstrip(".") for n in _NUM.findall(text or "")}
 
 
-def translation_problems(field, english, translated) -> list:
-    """Numbers, URLs and abbreviations in the English text must survive translation unchanged."""
-    problems = []
+_SCRIPT = {"hi": "\u0900-\u097F", "mr": "\u0900-\u097F", "bn": "\u0980-\u09FF", "pa": "\u0A00-\u0A7F",
+           "gu": "\u0A80-\u0AFF", "ta": "\u0B80-\u0BFF", "te": "\u0C00-\u0C7F", "kn": "\u0C80-\u0CFF",
+           "ml": "\u0D00-\u0D7F"}
+_DANDA = "\u0964\u0965"          # "।" "॥": shared full stops, used in Bengali and Punjabi too
+
+
+def _script_problems(code, english, translated) -> list:
+    """The text must be in the language's own script (no letters from another Indian script), and
+    real English words must not be left untranslated. Pure abbreviations (PM-KISAN, AICTE) may stay."""
+    own = _SCRIPT.get(code)
+    if not own or not translated:
+        return []
+    others = "".join(sorted({r for c, r in _SCRIPT.items() if r != own}))
+    stray = {ch for ch in re.findall(f"[{others}]", translated) if ch not in _DANDA}
+    out = []
+    if stray:
+        out.append(f"letters from another script: {''.join(sorted(stray))[:12]}")
+    if re.search(r"[a-z]{3,}", english or "") and not re.search(f"[{own}]", translated):
+        out.append("not translated (no text in the language's own script)")
+    return out
+
+
+def translation_problems(field, english, translated, code=None) -> list:
+    """Numbers, URLs and abbreviations in the English text must survive translation unchanged;
+    with `code`, the text must also really be in that language's script."""
+    problems = _script_problems(code, english, translated) if code else []
     missing = _nums(english) - _nums(translated)
     if missing:
         problems.append(f"numbers changed or missing: {sorted(missing)}")
@@ -328,7 +360,7 @@ def audit_translations(schemes, code) -> dict:
                 else:
                     missing += 1
                 continue
-            for p in translation_problems(f, en, entry[f]):
+            for p in translation_problems(f, en, entry[f], code):
                 errors.append(f"{code}/{s['id']}.{f}: {p}")
     docs = data.get("documents", {})
     for d in sorted({d for s in schemes for d in s.get("documents", [])}):
@@ -336,7 +368,7 @@ def audit_translations(schemes, code) -> dict:
         if t is None:
             missing += 1
         else:
-            for p in translation_problems("document", d, t):
+            for p in translation_problems("document", d, t, code):
                 errors.append(f"{code}/document '{d}': {p}")
     return {"errors": errors, "stale": stale, "missing": missing, "present": bool(data)}
 

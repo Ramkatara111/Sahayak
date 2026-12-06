@@ -16,7 +16,7 @@
    "description": "ਜ਼ਮੀਨ ਵਾਲੇ ਕਿਸਾਨ ਪਰਿਵਾਰਾਂ ਲਈ ਸਿੱਧੀ ਪੈਸੇ ਦੀ ਮਦਦ।",
    "benefits": "ਸਾਲ ਦੇ ₹6,000 ਤਿੰਨ ਬਰਾਬਰ ਕਿਸ਼ਤਾਂ ਵਿੱਚ ਸਿੱਧੇ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ।",
    "notes": "ਕੱਢੇ ਗਏ ਲੋਕਾਂ ਦੇ ਨਿਯਮ ਸੌਖੇ ਕੀਤੇ ਗਏ ਹਨ: ਇਸ ਵਿੱਚ ਵੱਡੇ ਅਹੁਦਿਆਂ ਵਾਲੇ, ਡਾਕਟਰ-CA ਵਰਗੇ ਪੇਸ਼ੇਵਰ ਅਤੇ ₹10,000 ਪ੍ਰਤੀ ਮਹੀਨਾ ਤੋਂ ਵੱਧ ਪੈਨਸ਼ਨ ਲੈਣ ਵਾਲੇ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।",
-   "department": "Ministry of Agriculture & Farmers Welfare"
+   "department": "ਖੇਤੀਬਾੜੀ ਅਤੇ ਕਿਸਾਨ ਭਲਾਈ ਮੰਤਰਾਲਾ"
   },
   "pm-kmy": {
    "src": {
@@ -30,7 +30,7 @@
    "description": "ਛੋਟੇ ਅਤੇ ਸੀਮਾਂਤ ਕਿਸਾਨਾਂ ਲਈ ਮਰਜ਼ੀ ਨਾਲ ਪੈਸੇ ਦੇਣ ਵਾਲੀ ਪੈਨਸ਼ਨ ਯੋਜਨਾ।",
    "benefits": "ਉਮਰ 60 ਸਾਲ ਹੋਣ ਤੋਂ ਬਾਅਦ ₹3,000 ਪ੍ਰਤੀ ਮਹੀਨਾ ਪੱਕੀ ਪੈਨਸ਼ਨ; ਸਰਕਾਰ ਕਿਸਾਨ ਵੱਲੋਂ ਪਾਏ ਜਾਂਤੇ ਪੈਸੇ ਜਿੰਨਾ ਹੀ ਹੋਰ ਹਿੱਸਾ ਪਾਉਂਦੀ ਹੈ।",
    "notes": "ਜ਼ਮੀਨ ਦੀ ਹੱਦ 2 ਹੈਕਟੇਅਰ (~4.94 ਏਕੜ) ਹੈ। ਮਹੀਨਾਵਾਰ ਹਿੱਸਾ ਸ਼ੁਰੂਆਤੀ ਉਮਰ 'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ (₹55–200)।",
-   "department": "Ministry of Agriculture & Farmers Welfare"
+   "department": "ਖੇਤੀਬਾੜੀ ਅਤੇ ਕਿਸਾਨ ਭਲਾਈ ਮੰਤਰਾਲਾ"
   },
   "pmfby": {
    "src": {
@@ -44,7 +44,7 @@
    "description": "ਕੁਦਰਤੀ ਆਫ਼ਤਾਂ, ਕੀੜਿਆਂ ਅਤੇ ਬਿਮਾਰੀਆਂ ਕਰਕੇ ਫ਼ਸਲ ਖ਼ਰਾਬ ਹੋਣ 'ਤੇ ਬੀਮਾ।",
    "benefits": "ਘੱਟ ਕਿਸਾਨ ਫ਼ੀਸ (ਖ਼ਰੀਫ਼ ਲਈ 2%, ਰਬੀ ਲਈ 1.5%, ਵਪਾਰਕ/ਬਾਗਬਾਨੀ ਲਈ 5%) 'ਤੇ ਲਿਸਟਡ ਫ਼ਸਲਾਂ ਦਾ ਬੀਮਾ ਕਵਰ।",
    "notes": "ਠੇਕੇ 'ਤੇ ਜ਼ਮੀਨ ਲੈ ਕੇ ਖੇਤੀ ਕਰਨ ਵਾਲੇ ਅਤੇ ਹਿੱਸੇਦਾਰ ਕਿਸਾਨ ਵੀ ਨਾਮ ਲਿਖਵਾ ਸਕਦੇ ਹਨ; ਫ਼ਸਲ ਅਤੇ ਇਲਾਕਾ ਤੁਹਾਡੇ ਰਾਜ ਵਿੱਚ ਲਿਸਟਡ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
-   "department": "Ministry of Agriculture & Farmers Welfare"
+   "department": "ਖੇਤੀਬਾੜੀ ਅਤੇ ਕਿਸਾਨ ਭਲਾਈ ਮੰਤਰਾਲਾ"
   },
   "kcc": {
    "src": {
@@ -58,7 +58,7 @@
    "description": "ਕਿਸਾਨਾਂ, ਮਛੇਰਿਆਂ ਅਤੇ ਪਸ਼ੂ ਪਾਲਕਾਂ ਲਈ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦਾ ਕਰਜ਼ਾ ਕਾਰਡ।",
    "benefits": "ਘੱਟ ਵਿਆਜ 'ਤੇ ਬਿਨਾਂ ਗਰੰਟੀ ਤੋਂ ਫ਼ਸਲੀ ਕਰਜ਼ੇ, ਅਤੇ ਸਮੇਂ ਸਿਰ ਪੈਸਾ ਮੋੜਨ 'ਤੇ ਵਾਧੂ ਵਿਆਜ ਛੋਟ।",
    "notes": "60 ਸਾਲ ਤੋਂ ਵੱਧ ਉਮਰ ਵਾਲਿਆਂ ਨੂੰ ਨਾਲ ਕਰਜ਼ਦਾਰ (co-borrower) ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਕਰਜ਼ੇ ਦੀ ਹੱਦ ਅਤੇ ਵਿਆਜ ਵਿੱਚ ਛੋਟ ਸਮੇਂ-ਸਮੇਂ 'ਤੇ ਬਦਲੀ ਜਾਂਦੀ ਹੈ।",
-   "department": "Department of Financial Services / RBI"
+   "department": "ਵਿੱਤੀ ਸੇਵਾਵਾਂ ਵਿਭਾਗ / RBI"
   },
   "pm-kusum-b": {
    "src": {
@@ -72,7 +72,7 @@
    "description": "ਆਪਣੇ ਆਪ ਕੰਮ ਕਰਨ ਵਾਲੇ ਸੋਲਰ ਖੇਤੀਬਾੜੀ ਪੰਪਾਂ ਲਈ ਸਬਸਿਡੀ।",
    "benefits": "ਸੋਲਰ ਪੰਪਾਂ 'ਤੇ ਕੇਂਦਰ ਸਰਕਾਰ ਦੀ 30% ਸਬਸਿਡੀ (ਕੁਝ ਪਹਾੜੀ / NE ਰਾਜਾਂ ਵਿੱਚ 50%) ਅਤੇ ਨਾਲ ਰਾਜ ਸਰਕਾਰ ਦੀ ਸਬਸਿਡੀ।",
    "notes": "ਰਾਜ ਦੀਆਂ ਮੁੱਖ ਏਜੰਸੀਆਂ ਰਾਹੀਂ ਲਾਗੂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ; ਰਾਜ ਦਾ ਹਿੱਸਾ ਵੱਖ-ਵੱਖ ਹੋ ਸਕਦਾ ਹੈ।",
-   "department": "Ministry of New & Renewable Energy"
+   "department": "ਨוויਂ ਅਤੇ ਨਵਿਆਉਣਯੋਗ ਊਰਜਾ ਮੰਤਰਾਲਾ"
   },
   "soil-health-card": {
    "src": {
@@ -84,7 +84,7 @@
    "name": "ਸੋਇਲ ਹੈਲਥ ਕਾਰਡ ਯੋਜਨਾ",
    "description": "ਫ਼ਸਲ ਦੇ ਹਿਸਾਬ ਨਾਲ ਖਾਦ ਦੀ ਸਲਾਹ ਦੇ ਨਾਲ ਮੁਫ਼ਤ ਮਿੱਟੀ ਦੀ ਜਾਂਚ।",
    "benefits": "ਤੁਹਾਡੀ ਜ਼ਮੀਨ ਲਈ ਮਿੱਟੀ ਦੀ ਜਾਂਚ ਦੀ ਮੁਫ਼ਤ ਰਿਪੋਰਟ ਅਤੇ ਖਾਦ ਦੀ ਸਲਾਹ।",
-   "department": "Ministry of Agriculture & Farmers Welfare"
+   "department": "ਖੇਤੀਬਾੜੀ ਅਤੇ ਕਿਸਾਨ ਭਲਾਈ ਮੰਤਰਾਲਾ"
   },
   "pmmsy": {
    "src": {
@@ -98,21 +98,19 @@
    "description": "ਮਛੇਰਿਆਂ ਅਤੇ ਮੱਛੀ ਪਾਲਕਾਂ ਨੂੰ ਮੱਛੀ ਪਾਲਣ ਦਾ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਜਾਂ ਵਧਾਉਣ ਲਈ ਮਦਦ।",
    "benefits": "ਪਾਸ ਕੀਤੇ ਗਏ ਮੱਛੀ ਪਾਲਣ ਪ੍ਰੋਜੈਕਟਾਂ 'ਤੇ 40% ਪ੍ਰੋਜੈਕਟ ਸਬਸਿਡੀ (SC/ST/ਔਰਤਾਂ ਲਈ 60%)।",
    "notes": "ਮਛੇਰਿਆਂ ਨੂੰ ਸਿੱਧੀ ਮਦਦ (ਬੀਮਾ, ਗੁਜ਼ਾਰੇ ਲਈ ਮਦਦ) ਮਿਲਦੀ ਹੈ; ਦੂਸਰੇ ਮੱਛੀ ਪਾਲਣ ਪ੍ਰੋਜੈਕਟ ਨਾਲ ਯੋਗ ਹੁੰਦੇ ਹਨ।",
-   "department": "Department of Fisheries"
+   "department": "ਮัจھی ਪਾਲਣ ਵਿਭਾਗ"
   },
   "nlm-entrepreneurship": {
    "src": {
     "name": "31f3025d45",
     "description": "b6a5bd5a54",
     "benefits": "9322cafdea",
-    "notes": "bace5ff62d",
-    "department": "684bd1f478"
+    "notes": "bace5ff62d"
    },
    "name": "ਨੈਸ਼ਨਲ ਲਾਈਵਸਟਾਕ ਮਿਸ਼ਨ – ਉੱਦਮਤਾ",
    "description": "ਪੋਲਟਰੀ, ਭੇਡ/ਬੱਕਰੀ, ਸੂਰ ਅਤੇ ਚਾਰੇ ਦੇ ਕੰਮਾਂ ਲਈ ਪੂੰਜੀ ਸਬਸਿਡੀ।",
    "benefits": "ਪਾਸ ਕੀਤੇ ਗਏ ਪਸ਼ੂ ਪਾਲਣ ਪ੍ਰੋਜੈਕਟਾਂ 'ਤੇ 50% ਪੂੰਜੀ ਸਬਸਿਡੀ (ਤੈਅ ਸੀਮਾਵਾਂ ਦੇ ਅਧੀਨ)।",
-   "notes": "ਕੋਈ ਵੀ ਵਿਅਕਤੀ, SHG, FPO ਅਤੇ ਸਹਿਕਾਰੀ ਸੁਸਾਇਟੀਆਂ ਅਪਲਾਈ ਕਰ ਸਕਦੀਆਂ ਹਨ।",
-   "department": "Department of Animal Husbandry & Dairying"
+   "notes": "ਕੋਈ ਵੀ ਵਿਅਕਤੀ, SHG, FPO ਅਤੇ ਸਹਿਕਾਰੀ ਸੁਸਾਇਟੀਆਂ ਅਪਲਾਈ ਕਰ ਸਕਦੀਆਂ ਹਨ।"
   },
   "ab-pmjay": {
    "src": {
@@ -126,7 +124,7 @@
    "description": "ਗ਼ਰੀਬ ਅਤੇ ਲੋੜਵੰਦ ਪਰਿਵਾਰਾਂ ਲਈ ਹਸਪਤਾਲ ਵਿੱਚ ਮੁਫ਼ਤ ਇਲਾਜ।",
    "benefits": "ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਪਰਿਵਾਰ ਪ੍ਰਤੀ ਸਾਲ ₹5 lakh ਤੱਕ ਦਾ ਸਿਹਤ ਬੀਮਾ।",
    "notes": "ਯੋਗਤਾ SECC 2011 ਅਤੇ ਰਾਜ ਦੀਆਂ ਸੂਚੀਆਂ ਤੋਂ ਤੈਅ ਹੁੰਦੀ ਹੈ। ਆਪਣਾ ਆਧਾਰ ਜਾਂ ਰਾਸ਼ਨ ਕਾਰਡ ਨੰਬਰ ਪਾ ਕੇ beneficiary.nha.gov.in 'ਤੇ ਚੈੱਕ ਕਰੋ ਕਿ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਦਾ ਨਾਮ ਸੂਚੀ ਵਿੱਚ ਹੈ ਜਾਂ ਨਹੀਂ।",
-   "department": "National Health Authority"
+   "department": "ਰਾਸ਼ਟਰੀ ਸਿਹਤ ਅਥਾਰਟੀ"
   },
   "ayushman-vay-vandana": {
    "src": {
@@ -140,7 +138,7 @@
    "description": "ਆਮਦਨ ਦੀ ਪਰਵਾਹ ਕੀਤੇ ਬਿਨਾਂ, 70+ ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਹਰੇਕ ਬਜ਼ੁਰਗ ਲਈ PM-JAY ਸਿਹਤ ਬੀਮਾ।",
    "benefits": "70 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਬਜ਼ੁਰਗਾਂ ਲਈ ਪ੍ਰਤੀ ਸਾਲ ₹5 lakh ਦਾ ਸਿਹਤ ਬੀਮਾ (ਜੇ PM-JAY ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਸ਼ਾਮਲ ਹਨ, ਤਾਂ ਪਰਿਵਾਰ ਨਾਲ ਸਾਂਝਾ ਹੋਵੇਗਾ)।",
    "notes": "ਉਮਰ ਆਧਾਰ ਕਾਰਡ ਤੋਂ ਲਈ ਜਾਂਦੀ ਹੈ। CGHS/ECHS/CAPF ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਨੂੰ ਕੋਈ ਇੱਕ ਸਕੀਮ ਚੁਣਨੀ ਪਵੇਗੀ।",
-   "department": "National Health Authority"
+   "department": "ਰਾਸ਼ਟਰੀ ਸਿਹਤ ਅਥਾਰਟੀ"
   },
   "pmmvy": {
    "src": {
@@ -154,7 +152,7 @@
    "description": "ਗਰਭਵਤੀ ਅਤੇ ਬੱਚੇ ਨੂੰ ਦੁੱਧ ਪਿਲਾਉਣ ਵਾਲੀਆਂ ਮਾਵਾਂ ਲਈ ਮਾਂ-ਬੱਚਾ ਸਹਾਇਤਾ।",
    "benefits": "ਪਹਿਲੇ ਬੱਚੇ ਲਈ ₹5,000; ਜੇ ਦੂਜਾ ਬੱਚਾ ਲੜਕੀ ਹੈ ਤਾਂ ₹6,000।",
    "notes": "ਦੂਜੇ ਬੱਚੇ ਲਈ ਪੈਸੇ ਤੱਦ ਹੀ ਮਿਲਣਗੇ ਜੇ ਉਹ ਲੜਕੀ ਹੋਵੇ। ਸਰਕਾਰੀ ਜਾਂ PSU ਵਿੱਚ ਪੱਕੀ ਨੌਕਰੀ ਕਰਨ ਵਾਲੀਆਂ ਔਰਤਾਂ ਇਸ ਤੋਂ ਬਾਹਰ ਹਨ।",
-   "department": "Ministry of Women & Child Development"
+   "department": "ਮਹਿلا ਅਤੇ ਬਾਲ ਵਿਕਾਸ ਮੰਤਰਾਲਾ"
   },
   "jsy": {
    "src": {
@@ -168,7 +166,7 @@
    "description": "ਹਸਪਤਾਲ ਵਿੱਚ ਡਿਲੀਵਰੀ (ਬੱਚੇ ਦੇ ਜਨਮ) ਨੂੰ ਵਧਾਉਣ ਲਈ ਨਕਦ ਆਰਥਿਕ ਸਹਾਇਤਾ।",
    "benefits": "ਸਰਕਾਰੀ ਹਸਪਤਾਲ ਵਿੱਚ ਜਨਮ ਕਰਵਾਉਣ ਲਈ ਨਕਦ ਮਦਦ (ਰਕਮ ਰਾਜ ਅਤੇ ਪੇਂਡੂ/ਸ਼ਹਿਰੀ ਹਿਸਾਬ ਨਾਲ ਵੱਖਰੀ ਹੁੰਦੀ ਹੈ)।",
    "notes": "ਵਧੀਆ ਕਾਰਗੁਜ਼ਾਰੀ ਵਾਲੇ ਰਾਜਾਂ ਵਿੱਚ ਸਿਰਫ਼ BPL/SC/ST ਔਰਤਾਂ ਹੀ ਯੋਗ ਹਨ; ਘੱਟ ਕਾਰਗੁਜ਼ਾਰੀ ਵਾਲੇ ਰਾਜਾਂ ਵਿੱਚ ਸਰਕਾਰੀ ਹਸਪਤਾਲ ਵਿੱਚ ਬੱਚੇ ਨੂੰ ਜਨਮ ਦੇਣ ਵਾਲੀਆਂ ਸਾਰੀਆਂ ਔਰਤਾਂ ਯੋਗ ਹਨ।",
-   "department": "Ministry of Health & Family Welfare"
+   "department": "ਸਿਹਤ ਅਤੇ ਪਰਿਵਾਰ ਭਲਾਈ ਮੰਤਰਾਲਾ"
   },
   "apy": {
    "src": {
@@ -182,7 +180,7 @@
    "description": "ਮਜ਼ਦੂਰਾਂ ਲਈ, ਖ਼ਾਸ ਕਰਕੇ ਅਸੰਗਠਿਤ ਖੇਤਰ ਲਈ ਗਾਰੰਟੀਸ਼ੁਦਾ ਪੈਨਸ਼ਨ ਸਕੀਮ।",
    "benefits": "ਉਮਰ 60 ਸਾਲ ਤੋਂ ਬਾਅਦ ਜਮ੍ਹਾਂ ਪੈਸੇ ਦੇ ਹਿਸਾਬ ਨਾਲ ₹1,000 ਤੋਂ ₹5,000 ਪ੍ਰਤੀ ਮਹੀਨਾ ਪੈਨਸ਼ਨ ਦੀ ਗਾਰੰਟੀ।",
    "notes": "ਇਨਕਮ ਟੈਕਸ ਭਰਨ ਵਾਲੇ APY ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੋ ਸਕਦੇ (Oct 2022 ਤੋਂ)।",
-   "department": "PFRDA / Ministry of Finance"
+   "department": "PFRDA / ਵਿੱਤ ਮੰਤਰਾਲਾ"
   },
   "pm-sym": {
    "src": {
@@ -196,7 +194,7 @@
    "description": "ਘੱਟ ਮਹੀਨਾਵਾਰ ਕਮਾਈ ਵਾਲੇ ਅਸੰਗਠਿਤ ਕਾਮਿਆਂ ਲਈ ਪੈਨਸ਼ਨ ਸਕੀਮ।",
    "benefits": "60 ਸਾਲ ਦੀ ਉਮਰ ਤੋਂ ਬਾਅਦ ₹3,000 ਪ੍ਰਤੀ ਮਹੀਨਾ ਪੈਨਸ਼ਨ ਦੀ ਗਾਰੰਟੀ; ਸਰਕਾਰ ਵੀ ਤੁਹਾਡੇ ਜਿੰਨੇ ਹੀ ਪੈਸੇ ਮਿਲਾਉਂਦੀ ਹੈ।",
    "notes": "ਕਾਮੇ ਦੀ ਆਪਣੀ ਆਮਦਨ ਦੀ ਹੱਦ ₹15,000 ਪ੍ਰਤੀ ਮਹੀਨਾ ਹੈ; ਇੱਥੇ ਪਰਿਵਾਰ ਦੀ ਆਮਦਨ ਨੂੰ ਆਧਾਰ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ।",
-   "department": "Ministry of Labour & Employment"
+   "department": "ਕਿਰਤ ਅਤੇ ਰੋਜ਼ਗਾਰ ਮੰਤਰਾਲਾ"
   },
   "eshram": {
    "src": {
@@ -208,7 +206,7 @@
    "name": "ਈ-ਸ਼੍ਰਮ ਕਾਰਡ",
    "description": "ਅਸੰਗਠਿਤ ਕਾਮਿਆਂ ਦੀ ਦੇਸ਼ ਪੱਧਰੀ ਰਜਿਸਟਰਡ ਸੂਚੀ; ਉਨ੍ਹਾਂ ਨੂੰ ਭਲਾਈ ਸਕੀਮਾਂ ਨਾਲ ਜੋੜਦੀ ਹੈ।",
    "benefits": "ਅਸੰਗਠਿਤ ਕਾਮਿਆਂ ਲਈ ਯੂਨੀਵਰਸਲ ਅਕਾਊਂਟ ਨੰਬਰ (UAN) ਅਤੇ ਜੁੜੀਆਂ ਹੋਈਆਂ ਸਕੀਮਾਂ ਦਾ ਲਾਭ।",
-   "department": "Ministry of Labour & Employment"
+   "department": "ਕਿਰਤ ਅਤੇ ਰੋਜ਼ਗਾਰ ਮੰਤਰਾਲਾ"
   },
   "pmsby": {
    "src": {
@@ -222,7 +220,7 @@
    "description": "ਘੱਟ ਖ਼ਰਚੇ ਵਿੱਚ ਹਾਦਸੇ ਕਾਰਨ ਮੌਤ ਅਤੇ ਅੰਗਹੀਣਤਾ ਦਾ ਬੀਮਾ।",
    "benefits": "ਪ੍ਰਤੀ ਸਾਲ ₹20 ਦੇ ਖ਼ਰਚੇ 'ਤੇ ₹2 lakh ਦਾ ਹਾਦਸਾ ਬੀਮਾ (ਅੰਸ਼ਕ ਅੰਗਹੀਣਤਾ ਲਈ ₹1 lakh)।",
    "notes": "ਬੈਂਕ ਵਿੱਚ ਬੱਚਤ ਖਾਤਾ ਜਾਂ ਪੋਸਟ ਆਫ਼ਿਸ ਵਿੱਚ ਖਾਤਾ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ।",
-   "department": "Department of Financial Services"
+   "department": "ਵਿੱਤੀ ਸੇਵਾਵਾਂ ਵਿਭਾਗ"
   },
   "pmjjby": {
    "src": {
@@ -390,13 +388,11 @@
   },
   "ssy": {
    "src": {
-    "name": "0ea81dd2f7",
     "description": "55c953bcab",
     "benefits": "47e2679250",
     "notes": "ef9c7d5edf",
     "department": "520d7d6705"
    },
-   "name": "ਸੁਕੰਨਿਆ ਸਮೃದ್ಧੀ ਯੋਜਨਾ (SSY)",
    "description": "ਧੀ ਲਈ ਵੱਧ ਵਿਆਜ ਵਾਲਾ ਛੋਟਾ ਬੱਚਤ ਖਾਤਾ।",
    "benefits": "ਸਰਕਾਰ ਵੱਲੋਂ ਤੈਅ ਦਰ ਉੱਤੇ ਟੈਕਸ-ਮੁਫ਼ਤ ਬੱਚਤ; ਸਾਲ ਵਿੱਚ ₹250 ਤੋਂ ₹1.5 ਲੱਖ ਤੱਕ ਜਮ੍ਹਾ ਕਰਵਾਏ ਜਾ ਸਕਦੇ ਹਨ।",
    "notes": "ਖਾਤਾ ਧੀ ਦੀ ਉਮਰ 10 ਸਾਲ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਖੁਲ੍ਹਣਾ ਚਾਹੀਦਾ ਹੈ। ਮਾਤਾ-ਪਿਤਾ/ਗਾਰਡੀਅਨ ਵੱਲੋਂ ਖੁਲ੍ਹਵਾਇਆ ਜਾਵੇ; ਪ੍ਰੋਫਾਈਲ ਵਿੱਚ ਧੀ ਦੀਆਂ ਡਿਟੇਲਾਂ ਭਰੋ।",
@@ -433,292 +429,268 @@
   "pm-poshan": {
    "src": {
     "name": "1549f44d7b",
-    "description": "8823c7f99f",
     "benefits": "d12cf35d6c",
     "notes": "01f7110f24",
-    "department": "990c2e60ff"
+    "department": "990c2e60ff",
+    "description": "8823c7f99f"
    },
    "name": "PM ਪੋਸ਼ਣ (ਮਿਡ-ਡੇ ਮੀਲ)",
-   "description": "ਸਰਕਾਰੀ ਅਤੇ ਸਰਕਾਰੀ ਸਹਾਇਤਾ प्राप्त ਸਕੂਲਾਂ ਵਿੱਚ ਬੱਚਿਆਂ ਲਈ ਮੁਫ਼ਤ ਗਰਮ ਪਕਾਇਆ ਹੋਇਆ ਖਾਣਾ।",
    "benefits": "ਹਰ ਸਕੂਲੀ ਦਿਨ ਮੁਫ਼ਤ ਪੌਸ਼ਟਿਕ ਖਾਣਾ।",
    "notes": "ਸਿਰਫ਼ ਸਰਕਾਰੀ ਅਤੇ ਸਰਕਾਰੀ ਸਹਾਇਤਾ ਪ੍ਰਾਪਤ ਸਕੂਲਾਂ ਵਿੱਚ (ਅਤੇ ਬਾਲਵਾਟਿਕਾ ਵਿੱਚ)।",
-   "department": "ਸਿੱਖਿਆ ਮੰਤਰਾਲਾ"
+   "department": "ਸਿੱਖਿਆ ਮੰਤਰਾਲਾ",
+   "description": "ਸਰਕਾਰੀ ਅਤੇ ਸਹਾਇਤਾ ਪ੍ਰਾਪਤ ਸਕੂਲਾਂ ਦੇ ਬੱਚਿਆਂ ਲਈ ਮੁਫ਼ਤ ਗਰਮ ਪਕਾਇਆ ਹੋਇਆ ਖਾਣਾ।"
   },
   "vb-g-ram-g": {
    "src": {
-    "name": "35e680ad11",
     "description": "499442246a",
     "benefits": "679c04033b",
     "notes": "2539541f2e",
+    "name": "35e680ad11",
     "department": "85a8c330eb"
    },
-   "name": "VB-G RAM G",
    "description": "ਪਿੰਡਾਂ ਦੇ ਉਹਨਾਂ ਪਰਿਵਾਰਾਂ ਲਈ ਪੱਕਾ ਦਿਹਾੜੀ ਵਾਲਾ ਕੰਮ ਜੋ ਹੱਥੀਂ ਮਿਹਨਤ ਵਾਲਾ ਕੰਮ ਕਰਨ ਲਈ ਤਿਆਰ ਹਨ।",
    "benefits": "ਹਰ ਪਰਿਵਾਰ ਨੂੰ ਸਾਲ ਵਿੱਚ 125 ਦਿਨਾਂ ਤੱਕ ਦਾ ਪੈਸੇ ਵਾਲਾ ਕੰਮ, ਸਰਕਾਰ ਵੱਲੋਂ ਤੈਅ ਘੱਟੋ-ਘੱਟ ਮਜ਼ਦੂਰੀ ਨਾਲ।",
    "notes": "1 ਜੁਲਾਈ 2026 ਤੋਂ MGNREGA ਦੀ ਜਗ੍ਹਾ ਲਾਗੂ। ਫ਼ਸਲਾਂ ਦੀ ਵਾਢੀ ਅਤੇ ਬਿਜਾਈ ਦੇ ਖ਼ਾਸ ਮੌਸਮ ਵਿੱਚ ਕੰਮ ਬੰਦ ਰਹਿੰਦਾ ਹੈ।",
-   "department": "Ministry of Rural Development"
+   "name": "VB-G RAM G (ਪੇਂਡੂ ਰੁਜ਼ਗਾਰ ਗਾਰੰਟੀ, MGNREGA ਦੀ ਜਗ੍ਹਾ ਲਿਆ)",
+   "department": "ਪੇਂਡੂ ਵਿਕਾਸ ਮੰਤਰਾਲਾ"
   },
   "pm-internship": {
    "src": {
-    "name": "4b3be3cfb8",
     "description": "5cd1de2192",
     "benefits": "8d7f5bc322",
     "notes": "8f6545b0ab",
+    "name": "4b3be3cfb8",
     "department": "24a400d326"
    },
-   "name": "Prime Minister's Internship Scheme (PMIS)",
    "description": "ਵੱਡੀਆਂ ਕੰਪਨੀਆਂ ਵਿੱਚ 12 ਮਹੀਨਿਆਂ ਦੀ ਪੈਸੇ ਵਾਲੀ ਇੰਟਰਨਸ਼ਿਪ।",
    "benefits": "12 ਮਹੀਨੇ ਦੀ ਇੰਟਰਨਸ਼ਿਪ ਦੌਰਾਨ ਹਰ ਮਹੀਨੇ ਵਜ਼ੀਫ਼ਾ (ਸਟਾਈਪੈਂਡ), ਨਾਲ ਹੀ ਇੱਕ ਵਾਰ ਮਿਲਣ ਵਾਲੀ ਰਕਮ ਅਤੇ ਬੀਮਾ ਕਵਰ।",
    "notes": "April 2026 ਤੋਂ: ਆਖ਼ਰੀ ਸਾਲ ਦੇ 18–25 ਸਾਲ ਦੇ ਵਿਦਿਆਰਥੀ ਅਪਲਾਈ ਕਰ ਸਕਦੇ ਹਨ (ਕਾਲਜ ਦੀ NOC ਨਾਲ); ਬਾਕੀ 21–24 ਸਾਲ ਦੇ। IIT, IIM, IISER ਪਾਸ ਅਤੇ CA, CS, MBBS, MBA, ਮਾਸਟਰ ਡਿਗਰੀ ਵਾਲੇ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ। ਆਮਦਨ ਦੀ ਹੱਦ ਹਰ ਪਰਿਵਾਰਕ ਮੈਂਬਰ (ਖ਼ੁਦ, ਮਾਤਾ-ਪਿਤਾ, ਜੀਵਨ ਸਾਥੀ) 'ਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ।",
-   "department": "Ministry of Corporate Affairs"
+   "name": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਇੰਟਰਨਸ਼ਿਪ ਯੋਜਨਾ (PMIS)",
+   "department": "ਕਾਰਪੋਰੇਟ ਮਾਮਲੇ ਮੰਤਰਾਲਾ"
   },
   "pmkvy": {
    "src": {
-    "name": "72aac82d3a",
     "description": "5ae0c7ef68",
     "benefits": "48abab7e9f",
     "notes": "b1a4b41503",
+    "name": "72aac82d3a",
     "department": "6cb81d1893"
    },
-   "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
    "description": "ਸਰਟੀਫਿਕੇਟ ਦੇ ਨਾਲ ਮੁਫ਼ਤ ਛੋਟੇ ਸਮੇਂ ਦੀ ਹੁਨਰ ਸਿਖਲਾਈ।",
    "benefits": "ਕੰਮ-ਧੰਦੇ ਨਾਲ ਜੁੜੀ ਮੁਫ਼ਤ ਸਿਖਲਾਈ, ਸਰਟੀਫਿਕੇਟ ਅਤੇ ਕੰਮ ਲੱਭਣ ਵਿੱਚ ਮਦਦ।",
    "notes": "ਜੋ ਲੋਕ ਪਹਿਲਾਂ ਹੀ ਕੰਮ ਕਰ ਰਹੇ ਹਨ, ਉਹਨਾਂ ਲਈ Recognition of Prior Learning (RPL) ਸ਼ਾਮਲ ਹੈ।",
-   "department": "Ministry of Skill Development & Entrepreneurship"
+   "name": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਸ਼ਲ ਵਿਕਾਸ ਯੋਜਨਾ (PMKVY 4.0)",
+   "department": "ਹੁਨਰ ਵਿਕਾਸ ਅਤੇ ਉੱਦਮਤਾ ਮੰਤਰਾਲਾ"
   },
   "ddu-gky": {
    "src": {
-    "name": "a3d5e0bb52",
     "description": "cf4890ae24",
     "benefits": "f22a456222",
     "notes": "3dc2d301ec",
+    "name": "a3d5e0bb52",
     "department": "85a8c330eb"
    },
-   "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
    "description": "ਪਿੰਡਾਂ ਦੇ ਗ਼ਰੀਬ ਨੌਜਵਾਨਾਂ ਲਈ ਨੌਕਰੀ ਨਾਲ ਜੁੜੀ ਹੁਨਰ ਸਿਖਲਾਈ।",
    "benefits": "ਰਹਿਣ ਦੀ ਸਹੂਲਤ ਨਾਲ ਜਾਂ ਬਿਨਾਂ ਰਹਿਣ ਦੀ ਸਹੂਲਤ ਵਾਲੀ ਮੁਫ਼ਤ ਸਿਖਲਾਈ ਅਤੇ ਪੱਕੀ ਨੌਕਰੀ ਦਿਵਾਉਣ ਵਿੱਚ ਮਦਦ।",
    "notes": "ਔਰਤਾਂ, SC, ST, PwD ਅਤੇ ਹੋਰ ਖ਼ਾਸ ਵਰਗਾਂ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਉਮਰ 45 ਸਾਲ ਹੈ।",
-   "department": "Ministry of Rural Development"
+   "name": "ਦੀਨ ਦਿਆਲ ਉਪਾਧਿਆਏ ਗ੍ਰਾਮੀਣ ਕੌਸ਼ਲਯ ਯੋਜਨਾ (DDU-GKY)",
+   "department": "ਪੇਂਡੂ ਵਿਕਾਸ ਮੰਤਰਾਲਾ"
   },
   "naps": {
    "src": {
-    "name": "adf7c794fa",
     "description": "25d576b268",
     "benefits": "f288cc0ddb",
     "notes": "e617a2434d",
+    "name": "adf7c794fa",
     "department": "6cb81d1893"
    },
-   "name": "National Apprenticeship Promotion Scheme (NAPS)",
    "description": "ਇੰਡਸਟਰੀ ਵਿੱਚ ਸਿਖਲਾਈ (ਅਪ੍ਰੈਂਟਿਸਸ਼ਿਪ) ਜਿਸ ਵਿੱਚ ਵਜ਼ੀਫ਼ੇ ਦਾ ਕੁਝ ਹਿੱਸਾ ਸਰਕਾਰ ਦਿੰਦੀ ਹੈ।",
    "benefits": "ਸਿਖਲਾਈ ਦੌਰਾਨ ਹਰ ਮਹੀਨੇ ਵਜ਼ੀਫ਼ਾ, ਜਿਸਦਾ ਕੁਝ ਹਿੱਸਾ ਸਰਕਾਰ ਵੱਲੋਂ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।",
    "notes": "ਖ਼ਤਰਨਾਕ ਕੰਮਾਂ ਲਈ ਘੱਟੋ-ਘੱਟ ਉਮਰ 18 ਸਾਲ ਹੈ।",
-   "department": "Ministry of Skill Development & Entrepreneurship"
+   "name": "ਨੈਸ਼ਨਲ ਅਪ੍ਰੈਂਟਿਸਸ਼ਿਪ ਪ੍ਰਮੋਸ਼ਨ ਸਕੀਮ (NAPS)",
+   "department": "ਹੁਨਰ ਵਿਕਾਸ ਅਤੇ ਉੱਦਮਤਾ ਮੰਤਰਾਲਾ"
   },
   "pm-svanidhi": {
    "src": {
-    "name": "d2d6b9ffea",
     "description": "871c677024",
     "benefits": "472e443402",
     "notes": "dc61aa52b2",
     "department": "770a7fefec"
    },
-   "name": "PM SVANidhi",
    "description": "ਰੇਹੜੀ-ਫੜ੍ਹੀ ਵਾਲਿਆਂ ਲਈ ਬਿਨਾਂ ਕਿਸੇ ਗਿਰਵੀ ਦੇ ਕੰਮ ਚਲਾਉਣ ਵਾਸਤੇ ਕਰਜ਼ਾ।",
    "benefits": "₹15,000 ਤੱਕ ਦਾ ਕਰਜ਼ਾ, ਫਿਰ ₹25,000, ਫਿਰ ₹50,000; 7% ਵਿਆਜ 'ਤੇ ਛੋਟ, ਡਿਜੀਟਲ ਕੈਸ਼ਬੈਕ ਅਤੇ ਦੂਜਾ ਕਰਜ਼ਾ ਮੋੜਨ ਤੋਂ ਬਾਅਦ UPI ਨਾਲ ਜੁੜਿਆ RuPay ਕ੍ਰੈਡਿਟ ਕਾਰਡ।",
    "notes": "Aug 2025 ਵਿੱਚ ਨਵੇਂ ਰੂਪ ਵਿੱਚ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਅਤੇ 31 March 2030 ਤੱਕ ਵਧਾਇਆ ਗਿਆ।",
-   "department": "Ministry of Housing & Urban Affairs"
+   "department": "ਹਾਊਸਿੰਗ ਅਤੇ ਸ਼ਹਿਰੀ ਮਾਮਲੇ ਮੰਤਰਾਲਾ"
   },
   "pm-vishwakarma": {
    "src": {
-    "name": "ad66e30f49",
     "description": "9001e6bff9",
     "benefits": "85c2733447",
-    "notes": "80a12909f5",
-    "department": "cc91d3a0b5"
+    "notes": "80a12909f5"
    },
-   "name": "PM Vishwakarma",
    "description": "18 ਤਰ੍ਹਾਂ ਦੇ ਕੰਮ ਕਰਨ ਵਾਲੇ ਰਵਾਇਤੀ ਕਾਰੀਗਰਾਂ ਅਤੇ ਦਸਤਕਾਰਾਂ ਲਈ ਮਦਦ।",
    "benefits": "ਪਛਾਣ ਪੱਤਰ (ਸਰਟੀਫਿਕੇਟ), ₹15,000 ਦੇ ਸੰਦ ਖ਼ਰੀਦਣ ਲਈ ਪੈਸੇ, ਵਜ਼ੀਫ਼ੇ ਨਾਲ ਹੁਨਰ ਸਿਖਲਾਈ, ਅਤੇ 5% ਵਿਆਜ 'ਤੇ ਬਿਨਾਂ ਗਿਰਵੀ ਕਰਜ਼ਾ (₹1 ਲੱਖ + ₹2 ਲੱਖ)।",
-   "notes": "ਹਰ ਪਰਿਵਾਰ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਮੈਂਬਰ; ਦੱਸੇ ਗਏ 18 ਕੰਮਾਂ ਵਿੱਚੋਂ (ਤਰਖਾਣ, ਘੁਮਿਆਰ, ਦਰਜ਼ੀ, ਆਦਿ) ਕਿਸੇ ਇੱਕ ਵਿੱਚ ਕੰਮ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।",
-   "department": "Ministry of MSME"
+   "notes": "ਹਰ ਪਰਿਵਾਰ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਮੈਂਬਰ; ਦੱਸੇ ਗਏ 18 ਕੰਮਾਂ ਵਿੱਚੋਂ (ਤਰਖਾਣ, ਘੁਮਿਆਰ, ਦਰਜ਼ੀ, ਆਦਿ) ਕਿਸੇ ਇੱਕ ਵਿੱਚ ਕੰਮ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।"
   },
   "mudra": {
    "src": {
-    "name": "1fccd73d26",
     "description": "c13cad0944",
     "benefits": "33f15f98aa",
     "notes": "b023c403d2",
-    "department": "b3cd30fe08"
+    "name": "1fccd73d26"
    },
-   "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
    "description": "ਖੇਤੀ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਛੋਟੇ ਕਾਰੋਬਾਰਾਂ ਲਈ ਬਿਨਾਂ ਗਿਰਵੀ ਦੇ ਕਰਜ਼ੇ।",
    "benefits": "ਕਰਜ਼ੇ: ਸ਼ਿਸ਼ੂ ₹50,000 ਤੱਕ, ਕਿਸ਼ੋਰ ₹5 ਲੱਖ ਤੱਕ, ਤਰੁਣ ₹10 ਲੱਖ ਤੱਕ, ਤਰੁਣ ਪਲੱਸ ₹20 ਲੱਖ ਤੱਕ।",
    "notes": "ਤਰੁਣ ਪਲੱਸ ਸਿਰਫ਼ ਉਹਨਾਂ ਲਈ ਹੈ ਜਿਨ੍ਹਾਂ ਨੇ ਪਹਿਲਾਂ ਲਿਆ ਤਰੁਣ ਕਰਜ਼ਾ ਮੋੜ ਦਿੱਤਾ ਹੈ।",
-   "department": "Department of Financial Services"
+   "name": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਮੁਦਰਾ ਯੋਜਨਾ (PMMY)"
   },
   "stand-up-india": {
    "src": {
-    "name": "c487baeb2f",
     "description": "cd289ea6cc",
     "benefits": "57f63088e4",
-    "notes": "e30d16e71a",
-    "department": "d7c9dc9242"
+    "notes": "e30d16e71a"
    },
-   "name": "Stand-Up India",
    "description": "SC, ST ਅਤੇ ਔرت ਉਦਯੋਗਪਤੀਆਂ ਨੂੰ ਨਵਾਂ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਬੈਂਕ ਤੋਂ ਕਰਜ਼ਾ।",
    "benefits": "ਨਵੇਂ ਕਾਰੋਬਾਰ (greenfield enterprise) ਲਈ ₹10 lakh ਤੋਂ ₹1 crore ਤੱਕ ਦਾ ਮਿਲਿਆ-ਜੁਲਿਆ ਕਰਜ਼ਾ।",
-   "notes": "ਮੈਨੂਫੈਕਚਰਿੰਗ, ਸੇਵਾਵਾਂ, ਵਪਾਰ ਜਾਂ ਖੇਤੀ ਨਾਲ ਜੁੜੇ ਕੰਮਾਂ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ।",
-   "department": "Department of Financial Services / SIDBI"
+   "notes": "ਮੈਨੂਫੈਕਚਰਿੰਗ, ਸੇਵਾਵਾਂ, ਵਪਾਰ ਜਾਂ ਖੇਤੀ ਨਾਲ ਜੁੜੇ ਕੰਮਾਂ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ।"
   },
   "pmegp": {
    "src": {
-    "name": "471d538a00",
     "description": "0cd26d8bb6",
     "benefits": "a6011980c4",
-    "notes": "2465c54ad9",
-    "department": "6fe9b8127c"
+    "notes": "2465c54ad9"
    },
-   "name": "PM Employment Generation Programme (PMEGP)",
    "description": "ਨਵੇਂ ਛੋਟੇ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਕਰਜ਼ੇ 'ਤੇ ਸਬਸਿਡੀ।",
    "benefits": "ਪ੍ਰੋਜੈਕਟ ਦੀ ਲਾਗਤ ਦਾ 15–35% ਮਾਰਜਿਨ ਮਨੀ ਸਬਸਿਡੀ (ਪੇਂਡੂ ਇਲਾਕਿਆਂ ਅਤੇ ਖਾਸ ਵਰਗਾਂ ਲਈ ਵੱਧ)।",
-   "notes": "₹10 lakh (ਮੈਨੂਫੈਕਚਰਿੰਗ) / ₹5 lakh (ਸੇਵਾਵਾਂ) ਤੋਂ ਵੱਧ ਦੇ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ 8ਵੀਂ ਪਾਸ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ।",
-   "department": "Ministry of MSME / KVIC"
+   "notes": "₹10 lakh (ਮੈਨੂਫੈਕਚਰਿੰਗ) / ₹5 lakh (ਸੇਵਾਵਾਂ) ਤੋਂ ਵੱਧ ਦੇ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ 8ਵੀਂ ਪਾਸ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ।"
   },
   "udid": {
    "src": {
-    "name": "544177eb92",
-    "department": "7ca2f3cd87",
     "description": "b275db6af4",
     "benefits": "759d88ddf7"
    },
-   "name": "Unique Disability ID (UDID) Card",
-   "department": "Department of Empowerment of PwD",
    "description": "ਇੱਕੋ ਪੂਰੇ ਦੇਸ਼ ਵਿੱਚ ਮੰਨਿਆ ਜਾਣ ਵਾਲਾ ਅਪੰਗਤਾ ਸਰਟੀਫਿਕੇਟ ਅਤੇ ID ਕਾਰਡ।",
    "benefits": "ਪੂਰੇ ਦੇਸ਼ ਵਿੱਚ ਮੰਨਿਆ ਜਾਣ ਵਾਲਾ ਅਪੰਗਤਾ ਸਰਟੀਫਿਕੇਟ ਅਤੇ ID, ਜੋ ਸਾਰੀਆਂ ਅਪੰਗਤਾ ਸਹੂਲਤਾਂ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
   },
   "adip": {
    "src": {
-    "name": "749c8197b4",
     "description": "7a1f28b2d7",
-    "benefits": "4cdc2c2360",
-    "department": "7ca2f3cd87"
+    "benefits": "4cdc2c2360"
    },
-   "name": "ADIP Scheme (Aids & Appliances for PwD)",
    "description": "ਅਪਾਹਜ ਵਿਅਕਤੀਆਂ ਲਈ ਮੁਫ਼ਤ ਜਾਂ ਸਬਸਿਡੀ ਵਾਲੇ ਸਹਾਇਕ ਉਪਕਰਣ।",
-   "benefits": "ਮੁਫ਼ਤ ਸਹਾਇਕ ਉਪਕਰਣ (100% ਜੇ ਆਮਦਨ ≤ ₹22,500/month ਹੈ; 50% ₹30,000/month ਤੱਕ)।",
-   "department": "Department of Empowerment of PwD"
+   "benefits": "ਮੁਫ਼ਤ ਸਹਾਇਕ ਉਪਕਰਣ (100% ਜੇ ਆਮਦਨ ≤ ₹22,500/month ਹੈ; 50% ₹30,000/month ਤੱਕ)।"
   },
   "pre-matric-pwd": {
    "src": {
-    "name": "73017fe921",
     "description": "078e23c0c5",
     "benefits": "13ddce6c00",
+    "name": "73017fe921",
     "department": "7ca2f3cd87"
    },
-   "name": "Pre-Matric Scholarship for Students with Disabilities",
    "description": "ਕਲਾਸ 9–10 ਵਿੱਚ ਪੜ੍ਹਦੇ ਅਪਾਹਜ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ।",
    "benefits": "ਮਹੀਨਾਵਾਰ ਖਰਚਾ ਭੱਤਾ ਅਤੇ ਨਾਲ ਹੀ ਕਿਤਾਬਾਂ ਅਤੇ ਅਪਾਹਜਤਾ ਭੱਤੇ।",
-   "department": "Department of Empowerment of PwD"
+   "name": "ਅੰਗ-ਹੀਣ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ",
+   "department": "ਅੰਗ-ਹੀਣ ਵਿਅਕਤੀਆਂ ਦੇ ਸਸ਼ਕਤੀਕਰਨ ਵਿਭਾਗ"
   },
   "post-matric-pwd": {
    "src": {
-    "name": "dc6e1840ea",
     "description": "f43ec69e65",
     "benefits": "b485ef750d",
+    "name": "dc6e1840ea",
     "department": "7ca2f3cd87"
    },
-   "name": "Post-Matric Scholarship for Students with Disabilities",
    "description": "ਕਲਾਸ 11 ਤੋਂ PhD ਤੱਕ ਪੜ੍ਹਦੇ ਅਪਾਹਜ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ।",
    "benefits": "ਖਰਚਾ ਭੱਤਾ, ਫੀਸ ਵਾਪਸੀ ਅਤੇ ਅਪਾਹਜਤਾ ਨਾਲ ਜੁੜੇ ਭੱਤੇ।",
-   "department": "Department of Empowerment of PwD"
+   "name": "ਅੰਗ-ਹੀਣ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪੋਸਟ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ",
+   "department": "ਅੰਗ-ਹੀਣ ਵਿਅਕਤੀਆਂ ਦੇ ਸਸ਼ਕਤੀਕਰਨ ਵਿਭਾਗ"
   },
   "smile-transgender": {
    "src": {
+    "benefits": "40eb6bf01a",
+    "notes": "95ce498df2",
     "name": "eb66020699",
     "description": "4acf5e5a15",
-    "benefits": "40eb6bf01a",
-    "department": "c5084608d8",
-    "notes": "95ce498df2"
+    "department": "c5084608d8"
    },
-   "name": "SMILE – Support for Transgender Persons",
-   "description": "ਟਰਾਂਸਜੈਂਡਰ ਵਿਅਕਤੀਆਂ ਲਈ ਭলাই ਅਤੇ ਮੁੜ ਵਸੇਬੇ ਲਈ ਸਹਾਇਤਾ।",
    "benefits": "ਵਜ਼ੀਫ਼ੇ, ਹੁਨਰ ਸਿਖਲਾਈ, ਰਹਿਣ ਲਈ ਘਰ (Garima Greh), ਅਤੇ ਨੈਸ਼ਨਲ ਪੋਰਟਲ ਰਾਹੀਂ ਸਿਹਤ ਬੀਮਾ।",
-   "department": "Ministry of Social Justice & Empowerment",
-   "notes": "ਪਹਿਲਾਂ National Portal ਤੋਂ ਆਪਣਾ ਟਰਾਂਸਜੈਂਡਰ ਸਰਟੀਫਿਕੇਟ ਅਤੇ ID ਕਾਰਡ ਲਵੋ।"
+   "notes": "ਪਹਿਲਾਂ National Portal ਤੋਂ ਆਪਣਾ ਟਰਾਂਸਜੈਂਡਰ ਸਰਟੀਫਿਕੇਟ ਅਤੇ ID ਕਾਰਡ ਲਵੋ।",
+   "name": "SMILE – ਟਰਾਂਸਜੈਂਡਰ ਵਿਅਕਤੀਆਂ ਲਈ ਸਹਾਇਤਾ",
+   "description": "ਟਰਾਂਸਜੈਂਡਰ ਵਿਅਕਤੀਆਂ ਦੀ ਭਲਾਈ ਅਤੇ ਮੁੜ ਵਸੇਬੇ ਲਈ ਮਦਦ।",
+   "department": "ਸماਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ"
   },
   "post-matric-sc": {
    "src": {
-    "name": "2198bcacf7",
     "description": "96fa95f3e7",
     "benefits": "3779b85081",
-    "department": "c5084608d8"
+    "department": "c5084608d8",
+    "name": "2198bcacf7"
    },
-   "name": "Post-Matric Scholarship for SC Students",
    "description": "ਕਲਾਸ 11 ਤੋਂ PhD ਤੱਕ ਪੜ੍ਹਦੇ SC ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ।",
    "benefits": "ਪੂਰੀ ਲਾਜ਼ਮੀ ਫੀਸ ਅਤੇ ਨਾਲ ਹੀ ਪੜ੍ਹਾਈ ਦਾ ਭੱਤਾ, DBT ਰਾਹੀਂ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।",
-   "department": "Ministry of Social Justice & Empowerment"
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ",
+   "name": "SC ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪੋਸਟ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ"
   },
   "pre-matric-sc": {
    "src": {
-    "name": "74a1194621",
     "description": "39b3009b9d",
     "benefits": "55feb1f75e",
-    "department": "c5084608d8"
+    "department": "c5084608d8",
+    "name": "74a1194621"
    },
-   "name": "SC ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ (ਕਲਾਸ 9-10)",
    "description": "ਕਲਾਸ 9 ਅਤੇ 10 ਵਿੱਚ ਪੜ੍ਹਦੇ SC ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਕਾਲਰਸ਼ਿਪ।",
    "benefits": "ਸਾਲਾਨਾ ਸਕਾਲਰਸ਼ਿਪ ₹3,500 (ਡੇ ਸਕਾਲਰਾਂ ਲਈ) / ₹7,000 (ਹੋਸਟਲਰਾਂ ਲਈ) ਅਤੇ ਨਾਲ ਖਰਚਾ (ad-hoc grant)।",
-   "department": "ਸਮਾजिक ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ"
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ",
+   "name": "SC ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ (ਕਲਾਸ 9–10)"
   },
   "post-matric-st": {
    "src": {
-    "name": "26b9edf332",
     "description": "74cb1bac60",
     "benefits": "ee2c35aa32",
-    "department": "55ad0999f0"
+    "department": "55ad0999f0",
+    "name": "26b9edf332"
    },
-   "name": "ST ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪੋਸਟ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ",
    "description": "ਕਲਾਸ 11 ਤੋਂ ਲੈ ਕੇ PhD ਤੱਕ ਪੜ੍ਹਦੇ ST ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਕਾਲਰਸ਼ਿਪ।",
    "benefits": "ਫੀਸ ਵਾਪਸੀ ਅਤੇ ਗੁਜ਼ਾਰੇ ਲਈ ਭੱਤਾ (maintenance allowance)।",
-   "department": "ਕਬੀਲਾ ਮਾਮਲੇ ਮੰਤਰਾਲਾ"
+   "department": "ਕਬੀਲਾ ਮਾਮਲੇ ਮੰਤਰਾਲਾ",
+   "name": "ST ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪੋਸਟ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ"
   },
   "pre-matric-st": {
    "src": {
-    "name": "ca332e5079",
     "description": "7e9fd57f79",
     "benefits": "0984a9abe1",
-    "department": "55ad0999f0"
+    "department": "55ad0999f0",
+    "name": "ca332e5079"
    },
-   "name": "ST ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ (ਕਲਾਸ 9-10)",
    "description": "ਕਲਾਸ 9 ਅਤੇ 10 ਵਿੱਚ ਪੜ੍ਹਦੇ ST ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਕਾਲਰਸ਼ਿਪ।",
    "benefits": "10 ਮਹੀਨਿਆਂ ਲਈ ਮਹੀਨਾਵਾਰ ਸਕਾਲਰਸ਼ਿਪ (ਹੋਸਟਲਰਾਂ ਲਈ ਵੱਧ)।",
-   "department": "ਕਬੀਲਾ ਮਾਮਲੇ ਮੰਤਰਾਲਾ"
+   "department": "ਕਬੀਲਾ ਮਾਮਲੇ ਮੰਤਰਾਲਾ",
+   "name": "ST ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ (ਕਲਾਸ 9–10)"
   },
   "pm-yasasvi-post": {
    "src": {
-    "name": "4351e9939d",
-    "description": "f11c9d116e",
     "benefits": "7eb3872ed4",
     "notes": "aec44bba82",
-    "department": "c5084608d8"
+    "department": "c5084608d8",
+    "name": "4351e9939d",
+    "description": "f11c9d116e"
    },
-   "name": "PM YASASVI ਪੋਸਟ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ (OBC/EBC/DNT)",
-   "description": "OBC, EBC ਅਤੇ DNT ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪੋਸਟ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ।",
    "benefits": "ਗੁਜ਼ਾਰੇ ਲਈ ਭੱਤਾ ਅਤੇ ਫੀਸ ਵਾਪਸੀ (ਸੂਬੇ ਦੇ ਨਿਯਮਾਂ ਮੁਤਾਬਕ)।",
    "notes": "EBC (ਆਰਥਿਕ ਤੌਰ 'ਤੇ ਕਮਜ਼ੋਰ ਜਨਰਲ) ਅਤੇ DNT ਵਿਦਿਆਰਥੀ ਵੀ ਇਸ ਦੇ ਯੋਗ ਹਨ; ਇਸ ਐਪ ਵਿੱਚ ਇਹ ਵੱਖਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਨਹੀਂ ਹਨ।",
-   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ"
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ",
+   "name": "PM YASASVI ਪੋਸਟ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ (OBC/EBC/DNT)",
+   "description": "OBC, EBC ਅਤੇ DNT ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪੋਸਟ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ।"
   },
   "pm-yasasvi-pre": {
    "src": {
-    "name": "131971aa44",
-    "description": "817e42d523",
     "benefits": "8140f0a8c9",
-    "department": "c5084608d8"
+    "department": "c5084608d8",
+    "name": "131971aa44",
+    "description": "817e42d523"
    },
-   "name": "PM YASASVI ਪ੍ਰੀ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ (OBC/EBC/DNT, ਕਲਾਸ 9-10)",
-   "description": "ਕਲਾਸ 9-10 ਵਿੱਚ ਪੜ੍ਹਦੇ OBC, EBC ਅਤੇ DNT ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ।",
    "benefits": "ਸਾਲਾਨਾ ਸਕਾਲਰਸ਼ਿਪ ₹4,000।",
-   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ"
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਸਸ਼ਕਤੀਕਰਨ ਮੰਤਰਾਲਾ",
+   "name": "PM YASASVI ਪ੍ਰੀ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ (OBC/EBC/DNT, ਕਲਾਸ 9–10)",
+   "description": "ਕਲਾਸ 9–10 ਦੇ OBC, EBC ਅਤੇ DNT ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਪ੍ਰੀ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ।"
   },
   "top-class-sc": {
    "src": {
@@ -764,17 +736,17 @@
   },
   "pre-matric-minority": {
    "src": {
-    "name": "88be746ffc",
     "description": "b317752f1e",
     "benefits": "1c616d53dc",
     "notes": "b7c654fde8",
-    "department": "3c871b2e9f"
+    "department": "3c871b2e9f",
+    "name": "88be746ffc"
    },
-   "name": "ਪ੍ਰੀ-ਮੈਟ्रिक ਸਕਾਲਰਸ਼ਿਪ ਫਾਰ ਮਾਇਨਾਰਿਟੀਜ਼ (ਕਲਾਸ 9–10)",
    "description": "ਕਲਾਸ 9–10 ਵਿੱਚ ਪੜ੍ਹਦੇ ਘੱਟ ਗਿਣਤੀ ਭਾਈਚਾਰੇ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਕਾਲਰਸ਼ਿਪ।",
    "benefits": "ਦਾਖਲਾ/ਟਿਊਸ਼ਨ ਫੀਸ ਅਤੇ ਗੁਜ਼ਾਰਾ ਭੱਤਾ।",
    "notes": "ਪਿਛਲੇ ਇਮਤਿਹਾਨ ਵਿੱਚ 50% ਨੰਬਰ ਹੋਣੇ ਜ਼ਰੂਰੀ ਹਨ। ਕਲਾਸ 1–8 ਨੂੰ 2022 ਵਿੱਚ ਇਸ ਸਕੀਮ ਵਿੱਚੋਂ ਕੱਢ ਦਿੱਤਾ ਗਿਆ ਸੀ।",
-   "department": "ਮਨਿਸਟਰੀ ਆਫ਼ ਮਾਇਨਾਰਿਟੀ ਅਫੇਅਰਜ਼"
+   "department": "ਮਨਿਸਟਰੀ ਆਫ਼ ਮਾਇਨਾਰਿਟੀ ਅਫੇਅਰਜ਼",
+   "name": "ਪ੍ਰੀ-ਮੈਟਰਿਕ ਸਕਾਲਰਸ਼ਿਪ ਫਾਰ ਮਾਇਨਾਰਟੀਜ਼ (ਕਲਾਸ 9–10)"
   },
   "post-matric-minority": {
    "src": {
@@ -874,15 +846,15 @@
    "src": {
     "name": "386b7e7324",
     "description": "15318263ae",
-    "benefits": "ac8131c92e",
     "notes": "34d60b40a8",
-    "department": "990c2e60ff"
+    "department": "990c2e60ff",
+    "benefits": "ac8131c92e"
    },
    "name": "PM Vidyalaxmi (ਸਿੱਖਿਆ ਕਰਜ਼ੇ)",
    "description": "ਵਧੀਆ ਉੱਚ-ਸਿੱਖਿਆ ਸੰਸਥਾਵਾਂ ਵਿੱਚ ਪੜ੍ਹਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਬਿਨਾਂ ਕਿਸੇ ਗਰੰਟੀ (ਕੋਲੈਟਰਲ) ਦੇ ਸਿੱਖਿਆ ਕਰਜ਼ੇ।",
-   "benefits": "₹7.5 ਲੱਖ ਤੱਕ ਦੇ ਕਰਜ਼ਿਆਂ ਉੱਤੇ 75% ਕ੍ਰੈਡिट ਗਰੰਟੀ; ₹8 ਲੱਖ ਤੱਕ ਦੀ ਪਰਿਵਾਰਕ ਆਮਦਨ ਵਾਲਿਆਂ ਲਈ ₹10 ਲੱਖ ਤੱਕ ਦੇ ਕਰਜ਼ਿਆਂ ਉੱਤੇ 3% ਵਿਆਜ ਛੋਟ।",
    "notes": "ਸਿਰਫ਼ ਨੋਟੀਫਾਈਡ ਕੁਆਲਿਟੀ ਹਾਇਰ ਐਜੂਕੇਸ਼ਨ ਇੰਸਟੀਚਿਊਸ਼ਨ ਵਿੱਚ ਦਾਖ਼ਲੇ ਲਈ। ਹੋਰ ਸਰਕਾਰੀ ਵਜ਼ੀਫ਼ਿਆਂ ਜਾਂ ਫ਼ੀਸ ਵਾਪਸੀ ਨਾਲ ਨਹੀਂ ਜੋੜਿਆ ਜਾ ਸਕਦਾ। ਤਕਨੀਕੀ ਕੋਰਸਾਂ ਵਿੱਚ ₹4.5 ਲੱਖ ਤੱਕ ਦੀ ਆਮਦਨ ਵਾਲੇ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਇਸਦੀ ਬਜਾਏ PM-USP CSIS ਤਹਿਤ ਪੂਰੀ ਵਿਆਜ ਛੋਟ ਮਿਲਦੀ ਹੈ।",
-   "department": "ਸਿੱਖਿਆ ਮੰਤਰਾਲਾ"
+   "department": "ਸਿੱਖਿਆ ਮੰਤਰਾਲਾ",
+   "benefits": "₹7.5 ਲakh ਤੱਕ ਦੇ ਕਰਜ਼ਿਆਂ ਉੱਤੇ 75% ਕ੍ਰੈਡਿਟ ਗਰੰਟੀ; ₹8 ਲakh ਤੱਕ ਦੀ ਪਰਿਵਾਰਕ ਆਮਦਨ ਲਈ ₹10 ਲakh ਤੱਕ ਦੇ ਕਰਜ਼ਿਆਂ ਉੱਤੇ 3% ਵਿਆਜ ਸਬਸਿਡੀ।"
   },
   "up-kanya-sumangala": {
    "src": {
@@ -982,17 +954,17 @@
   },
   "up-dashmottar-other": {
    "src": {
-    "name": "8e68b54b8e",
     "description": "d772e4fbec",
     "benefits": "89bd1919a4",
     "notes": "dd426c32ce",
-    "department": "bab350cfa5"
+    "department": "bab350cfa5",
+    "name": "8e68b54b8e"
    },
-   "name": "UP ਪോਸਟ-ਮੈਟ्रिक (ਦਸ਼ਮੋત્ਤਰ) ਸਕਾਲਰਸ਼ਿਪ - ਜਨਰਲ/OBC/ਘੱਟ ਗਿਣਤੀ",
    "description": "ਜਨਰਲ, OBC ਅਤੇ ਘੱਟ ਗਿਣਤੀ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਸਰਕਾਰੀ ਪੋਸਟ-ਮੈਟ੍ਰਿਕ ਸਕਾਲਰਸ਼ਿਪ ਅਤੇ ਫੀਸ ਰਿਫੰਡ।",
    "benefits": "ਫੀਸ ਵਾਪਸੀ ਅਤੇ ਗੁਜ਼ਾਰਾ ਭੱਤਾ।",
    "notes": "ਕਿਸੇ ਵੀ ਵਰਗ ਦੇ ਘੱਟ ਗਿਣਤੀ ਵਿਦਿਆਰਥੀ ਇੱਥੇ ਅਪਲਾਈ ਕਰ ਸਕਦੇ ਹਨ।",
-   "department": "ਸਮਾਜ ਭਲਾਈ / ਪੱਛੜੀ ਸ਼੍ਰੇਣੀ / ਘੱਟ ਗਿਣਤੀ ਭਲਾਈ ਵਿਭਾਗ, UP"
+   "department": "ਸਮਾਜ ਭਲਾਈ / ਪੱਛੜੀ ਸ਼੍ਰੇਣੀ / ਘੱਟ ਗਿਣਤੀ ਭਲਾਈ ਵਿਭਾਗ, UP",
+   "name": "ਯੂ.ਪੀ. ਪੋਸਟ-ਮੈਟ੍ਰਿਕ (ਦਸ਼ਮੋੱਤਰ) ਸਕਾਲਰਸ਼ਿਪ - ਜਨਰਲ/OBC/ਘੱਟ ਗਿਣਤੀ"
   },
   "up-cm-yuva": {
    "src": {
@@ -1094,17 +1066,17 @@
   },
   "delhi-ladli": {
    "src": {
-    "name": "5048512056",
-    "description": "585186e7ec",
     "benefits": "8abfd52b41",
     "notes": "63b720a5d2",
+    "name": "5048512056",
+    "description": "585186e7ec",
     "department": "6a13a2b942"
    },
-   "name": "Delhi Ladli Scheme",
-   "description": "ਧੀ ਦੇ ਜ जन्म 'ਤੇ ਅਤੇ ਸਕول ਦੇ ਵੱਖ-ਵੱਖ ਪੜਾਅ ਪੂਰੇ ਹੋਣ 'ਤੇ ਉਸ ਦੇ ਨਾਂ 'ਤੇ ਪੈਸੇ ਜਮ੍ਹਾਂ ਕਰਵਾਏ ਜਾਂਦੇ ਹਨ।",
    "benefits": "ਕਿਸਤਾਂ ਵਿੱਚ ਪੈਸੇ ਜਮ੍ਹਾਂ ਹੁੰਦੇ ਹਨ ਜੋ ਕੁੜੀ ਦੇ 18 ਸਾਲ ਦੀ ਹੋਣ ਅਤੇ 10ਵੀਂ ਕਲਾਸ ਪਾਸ ਕਰਨ 'ਤੇ ਵਿਆਜ ਸਮੇਤ ਮਿਲ ਜਾਂਦੇ ਹਨ।",
    "notes": "ਕੁੜੀ ਦਾ ਜਨਮ ਦਿੱਲੀ ਵਿੱਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ; ਮਾਂ-ਬਾਪ 3+ ਸਾਲਾਂ ਤੋਂ ਦਿੱਲੀ ਵਿੱਚ ਰਹਿੰਦੇ ਹੋਣ; ਇੱਕ ਪਰਿਵਾਰ ਵਿੱਚੋਂ ਵੱਧ ਤੋਂ ਵੱਧ ਦੋ ਕੁੜੀਆਂ।",
-   "department": "Women & Child Development Department, Delhi"
+   "name": "ਦਿੱਲੀ ਲਾਡਲੀ ਸਕੀਮ",
+   "description": "ਬੱਚੀ ਦੇ ਜਨਮ ਵੇਲੇ ਅਤੇ ਸਕੂਲ ਪੜ੍ਹਾਈ ਦੇ ਪੜਾਵਾਂ 'ਤੇ ਉਸ ਦੇ ਨਾਮ 'ਤੇ ਪੈਸੇ ਜਮ੍ਹਾ ਕਰਵਾਏ ਜਾਂਦੇ ਹਨ।",
+   "department": "ਮਹਿਲਾ ਅਤੇ ਬਾਲ ਵਿਕਾਸ ਵਿਭਾਗ, ਦਿੱਲੀ"
   },
   "delhi-pink-pass": {
    "src": {
@@ -1118,227 +1090,227 @@
    "description": "DTC ਅਤੇ ਕਲੱਸਟਰ ਬੱਸਾਂ ਵਿੱਚ ਔਰਤਾਂ ਅਤੇ ਟਰਾਂਸਜੈਂਡਰਾਂ ਲਈ ਮੁਫ਼ਤ ਸਫ਼ਰ।",
    "benefits": "Pink Saheli ਸਮਾਰਟ ਕਾਰਡ ਨਾਲ DTC/ਕਲੱਸਟਰ ਬੱਸਾਂ ਵਿੱਚ ਮੁਫ਼ਤ ਸਫ਼ਰ।",
    "notes": "ਦਿੱਲੀ ਦੇ ਰਹਿਣ ਵਾਲਿਆਂ ਲਈ ਕਾਗਜ਼ ਵਾਲੀ ਪਿੰਕ ਟਿਕਟ ਤੋਂ ਹਟਾ ਕੇ Pink Saheli ਕਾਰਡ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ।",
-   "department": "Transport Department, Delhi"
+   "department": "ਟਰਾਂਸਪੋਰਟ ਵਿਭਾਗ, ਦਿੱਲੀ"
   },
   "delhi-ayushman-vay-vandana": {
    "src": {
-    "name": "500512b326",
     "description": "bfa85667bb",
     "benefits": "2429c96245",
+    "name": "500512b326",
     "department": "82af198774"
    },
-   "name": "Ayushman Vay Vandana – Delhi (₹10 lakh)",
    "description": "70+ ਸਾਲ ਦੇ ਬਜ਼ੁਰਗਾਂ ਲਈ ਕੇਂਦਰੀ ਸਕੀਮ ਉੱਤੇ ਦਿੱਲੀ ਸਰਕਾਰ ਵੱਲੋਂ ਵਾਧੂ ਲਾਭ।",
    "benefits": "ਸਾਲਾਨਾ ₹10 lakh ਤੱਕ ਦਾ ਇਲਾਜ (₹5 lakh ਕੇਂਦਰ ਵੱਲੋਂ + ₹5 lakh ਦਿੱਲੀ ਸਰਕਾਰ ਵੱਲੋਂ ਵਾਧੂ)।",
-   "department": "Health & Family Welfare Department, Delhi"
+   "name": "ਆਯੁਸ਼ਮਾਨ ਵਯ ਵੰਦਨਾ - ਦਿੱਲੀ (₹10 ਲakh)",
+   "department": "ਸਿਹਤ ਅਤੇ ਪਰਿਵਾਰ ਭਲਾਈ ਵਿਭਾਗ, ਦਿੱਲੀ"
   },
   "mh-ladki-bahin": {
    "src": {
-    "name": "7275ba76ee",
     "description": "de54caf303",
     "benefits": "1b9b215e8d",
     "notes": "4b23b1c67b",
+    "name": "7275ba76ee",
     "department": "976ad4f0d1"
    },
-   "name": "Mukhyamantri Majhi Ladki Bahin Yojana",
    "description": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਘੱਟ ਆਮਦਨ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਦੀਆਂ ਔਰਤਾਂ ਲਈ ਹਰ ਮਹੀਨੇ ਪੈਸੇ ਦੀ ਮਦਦ।",
    "benefits": "DBT ਰਾਹੀਂ ਹਰ ਮਹੀਨੇ ₹1,500।",
    "notes": "ਜੇ ਪਰਿਵਾਰ ਦਾ ਕੋਈ ਮੈਂਬਰ ਇਨਕਮ ਟੈਕਸ ਭਰਦਾ ਹੈ, ਸਰਕਾਰੀ ਨੌਕਰੀ/ਪੈਨਸ਼ਨ ਲੈਂਦਾ ਹੈ, ਜਾਂ ਚਾਰ ਪਹੀਆ ਵਾਹਨ (ਟਰੈਕਟਰ ਨੂੰ ਛੱਡ ਕੇ) ਰੱਖਦਾ ਹੈ, ਤਾਂ ਲਾਭ ਨਹੀਂ ਮਿਲੇਗਾ। ਜਿਹੜੀਆਂ ਔਰਤਾਂ ਨੂੰ ਪਹਿਲਾਂ ਹੀ Namo Shetkari ਮਿਲ ਰਿਹਾ ਹੈ, ਉਹਨਾਂ ਲਈ ਰਕਮ ਘੱਟ ਹੋਵੇਗੀ।",
-   "department": "Women & Child Development Department, Maharashtra"
+   "name": "ਮੁੱਖ ਮੰਤਰੀ ਮਾਝੀ ਲਾਡਕੀ ਬਹਿਣ ਯੋਜਨਾ",
+   "department": "ਮਹਿਲਾ ਅਤੇ ਬਾਲ ਵਿਕਾਸ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-annapurna": {
    "src": {
-    "name": "5f607179d3",
     "description": "af3a02d6be",
     "benefits": "f9ed8ef679",
     "notes": "acffdf7231",
+    "name": "5f607179d3",
     "department": "80481304b8"
    },
-   "name": "Mukhyamantri Annapurna Yojana",
    "description": "Ladki Bahin ਅਤੇ Ujjwala ਦੀਆਂ ਲਾਭਪਾਤਰੀ ਔਰਤਾਂ ਲਈ LPG ਸਿਲੰਡਰ ਮੁਫ਼ਤ ਰੀਫਿਲ।",
    "benefits": "ਸਾਲ ਵਿੱਚ ਤਿੰਨ ਮੁਫ਼ਤ LPG ਸਿਲੰਡਰ ਰੀਫਿਲ।",
    "notes": "LPG ਕੁਨੈਕਸ਼ਨ ਔਰਤ ਦੇ ਨਾਂ 'ਤੇ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ; ਮੁੱਖ ਤੌਰ 'ਤੇ Ladki Bahin / Ujjwala ਲਾਭਪਾਤਰੀਆਂ ਲਈ।",
-   "department": "Food & Civil Supplies Department, Maharashtra"
+   "name": "ਮੁੱਖ ਮੰਤਰੀ ਅੰਨਪੂਰਣਾ ਯੋਜਨਾ",
+   "department": "ਖ਼ੁਰਾਕ ਅਤੇ ਸਿਵਲ ਸਪਲਾਈ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-namo-shetkari": {
    "src": {
-    "name": "4fad6fda92",
     "description": "c18bd327cd",
     "benefits": "5fc7c64d84",
     "notes": "3b8d156277",
+    "name": "4fad6fda92",
     "department": "b58820611b"
    },
-   "name": "Namo Shetkari Mahasanman Nidhi",
    "description": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਕਿਸਾਨਾਂ ਲਈ PM-KISAN ਉੱਤੇ ਸੂਬਾ ਸਰਕਾਰ ਵੱਲੋਂ ਵਾਧੂ ਮਦਦ।",
    "benefits": "PM-KISAN ਤੋਂ ਇਲਾਵਾ ਸਾਲਾਨਾ ਵਾਧੂ ₹6,000।",
    "notes": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ PM-KISAN ਦੇ ਲਾਭਪਾਤਰੀਆਂ ਨੂੰ ਆਪਣੇ ਆਪ ਮਿਲ ਜਾਂਦਾ ਹੈ।",
-   "department": "Agriculture Department, Maharashtra"
+   "name": "ਨਮੋ ਸ਼ੇਤਕਾਰੀ ਮਹਾਸਨਮਾਨ ਨਿਧੀ",
+   "department": "ਖੇਤੀਬਾੜੀ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-mjpjay": {
    "src": {
-    "name": "9bfb2cbcf0",
     "description": "839b404637",
     "benefits": "dd936b1e42",
+    "name": "9bfb2cbcf0",
     "notes": "0698298a9c",
     "department": "f5ca6a8d90"
    },
-   "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
    "description": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਪਰਿਵਾਰਾਂ ਲਈ ਹਸਪਤਾਲ ਵਿੱਚ ਮੁਫ਼ਤ ਇਲਾਜ (PM-JAY ਨਾਲ ਜੁੜੀ ਹੋਈ)।",
    "benefits": "ਸੂਚੀਬੱਧ (empanelled) ਹਸਪਤਾਲਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਪਰਿਵਾਰ ਸਾਲਾਨਾ ₹5 lakh ਤੱਕ ਦਾ ਇਲਾਜ।",
-   "notes": "2023 ਵਿੱਚ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਸਾਰੇ ਰਾਸ਼ਨ ਕਾਰਡ धारਕਾਂ ਅਤੇ ਪੱਕੇ ਵਾਸੀ ਪਰਿਵਾਰਾਂ ਤੱਕ ਵਧਾ ਦਿੱਤੀ ਗਈ ਹੈ।",
-   "department": "Public Health Department, Maharashtra"
+   "name": "ਮਹਾਤਮਾ ਜੋਤੀਰਾਵ ਫੂule ਜਨ ਅਰੋਗਿਆ ਯੋਜਨਾ (MJPJAY)",
+   "notes": "ਸਾਲ 2023 ਵਿੱਚ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਸਾਰੇ ਰਾਸ਼ਨ ਕਾਰਡ ਧਾਰਕਾਂ ਅਤੇ ਉੱਥੋਂ ਦੇ ਰਹਿਣ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਲਈ ਵਧਾ ਦਿੱਤੀ ਗਈ ਹੈ।",
+   "department": "ਜਨਤਕ ਸਿਹਤ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-lek-ladki": {
    "src": {
-    "name": "3724d18046",
     "description": "3f4072ee1e",
     "benefits": "a47823c7ae",
     "notes": "098d45402f",
+    "name": "3724d18046",
     "department": "976ad4f0d1"
    },
-   "name": "Lek Ladki Yojana",
    "description": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਗ਼ਰੀਬ ਪਰਿਵਾਰਾਂ ਵਿੱਚ ਜੰਮੀਆਂ ਧੀਆਂ ਲਈ ਵੱਖ-ਵੱਖ ਪੜਾਵਾਂ ਵਿੱਚ ਮਦਦ।",
    "benefits": "ਜਨਮ ਤੋਂ ਲੈ ਕੇ 18 ਸਾਲ ਦੀ ਉਮਰ ਤੱਕ ਕਿਸ਼ਤਾਂ ਵਿੱਚ ਕੁੱਲ ₹1,01,000।",
    "notes": "max_age ਇਸ ਤਰ੍ਹਾਂ ਰੱਖੀ ਗਈ ਹੈ ਕਿ ਸਿਰਫ਼ 1 April 2023 ਨੂੰ ਜਾਂ ਉਸ ਤੋਂ ਬਾਅਦ ਜੰਮੀਆਂ ਕੁੜੀਆਂ ਹੀ ਯੋਗ ਹਨ (ਹਰ ਸਾਲ ਅੱਪਡੇਟ ਹੁੰਦਾ ਹੈ)। ਪੀਲੇ ਜਾਂ ਸੰਤਰੀ ਰਾਸ਼ਨ ਕਾਰਡ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਵਿੱਚ 1 April 2023 ਨੂੰ ਜਾਂ ਉਸ ਤੋਂ ਬਾਅਦ ਜੰਮੀਆਂ ਕੁੜੀਆਂ ਲਈ।",
-   "department": "Women & Child Development Department, Maharashtra"
+   "name": "ਲੇਕ ਲੜਕੀ ਯੋਜਨਾ",
+   "department": "ਮਹਿلا ਅਤੇ ਬਾਲ ਵਿਕਾਸ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-sanjay-gandhi": {
    "src": {
-    "name": "c564f191a7",
     "description": "f138b1ebd5",
     "benefits": "35b5ddd3bd",
     "notes": "e2d9390a2f",
+    "name": "c564f191a7",
     "department": "6f3dea3827"
    },
-   "name": "Sanjay Gandhi Niradhar Anudan Yojana",
    "description": "65 ਸਾਲ ਤੋਂ ਘੱਟ ਉਮਰ ਦੇ ਬੇਸਹਾਰਾ, ਅੰਗਹੀਣ, ਵਿਧਵਾ ਅਤੇ ਗੰਭੀਰ ਬਿਮਾਰ ਲੋਕਾਂ ਲਈ ਹਰ ਮਹੀਨੇ ਪੈਸੇ।",
    "benefits": "₹1,500 ਪ੍ਰਤੀ ਮਹੀਨਾ (ਯੋਗ ਅੰਗਹੀਣ ਵਿਅਕਤੀਆਂ ਲਈ Oct 2025 ਤੋਂ ₹2,500)।",
    "notes": "ਇਸ ਵਿੱਚ ਯਤੀਮ ਬੱਚੇ, ਟ੍ਰਾਂਸਜੈਂਡਰ ਅਤੇ ਸੂਚੀਬੱਧ ਗੰਭੀਰ ਬਿਮਾਰੀਆਂ ਵਾਲੇ ਲੋਕ ਵੀ ਸ਼ਾਮਲ ਹਨ। ਸਾਲਾਨਾ ਆਮਦਨ ਦੀ ਹੱਦ ₹21,000 ਹੈ (ਅੰਗਹੀਣ ਵਿਅਕਤੀਆਂ ਲਈ ₹50,000)।",
-   "department": "Social Justice & Special Assistance Department, Maharashtra"
+   "name": "ਸੰਜੇ ਗਾਂਧੀ ਨਿਰਾਧਾਰ ਅਨੁਦਾਨ ਯੋਜਨਾ",
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਵਿਸ਼ੇਸ਼ ਸਹਾਇਤਾ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-shravanbal": {
    "src": {
-    "name": "e84d86838b",
     "description": "64f843e051",
     "benefits": "6296fe4ffd",
+    "name": "e84d86838b",
     "department": "6f3dea3827"
    },
-   "name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
    "description": "ਬਹੁਤ ਘੱਟ ਆਮਦਨ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਦੇ 65+ ਸਾਲ ਦੇ ਬਜ਼ੁਰਗਾਂ ਲਈ ਰਾਜ ਦੀ ਬੁਢਾਪਾ ਪੈਨਸ਼ਨ।",
    "benefits": "₹1,500 ਪ੍ਰਤੀ ਮਹੀਨਾ।",
-   "department": "Social Justice & Special Assistance Department, Maharashtra"
+   "name": "ਸ਼੍ਰਵਣਬਾਲ ਸੇਵਾ ਰਾਜਿਆ ਨਿਵ੍ਰੁੱਤਿਵੇਤਨ ਯੋਜਨਾ",
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਅਤੇ ਵਿਸ਼ੇਸ਼ ਸਹਾਇਤਾ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-shahu-maharaj": {
    "src": {
-    "name": "d7427dd1cb",
     "description": "52a5cbc26e",
     "benefits": "87792f8ee1",
     "notes": "b7d19a51af",
+    "name": "d7427dd1cb",
     "department": "1c1500a8cd"
    },
-   "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti",
    "description": "ਆਰਥਿਕ ਤੌਰ 'ਤੇ ਕਮਜ਼ੋਰ ਓਪਨ-ਕੈਟੇਗਰੀ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਕਾਲਜ ਦੀ ਫੀਸ ਦੀ ਵਾਪਸੀ।",
    "benefits": "ਪ੍ਰੋਫੈਸ਼ਨਲ ਕੋਰਸਾਂ ਲਈ ਟਿਊਸ਼ਨ ਅਤੇ ਇਮਤਿਹਾਨ ਦੀ ਫੀਸ ਦਾ 50% (ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ) ਵਾਪਸ ਮਿਲਦਾ ਹੈ।",
    "notes": "ਸਿਰਫ਼ CAP ਰਾਹੀਂ ਦਾਖ਼ਲਾ ਲੈਣ ਵਾਲੇ ਕੋਰਸਾਂ ਲਈ; ਪ੍ਰਤੀ ਪਰਿਵਾਰ ਵੱਧ ਤੋਂ ਵੱਧ ਦੋ ਬੱਚੇ।",
-   "department": "Higher & Technical Education Department, Maharashtra"
+   "name": "ਰਾਜਰਸ਼ੀ ਛਤਰਪਤੀ ਸ਼ਾਹੂ ਮਹਾਰਾਜ ਸਿੱਖਿਆ ਸ਼ੁਲਕ ਸਿਸ਼ਯਵ੍ਰੁੱਤੀ",
+   "department": "ਉੱਚ ਅਤੇ ਤਕਨੀਕੀ ਸਿੱਖਿਆ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-yuva-karya": {
    "src": {
-    "name": "03157a8efd",
     "description": "6e88db83fa",
     "benefits": "689c11a0d1",
     "notes": "02168addca",
+    "name": "03157a8efd",
     "department": "6f9a680622"
    },
-   "name": "Mukhyamantri Yuva Karya Prashikshan Yojana",
    "description": "ਬੇਰੁਜ਼ਗਾਰ ਨੌਜਵਾਨਾਂ ਲਈ ਕੰਮ ਕਰਦੇ ਹੋਏ ਪੈਸੇ ਨਾਲ ਸਿਖਲਾਈ।",
    "benefits": "6 ਮਹੀਨੇ ਦੀ ਸਿਖਲਾਈ ਦੌਰਾਨ ₹6,000 (ਕਲਾਸ 12) ਤੋਂ ਲੈ ਕੇ ₹10,000 (ਗ੍ਰੈਜੂਏਟ) ਤੱਕ ਦਾ ਮਾਸਿਕ ਸਟਾਈਪੈਂਡ।",
    "notes": "ਘੱਟੋ-ਘੱਟ ਕਲਾਸ 12 / ITI / ਡਿਪਲੋਮਾ / ਗ੍ਰੈਜੂਏਟ।",
-   "department": "Skill, Employment, Entrepreneurship & Innovation Department, Maharashtra"
+   "name": "ਮੁੱਖ ਮੰਤਰੀ ਯੁਵਾ ਕਾਰਜ ਪ੍ਰਸ਼ਿਕਸ਼ਣ ਯੋਜਨਾ",
+   "department": "ਹੁਨਰ, ਰੁਜ਼ਗਾਰ, ਉੱਦਮਤਾ ਅਤੇ ਨਵੀਨਤਾ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-gopinath-munde": {
    "src": {
-    "name": "5d34782dc7",
     "description": "bccae71152",
     "benefits": "032c5b44aa",
     "notes": "9c83811700",
+    "name": "5d34782dc7",
     "department": "b58820611b"
    },
-   "name": "Gopinath Munde Shetkari Apghat Suraksha Sanugrah Anudan",
    "description": "ਹਾਦਸੇ ਵਿੱਚ ਮੌਤ ਜਾਂ ਅੰਗਹੀਣ ਹੋਣ 'ਤੇ ਕਿਸਾਨ ਪਰਿਵਾਰਾਂ ਲਈ ਮੁਆਵਜ਼ਾ।",
    "benefits": "ਹਾਦਸੇ ਵਿੱਚ ਮੌਤ ਜਾਂ ਪੂਰੀ ਅੰਗਹੀਣਤਾ 'ਤੇ ₹2 ਲੱਖ; ਅੰਸ਼ਕ ਅੰਗਹੀਣਤਾ 'ਤੇ ₹1 ਲੱਖ।",
    "notes": "ਰਜਿਸਟਰਡ ਕਿਸਾਨ ਅਤੇ ਜ਼ਮੀਨ ਨਾ ਰੱਖਣ ਵਾਲੇ ਇੱਕ ਪਰਿਵਾਰਕ ਮੈਂਬਰ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ।",
-   "department": "Agriculture Department, Maharashtra"
+   "name": "ਗੋਪੀਨਾਥ ਮੁਨਡੇ ਸ਼ੇਤਕਾਰੀ ਅਪਘਾਤ ਸੁਰੱਖਿਆ ਸਨੁਗ੍ਰਹ ਅਨੁਦਾਨ",
+   "department": "ਖੇਤੀਬਾੜੀ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-magel-tyala-saur": {
    "src": {
-    "name": "deb8c15753",
     "description": "c052edf195",
     "benefits": "3dc58a00b0",
     "notes": "531697e6f9",
+    "name": "deb8c15753",
     "department": "f4f6d2ec8d"
    },
-   "name": "Magel Tyala Saur Krushi Pump Yojana",
    "description": "ਭਾਰੀ ਸਬਸਿਡੀ 'ਤੇ ਮੰਗ 'ਤੇ ਕਿਸਾਨਾਂ ਲਈ ਸੋਲਰ ਖੇਤੀਬਾੜੀ ਪੰਪ।",
    "benefits": "90% ਸਬਸਿਡੀ 'ਤੇ ਸੋਲਰ ਪੰਪ (SC/ST ਕਿਸਾਨਾਂ ਲਈ 95%)।",
    "notes": "ਜ਼ਮੀਨ ਵਿੱਚ ਪਾਣੀ ਦਾ ਪੱਕਾ ਸਾਧਨ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
-   "department": "Energy Department, Maharashtra"
+   "name": "ਮਾਗੇਲ ਤਿਆਲਾ ਸੌਰ ਕ੍ਰੁਸ਼ੀ ਪੰਪ ਯੋਜਨਾ",
+   "department": "ਊਰਜਾ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "mh-ramai-awas": {
    "src": {
-    "name": "4ff113fcf6",
     "description": "e4f0b6083c",
     "benefits": "10ecdaabe5",
     "notes": "bec4a21654",
+    "name": "4ff113fcf6",
     "department": "183680ee64"
    },
-   "name": "Ramai Awas Yojana",
    "description": "ਕੱਚਾ ਘਰ ਨਾ ਹੋਣ ਵਾਲੇ SC ਅਤੇ ਨੋ-ਬੁੱਧਿਸਤ ਪਰਿਵਾਰਾਂ ਲਈ ਘਰ।",
    "benefits": "ਪੱਕਾ ਘਰ ਬਣਾਉਣ ਲਈ ਮਾਲੀ ਮਦਦ।",
    "notes": "ਪੇਂਡੂ, ਨਗਰ ਪ੍ਰੀਸ਼ਦ ਅਤੇ ਨਗਰ ਨਿਗਮ ਖੇਤਰਾਂ ਲਈ ਆਮਦਨ ਦੀਆਂ ਹੱਦਾਂ ਵੱਖ-ਵੱਖ ਹਨ।",
-   "department": "Social Justice Department, Maharashtra"
+   "name": "ਰਮਈ ਆਵਾਸ ਯੋਜਨਾ",
+   "department": "ਸਮਾਜਿਕ ਨਿਆਂ ਵਿਭਾਗ, ਮਹਾਰਾਸ਼ਟਰ"
   },
   "rj-maa-yojana": {
    "src": {
-    "name": "64ba822c4a",
     "description": "a0839d5dc5",
     "benefits": "3d66f8ea3b",
     "notes": "a2683b690b",
+    "name": "64ba822c4a",
     "department": "e1766526de"
    },
-   "name": "Mukhyamantri Ayushman Arogya (MAA) Yojana",
    "description": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਪਰਿਵਾਰਾਂ ਲਈ ਰਾਜ ਸਿਹਤ ਬੀਮਾ (ਪਹਿਲਾਂ ਚਿਰੰਜੀਵੀ)।",
    "benefits": "ਸੂਚੀਬੱਧ ਹਸਪਤਾਲਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਪਰਿਵਾਰ ਪ੍ਰਤੀ ਸਾਲ ₹25 ਲੱਖ ਤੱਕ ਦਾ ਕੈਸ਼ਲੈੱਸ ਕਵਰ।",
    "notes": "NFSA/SECC ਪਰਿਵਾਰਾਂ, ਛੋਟੇ ਅਤੇ ਸੀਮਾਂਤ ਕਿਸਾਨਾਂ, ਠੇਕਾ ਮਜ਼ਦੂਰਾਂ ਅਤੇ ਕੁਝ ਹੋਰਨਾਂ ਲਈ ਮੁਫ਼ਤ; ਦੂਜੇ ਪਰਿਵਾਰ ਪ੍ਰੀਮੀਅਮ ਭਰ ਕੇ ਜੁੜ ਸਕਦੇ ਹਨ। ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਲਈ Jan Aadhaar ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
-   "department": "Medical, Health & Family Welfare Department, Rajasthan"
+   "name": "ਮੁੱਖ ਮੰਤਰੀ ਆਯੁਸ਼ਮਾਨ ਆਰੋਗਿਆ (MAA) ਯੋਜਨਾ",
+   "department": "ਡਾਕਟਰੀ, ਸਿਹਤ ਅਤੇ ਪਰਿਵਾਰ ਭਲਾਈ ਵਿਭਾਗ, ਰਾਜਸਥਾਨ"
   },
   "rj-old-age-pension": {
    "src": {
     "name": "ba7024ccd9",
     "description": "135ac32857",
-    "department": "82f1a2bea3",
     "benefits": "fddda89de7",
-    "notes": "0b23ee65d7"
+    "notes": "0b23ee65d7",
+    "department": "82f1a2bea3"
    },
    "name": "ਮੁੱਖ ਮੰਤਰੀ ਵ੍ਰਿਧਜਨ ਸਾਨਮਾਨ ਪੈਨਸ਼ਨ ਯੋਜਨਾ",
    "description": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਘੱਟ ਆਮੋਦਾਨ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਦੇ ਬਜ਼ੁਰਗਾਂ ਲਈ ਹਰ ਮਹੀਨੇ ਪੈਨਸ਼ਨ।",
-   "department": "ਸੋਸ਼ਲ ਜਸਟਿਸ ਐਂਡ ਐਮਪਾਵਰਮੈਂਟ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ",
    "benefits": "ਹਰ ਮਹੀਨੇ ਪੈਸੇ (2023 ਤੋਂ ਹੌਲੀ-ਹੌਲੀ ਵਧਾਏ ਗਏ ਹਨ; ਮੌਜੂਦਾ ਰਕਮ ਲਈ ਪੋਰਟਲ ਦੇਖੋ)।",
-   "notes": "ਔਰਤਾਂ 55+ ਸਾਲ, ਮਰਦ 58+ ਸਾਲ; ਸਾਲਾਨਾ ਆਮਦਨ ₹48,000 ਤੱਕ।"
+   "notes": "ਔਰਤਾਂ 55+ ਸਾਲ, ਮਰਦ 58+ ਸਾਲ; ਸਾਲਾਨਾ ਆਮਦਨ ₹48,000 ਤੱਕ।",
+   "department": "ਸੋਸ਼ਲ ਜਸਟਿਸ ਐਂਡ ਐਮਪਾਵਰਮੈਂਟ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ"
   },
   "rj-ekal-nari": {
    "src": {
     "name": "52456a5040",
     "description": "0ac2ef8e05",
+    "benefits": "2813e7fda3",
     "notes": "122c4d876d",
-    "department": "82f1a2bea3",
-    "benefits": "2813e7fda3"
+    "department": "82f1a2bea3"
    },
    "name": "ਮੁੱਖ ਮੰਤਰੀ ਏਕਲ ਨਾਰੀ ਸਨਮਾਨ ਪੈਨਸ਼ਨ ਯੋਜਨਾ",
    "description": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਵਿਧਵਾ, ਤਲਾਕਸ਼ੁਦਾ ਅਤੇ ਬੇਸਹਾਰਾ ਔਰਤਾਂ ਲਈ ਹਰ ਮਹੀਨੇ ਪੈਨਸ਼ਨ।",
+   "benefits": "ਹਰ ਮਹੀਨੇ ਪੈਸੇ (75+ ਸਾਲ ਉਮਰ ਵਾਲਿਆਂ ਲਈ ਜ਼ਿਆਦਾ)।",
    "notes": "ਆਮਦਨ ਦੀ ਹੱਦ ਪੁਰਾਣੇ ਨਿਯਮਾਂ ਮੁਤਾਬਕ ਹੈ; ਪੋਰਟਲ ਤੋਂ ਪੱਕਾ ਕਰ ਲਓ।",
-   "department": "ਸੋਸ਼ਲ ਜਸਟਿਸ ਐਂਡ ਐਮਪਾਵਰਮੈਂਟ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ",
-   "benefits": "ਹਰ ਮਹੀਨੇ ਪੈਸੇ (75+ ਸਾਲ ਉਮਰ ਵਾਲਿਆਂ ਲਈ ਜ਼ਿਆਦਾ)।"
+   "department": "ਸੋਸ਼ਲ ਜਸਟਿਸ ਐਂਡ ਐਮਪਾਵਰਮੈਂਟ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ"
   },
   "rj-disability-pension": {
    "src": {
@@ -1359,28 +1331,28 @@
     "name": "d70a1eb5fc",
     "description": "c65ac50ef6",
     "benefits": "2f6e2ac12c",
-    "department": "2cb6231b6a",
-    "notes": "4fc86dc511"
+    "notes": "4fc86dc511",
+    "department": "2cb6231b6a"
    },
    "name": "ਕਾਲੀ ਬਾਈ ਭੀਲ ਮੈਰੀਟੋਰੀਅਸ ਗਰਲ ਸਟੂਡੈਂਟ ਸਕੂਟੀ ਯੋਜਨਾ",
    "description": "ਕਾਲਜ ਜਾਣ ਵਾਲੀਆਂ ਹੋਣਹਾਰ ਵਿਦਿਆਰਥਣਾਂ ਲਈ ਮੁਫ਼ਤ ਸਕੂਟੀ।",
    "benefits": "ਬੀਮੇ ਅਤੇ ਤੇਲ ਦੇ ਖਰਚੇ ਦੀ ਸਹਾਇਤਾ ਨਾਲ ਮੁਫ਼ਤ ਸਕੂਟੀ।",
-   "department": "ਕਾਲਜ ਐਜੂਕੇਸ਼ਨ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ",
-   "notes": "ਕਲਾਸ 12 ਵਿੱਚ (RBSE) ਵਿੱਚ 65% / (CBSE) ਵਿੱਚ 75% ਨੰਬਰ ਅਤੇ ਰਾਜਸਥਾਨ ਵਿੱਚ ਕਿਸੇ ਰੈਗੂਲਰ UG ਕੋਰਸ ਵਿੱਚ ਦਾਖ਼ਲਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+   "notes": "ਕਲਾਸ 12 ਵਿੱਚ (RBSE) ਵਿੱਚ 65% / (CBSE) ਵਿੱਚ 75% ਨੰਬਰ ਅਤੇ ਰਾਜਸਥਾਨ ਵਿੱਚ ਕਿਸੇ ਰੈਗੂਲਰ UG ਕੋਰਸ ਵਿੱਚ ਦਾਖ਼ਲਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
+   "department": "ਕਾਲਜ ਐਜੂਕੇਸ਼ਨ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ"
   },
   "rj-anuprati": {
    "src": {
     "name": "f00e542068",
     "description": "28fdb15a9d",
     "benefits": "8afbc4cc5c",
-    "department": "82f1a2bea3",
-    "notes": "b32dcad6b6"
+    "notes": "b32dcad6b6",
+    "department": "82f1a2bea3"
    },
    "name": "ਮੁੱਖ ਮੰਤਰੀ ਅਨੁਪ੍ਰਤੀ ਕੋਚਿੰਗ ਯੋਜਨਾ",
    "description": "ਮੁਕਾਬਲੇ ਦੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ (UPSC, RPSC, JEE, NEET, CLAT ਆਦਿ) ਲਈ ਮੁਫ਼ਤ ਕੋਚਿੰਗ।",
    "benefits": "ਚੁਣੇ ਹੋਏ ਅਦਾਰਿਆਂ ਵਿੱਚ ਮੁਫ਼ਤ ਕੋਚਿੰਗ ਅਤੇ ਰਹਿਣ ਲਈ ਮਦਦ।",
-   "department": "ਸੋਸ਼ਲ ਜਸਟਿਸ ਐਂਡ ਐਮਪਾਵਰਮੈਂਟ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ",
-   "notes": "SC/ST/OBC/MBC/EWS ਅਤੇ ਘੱਟ ਗਿਣਤੀ (minority) ਵਿਦਿਆਰਥੀਆਂ ਲਈ, ਅਤੇ ਪੇਅ ਲੈਵਲ 11 ਤੱਕ ਦੇ ਕੁਝ ਸਰਕਾਰੀ ਕਰਮਚਾਰੀਆਂ ਦੇ ਬੱਚਿਆਂ ਲਈ।"
+   "notes": "SC/ST/OBC/MBC/EWS ਅਤੇ ਘੱਟ ਗਿਣਤੀ (minority) ਵਿਦਿਆਰਥੀਆਂ ਲਈ, ਅਤੇ ਪੇਅ ਲੈਵਲ 11 ਤੱਕ ਦੇ ਕੁਝ ਸਰਕਾਰੀ ਕਰਮਚਾਰੀਆਂ ਦੇ ਬੱਚਿਆਂ ਲਈ।",
+   "department": "ਸੋਸ਼ਲ ਜਸਟਿਸ ਐਂਡ ਐਮਪਾਵਰਮੈਂਟ ਡਿਪਾਰਟਮੈਂਟ, ਰਾਜਸਥਾਨ"
   },
   "rj-yuva-sambal": {
    "src": {
@@ -1709,7 +1681,7 @@
    }
   },
   "Proof of house ownership": {
-   "text": "ਘਰ ਦੀ ਮਾਲકી ਦਾ ਸਬੂਤ",
+   "text": "ਘਰ ਦੀ ਮਾਲਕੀ ਦਾ ਸਬੂਤ",
    "src": {
     "text": "ed55723245"
    }

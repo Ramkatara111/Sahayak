@@ -428,3 +428,48 @@ def test_script_requires_a_key_and_never_prints_it(monkeypatch, capsys):
     logs = []
     translate_content._ask({"x": {"name": "PM-KISAN"}}, "ta", leaky, logs.append)
     assert logs and all("SECRET-KEY-123" not in line for line in logs)
+
+
+# ------------------------------------------------------------------ script checks (real Gemini output)
+def test_script_checks_catch_mixed_scripts_and_untranslated_text():
+    tp = i18n.translation_problems
+    assert tp("department", "Ministry of Agriculture", "কৃষি एवं किसान कल्याण मंत्रालय", "gu")    # Bengali+Hindi in Gujarati
+    assert tp("name", "Pradhan Mantri Shram Yogi", "ప్రధాన మంత్రి శ్రమ యోగী মানধন్", "te")         # Bengali letters in Telugu
+    assert tp("department", "Ministry of Agriculture", "Ministry of Agriculture", "ta")          # left in English
+    assert tp("name", "PM-KISAN", "PM-KISAN", "ta") == []                                        # abbreviation may stay
+    assert tp("benefits", "Rs 6,000 a year.", "বছরে ₹6,000।", "bn") == []                         # shared danda is fine
+    assert tp("benefits", "Rs 6,000 a year.", "ਸਾਲ ਦੇ ₹6,000।", "pa") == []
+    assert tp("notes", "Only for BPL families", "केवल BPL परिवारों के लिए", "mr") == []           # Marathi uses Devanagari
+
+
+def test_bad_stored_translations_are_never_shown(tmp_path, monkeypatch):
+    s = BY_ID["pm-kisan"]
+    data = {"schemes": {"pm-kisan": {"department": "কৃষি एवं किसान कल्याण मंत्रालय",
+                                     "src": {"department": i18n.fingerprint(s["department"])}}}, "documents": {}}
+    (tmp_path / "gu.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setattr(i18n, "TRANSLATIONS", tmp_path)
+    i18n.content.cache_clear()
+    try:
+        loc = i18n.localize_scheme("gu", s)
+        assert loc["department"] == s["department"] and "department" in loc["missing"]
+    finally:
+        i18n.content.cache_clear()
+
+
+def test_script_retranslates_entries_that_fail_the_new_checks(tmp_path):
+    s = BY_ID["pm-kisan"]
+    bad = {"language": "gu", "schemes": {"pm-kisan": {"department": "Ministry of Agriculture & Farmers Welfare",
+                                                      "src": {"department": i18n.fingerprint(s["department"])}}},
+           "documents": {}}
+    (tmp_path / "gu.json").write_text(json.dumps(bad), encoding="utf-8")
+    asked = []
+
+    def gen(prompt):
+        items = json.loads(prompt.split("Input:\n", 1)[1])
+        asked.append(items)
+        assert "Write ONLY in the Gujarati script" in prompt
+        return json.dumps({k: {f: "કૃષિ મંત્રાલય " + ("₹6,000" if "6,000" in en else "") for f, en in v.items()}
+                           for k, v in items.items()}, ensure_ascii=False)
+    out = translate_content.translate("gu", [s], generate=gen, out_dir=tmp_path, log=lambda *a: None)
+    assert "department" in asked[0]["pm-kisan"]                                # bad entry re-asked
+    assert out["schemes"]["pm-kisan"]["department"].startswith("કૃષિ")

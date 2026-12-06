@@ -42,6 +42,8 @@ Strict rules:
 - For "name": write the scheme name the way it is commonly said in {english}; transliterate Hindi
   scheme names (Yojana, Nidhi) into the {english} script rather than translating their meaning.
 - Do not add, drop or soften any condition, limit or exception.
+- Write ONLY in the {english} script. Never use letters from another script (Devanagari, Bengali,
+  Tamil, etc.) unless that is the {english} script. Translate ministry and department names too.
 - Return JSON only: an object mapping each id to an object with exactly the same keys you were given.
 
 Input:
@@ -101,9 +103,9 @@ def _ask(items, code, generate, log, attempts=4):
     return {}
 
 
-def _accept(field, english, translated):
+def _accept(field, english, translated, code=None):
     return (isinstance(translated, str) and translated.strip()
-            and not i18n.translation_problems(field, english, translated))
+            and not i18n.translation_problems(field, english, translated, code))
 
 
 def translate(code, schemes, generate=default_generate, force=False, log=print, out_dir=None):
@@ -138,7 +140,7 @@ def translate(code, schemes, generate=default_generate, force=False, log=print, 
             if not en:
                 continue
             t = None if force else i18n._lookup(prev, f, en)
-            if t is not None and _accept(f, en, t):
+            if t is not None and _accept(f, en, t, code):
                 entry[f] = t
                 entry["src"][f] = i18n.fingerprint(en)
             else:
@@ -149,7 +151,7 @@ def translate(code, schemes, generate=default_generate, force=False, log=print, 
     doc_todo = {}
     for i, d in enumerate(docs):
         t = None if force else i18n._lookup(old_docs.get(d), "text", d)
-        if t is not None and _accept("document", d, t):
+        if t is not None and _accept("document", d, t, code):
             doc_result[d] = {"text": t, "src": {"text": i18n.fingerprint(d)}}
         else:
             doc_todo[f"doc{i}"] = d
@@ -194,7 +196,7 @@ def translate(code, schemes, generate=default_generate, force=False, log=print, 
             for k, fields in chunk.items():
                 for f, en in fields.items():
                     t = got.get(k, {}).get(f) if isinstance(got.get(k), dict) else None
-                    if _accept(check_field(f), en, t):
+                    if _accept(check_field(f), en, t, code):
                         commit(k, f, en, t)
                     else:
                         failed.setdefault(k, {})[f] = en
