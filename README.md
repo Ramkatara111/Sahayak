@@ -1,4 +1,4 @@
-﻿# 🤝 Sahayak – AI-Powered Government Scheme Assistant
+﻿# Sahayak – AI-Powered Government Scheme Assistant
 
 **Tell it 9 things about yourself. It asks only the questions that matter, then shows which of 104 Indian government welfare schemes you qualify for — with the reason, the documents to keep ready, and the official link to apply.**
 
@@ -20,7 +20,7 @@
 - **It is measured.** A labelled eval set caught 11 rule bugs and 25 missed schemes before any user did.
 
 <p align="center">
-  <a href="https://sahayakkk.streamlit.app/">
+  <a href="https://sahayak-zeso.onrender.com/">
     <img src="https://img.shields.io/badge/Live%20Demo-Open%20Sahayak-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Sahayak"/>
   </a>
   <a href="https://github.com/Ramkatara111">
@@ -125,7 +125,7 @@ results still work in every language; only ranking, guides and certificate readi
 
 ## 🚀 Live Demo
 
-**Try Sahayak:** https://sahayakkk.streamlit.app/ (original Streamlit version — replace with the Render URL after deploying)
+**Try Sahayak:** https://sahayak-zeso.onrender.com/ (original Streamlit version — replace with the Render URL after deploying)
 
 <p align="center">
   <img src="docs/screenshot-desktop.png" alt="Desktop: question card on the left, confirmed schemes with Eligible stamps on the right" width="640"/>
@@ -304,7 +304,7 @@ Software Developer | Full-Stack Development | AI-Powered Applications
 
 I'm passionate about building technology-driven solutions that solve real-world problems using software development and AI.
 
-### 🤝 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://github.com/Ramkatara111">
@@ -317,10 +317,12 @@ I'm passionate about building technology-driven solutions that solve real-world 
 
 - **GitHub:** https://github.com/Ramkatara111
 - **LinkedIn:** https://www.linkedin.com/in/ram-katara1115/
-- **Live Project:** https://sahayakkk.streamlit.app/
+- **Live Project:** https://sahayak-zeso.onrender.com/
 
 ---
 
 <p align="center">
   Made by <strong>Ram Katara</strong>
 </p>
+
+
